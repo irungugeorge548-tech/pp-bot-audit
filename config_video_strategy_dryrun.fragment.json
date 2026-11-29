@@ -1,0 +1,34 @@
+{
+  "strategies": {
+    "video_reversal_2m": {
+      "enabled": true,
+      "period": 30,
+      "amount": 1,
+      "duration": 120,
+      "cooldown_seconds": 120,
+      "max_concurrent": 1,
+      "params": {
+        "stoch_k_period": 13,
+        "stoch_d_period": 3,
+        "stoch_smooth": 3,
+        "stoch_overbought": 80,
+        "stoch_oversold": 20,
+        "keltner_ema_period": 18,
+        "keltner_atr_period": 11,
+        "keltner_multiplier": 2,
+        "zigzag_deviation": 6,
+        "zigzag_depth": 12,
+        "zigzag_backstep": 4,
+        "minimum_payout_pct": 70,
+        "crossover_window_bars": 1,
+        "max_confirmation_bars": 2,
+        "max_live_tick_age_seconds": 3,
+        "high_volatility_atr_ratio": 1.5,
+        "volatility_atr_period": 14,
+        "volatility_baseline_bars": 50,
+        "default_tick_size": 0.00001,
+        "jpy_tick_size": 0.001
+      }
+    }
+  }
+}

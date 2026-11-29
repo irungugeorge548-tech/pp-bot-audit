@@ -1,0 +1,71 @@
+{
+  "assets": [
+    "GBPUSD",
+    "EURUSD",
+    "AUDUSD",
+    "USDJPY",
+    "NZDUSD",
+    "USDCAD",
+    "EURGBP",
+    "AUDJPY",
+    "GBPJPY",
+    "EURJPY"
+  ],
+  "scan_interval_seconds": 2,
+  "strategies": {
+    "rsi_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 120,
+      "max_concurrent": 1,
+      "params": {
+        "rsi_period": 14,
+        "overbought": 70,
+        "oversold": 30
+      }
+    },
+    "trend_scalp_15s": {
+      "enabled": true,
+      "period": 15,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {
+        "fast_ma": 6,
+        "slow_ma": 14,
+        "sar_step": 0.02,
+        "sar_max": 0.3,
+        "freshness_candles": 4
+      }
+    }
+  },
+  "guardian": {
+    "stop_file": "STOP",
+    "watchdog_no_data_seconds": 120,
+    "night_report_hour": 6,
+    "auto_restart_hour": 4,
+    "default_daily_loss_limit_usd": 20,
+    "default_max_trades_per_day": 50
+  },
+  "telegram": {
+    "enabled": true,
+    "token": "8666156210:AAFhKx16rDrEODbmufRZbUQnOMGP-4o38to",
+    "token_file": "telegram_token_qx.txt",
+    "chat_file": "telegram_chat_qx.txt"
+  },
+  "universe": {
+    "enabled": true,
+    "min_payout": 70,
+    "types": [
+      "currency"
+    ],
+    "max_assets": 12,
+    "refresh_seconds": 300
+  },
+  "news_guard": {
+    "enabled": true
+  }
+}

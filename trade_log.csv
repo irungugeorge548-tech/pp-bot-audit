@@ -1,0 +1,381 @@
+date,time,strategy,asset,direction,amount,result,profit,payout_pct,detail
+2026-10-28,23:24:12,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-28,23:31:02,trend_scalp_15s,EURGBP_otc,SELL,1,WIN,+0.86,86,MA6x below MA14 1x15s ago; SAR above
+2026-10-28,23:32:00,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.86,86,RSI=77.2
+2026-10-28,23:38:11,trend_scalp_15s,USDCAD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-28,23:44:47,trend_scalp_15s,EURUSD_otc,SELL,1,DRAW,+0.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-28,23:46:37,rsi_1m,EURGBP_otc,BUY,1,WIN,+0.92,92,RSI=29.6
+2026-10-28,23:51:47,trend_scalp_15s,EURGBP_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-28,23:53:44,rsi_1m,EURGBP_otc,BUY,1,WIN,+0.80,80,RSI=26.3
+2026-10-28,23:58:55,trend_scalp_15s,USDCAD_otc,BUY,1,WIN,+0.79,79,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,00:02:46,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,00:03:36,rsi_1m,USDJPY_otc,SELL,1,WIN,+0.81,81,RSI=79.6
+2026-10-29,00:09:52,trend_scalp_15s,GBPJPY_otc,SELL,1,WIN,+0.54,54,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,00:16:56,trend_scalp_15s,USDJPY_otc,BUY,1,LOSS,-1.00,80,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,00:23:51,trend_scalp_15s,EURUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,00:37:46,trend_scalp_15s,AUDUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,00:38:01,rsi_1m,GBPUSD_otc,SELL,1,WIN,+0.90,90,RSI=73.5
+2026-10-29,00:44:58,trend_scalp_15s,GBPUSD_otc,BUY,1,LOSS,-1.00,91,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,00:51:57,trend_scalp_15s,USDCAD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,00:58:53,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,01:02:17,rsi_1m,GBPUSD_otc,SELL,1,UNKNOWN,+0.00,0,RSI=74.1
+2026-10-29,01:02:51,trend_scalp_15s,USDCAD_otc,SELL,1,LOSS,-1.00,91,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,01:04:19,rsi_1m,GBPUSD_otc,SELL,1,LOSS,-1.00,88,RSI=76.4
+2026-10-29,01:09:47,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,91,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,01:11:38,rsi_1m,NZDUSD_otc,BUY,1,WIN,+0.83,83,RSI=15.8
+2026-10-29,01:16:57,trend_scalp_15s,AUDJPY_otc,BUY,1,WIN,+0.90,90,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,01:18:46,rsi_1m,NZDUSD_otc,BUY,1,WIN,+0.89,89,RSI=26.4
+2026-10-29,01:23:55,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,01:24:48,rsi_1m,GBPUSD_otc,SELL,1,LOSS,-1.00,83,RSI=71.6
+2026-10-29,01:30:50,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,90,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,01:31:54,rsi_1m,USDCAD_otc,BUY,1,WIN,+0.89,89,RSI=24.0
+2026-10-29,01:33:59,rsi_1m,GBPUSD_otc,SELL,1,LOSS,-1.00,92,RSI=74.1
+2026-10-29,01:37:52,trend_scalp_15s,NZDUSD_otc,SELL,1,LOSS,-1.00,90,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,01:44:53,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,01:51:50,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,01:59:47,rsi_1m,USDJPY_otc,BUY,1,WIN,+0.80,80,RSI=22.9
+2026-10-29,02:03:49,rsi_1m,AUDJPY_otc,SELL,1,WIN,+0.90,90,RSI=71.5
+2026-10-29,02:09:57,trend_scalp_15s,GBPUSD_otc,SELL,1,LOSS,-1.00,86,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,02:10:01,rsi_1m,EURJPY_otc,BUY,1,WIN,+0.92,92,RSI=22.3
+2026-10-29,02:16:57,trend_scalp_15s,GBPUSD_otc,SELL,1,LOSS,-1.00,85,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,02:18:15,rsi_1m,EURJPY_otc,BUY,1,LOSS,-1.00,92,RSI=24.6
+2026-10-29,02:23:47,trend_scalp_15s,USDCAD_otc,SELL,1,WIN,+0.82,82,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,02:24:32,rsi_1m,GBPUSD_otc,SELL,1,WIN,+0.83,83,RSI=73.8
+2026-10-29,02:31:02,trend_scalp_15s,EURJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,02:37:47,trend_scalp_15s,USDJPY_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,02:44:50,trend_scalp_15s,AUDJPY_otc,SELL,1,LOSS,-1.00,90,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,02:58:53,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,04:01:18,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,04:04:17,rsi_1m,GBPJPY_otc,SELL,1,WIN,+0.72,72,RSI=73.1
+2026-10-29,04:10:10,rsi_1m,USDCAD_otc,SELL,1,LOSS,-1.00,88,RSI=74.8
+2026-10-29,04:17:54,rsi_1m,USDCAD_otc,SELL,1,WIN,+0.92,92,RSI=73.6
+2026-10-29,04:23:58,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,04:31:02,trend_scalp_15s,GBPUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,04:37:49,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,04:44:49,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,04:51:48,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,04:58:55,trend_scalp_15s,EURGBP_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,05:05:47,trend_scalp_15s,AUDJPY_otc,BUY,1,WIN,+0.89,89,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,05:10:32,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,05:23:52,trend_scalp_15s,AUDJPY_otc,SELL,1,WIN,+0.90,90,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,05:24:54,rsi_1m,EURJPY_otc,BUY,1,WIN,+0.89,89,RSI=18.9
+2026-10-29,05:30:56,trend_scalp_15s,USDCAD_otc,BUY,1,WIN,+0.84,84,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,05:31:45,rsi_1m,EURJPY_otc,BUY,1,WIN,+0.89,89,RSI=26.3
+2026-10-29,05:37:47,trend_scalp_15s,EURGBP_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,05:44:55,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,83,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,05:51:54,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.82,82,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,05:52:49,rsi_1m,USDCAD_otc,BUY,1,LOSS,-1.00,91,RSI=28.3
+2026-10-29,05:58:54,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,78,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,06:02:50,trend_scalp_15s,AUDJPY_otc,SELL,1,WIN,+0.90,90,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,06:02:51,rsi_1m,USDCAD_otc,BUY,1,LOSS,-1.00,86,RSI=25.5
+2026-10-29,06:09:52,trend_scalp_15s,AUDUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,06:11:00,rsi_1m,EURUSD_otc,BUY,1,LOSS,-1.00,88,RSI=26.9
+2026-10-29,06:16:59,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,87,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,06:18:23,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=29.3
+2026-10-29,06:23:48,trend_scalp_15s,AUDJPY_otc,BUY,1,WIN,+0.90,90,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,06:25:35,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=29.8
+2026-10-29,06:30:56,trend_scalp_15s,AUDUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,06:31:50,rsi_1m,EURJPY_otc,SELL,1,WIN,+0.92,92,RSI=74.6
+2026-10-29,06:37:59,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,06:39:19,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=25.1
+2026-10-29,06:44:54,trend_scalp_15s,USDJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,06:45:21,rsi_1m,GBPUSD_otc,BUY,1,WIN,+0.92,92,RSI=15.9
+2026-10-29,06:59:58,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=29.5
+2026-10-29,07:02:50,rsi_1m,GBPJPY_otc,SELL,1,DRAW,+0.00,92,RSI=72.3
+2026-10-29,07:02:53,trend_scalp_15s,GBPJPY_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,07:04:19,rsi_1m,AUDUSD_otc,SELL,1,WIN,+0.92,92,RSI=77.4
+2026-10-29,07:10:24,rsi_1m,AUDUSD_otc,SELL,1,LOSS,-1.00,92,RSI=80.0
+2026-10-29,07:11:43,rsi_1m,NZDUSD_otc,SELL,1,LOSS,-1.00,86,RSI=80.4
+2026-10-29,07:16:49,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,07:23:52,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,07:31:08,trend_scalp_15s,EURUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,07:37:49,trend_scalp_15s,EURJPY_otc,BUY,1,LOSS,-1.00,80,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,07:44:57,trend_scalp_15s,USDCAD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,07:51:54,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,85,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,07:59:57,rsi_1m,AUDUSD_otc,SELL,1,WIN,+0.92,92,RSI=72.8
+2026-10-29,08:02:57,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,08:03:52,rsi_1m,AUDUSD_otc,SELL,1,LOSS,-1.00,92,RSI=71.2
+2026-10-29,08:17:01,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,08:24:02,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,80,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,08:24:51,rsi_1m,NZDUSD_otc,SELL,1,LOSS,-1.00,80,RSI=72.1
+2026-10-29,08:30:55,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,08:32:36,rsi_1m,USDCAD_otc,SELL,1,WIN,+0.92,92,RSI=75.0
+2026-10-29,08:37:57,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,90,MA6x below MA14 4x15s ago; SAR above
+2026-10-29,08:39:20,rsi_1m,USDCAD_otc,SELL,1,LOSS,-1.00,92,RSI=78.4
+2026-10-29,08:44:55,trend_scalp_15s,USDCAD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,08:58:59,trend_scalp_15s,EURGBP_otc,BUY,1,WIN,+0.89,89,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,09:03:49,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.90,90,RSI=70.0
+2026-10-29,09:10:01,trend_scalp_15s,USDCAD_otc,BUY,1,WIN,+0.88,88,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,09:10:50,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.90,90,RSI=72.9
+2026-10-29,09:12:03,rsi_1m,NZDUSD_otc,BUY,1,LOSS,-1.00,90,RSI=28.1
+2026-10-29,09:17:17,trend_scalp_15s,NZDUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-10-29,09:18:08,rsi_1m,EURJPY_otc,BUY,1,LOSS,-1.00,81,RSI=23.7
+2026-10-29,09:23:55,trend_scalp_15s,USDCAD_otc,BUY,1,WIN,+0.89,89,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,09:24:46,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.91,91,RSI=79.7
+2026-10-29,09:30:53,trend_scalp_15s,GBPJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,09:32:45,rsi_1m,EURJPY_otc,BUY,1,WIN,+0.92,92,RSI=21.4
+2026-10-29,09:39:43,rsi_1m,GBPJPY_otc,SELL,1,LOSS,-1.00,92,RSI=79.7
+2026-10-29,09:45:00,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,09:53:39,rsi_1m,USDJPY_otc,SELL,1,WIN,+0.92,92,RSI=70.2
+2026-10-29,10:03:00,trend_scalp_15s,USDJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,10:09:57,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,10:10:49,rsi_1m,GBPJPY_otc,SELL,1,WIN,+0.92,92,RSI=70.7
+2026-10-29,10:18:38,rsi_1m,EURGBP_otc,SELL,1,LOSS,-1.00,92,RSI=83.6
+2026-10-29,10:23:58,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,87,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,10:25:01,rsi_1m,EURJPY_otc,SELL,1,LOSS,-1.00,92,RSI=72.2
+2026-10-29,10:32:06,rsi_1m,EURJPY_otc,SELL,1,WIN,+0.92,92,RSI=74.6
+2026-10-29,10:38:01,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,10:44:45,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,10:44:58,rsi_1m,AUDJPY_otc,BUY,1,WIN,+0.90,90,RSI=29.7
+2026-10-29,10:46:30,rsi_1m,EURUSD_otc,SELL,1,LOSS,-1.00,92,RSI=78.2
+2026-10-29,10:51:50,trend_scalp_15s,AUDJPY_otc,BUY,1,LOSS,-1.00,90,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,10:58:47,trend_scalp_15s,AUDUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,11:02:48,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,11:16:46,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,11:23:52,trend_scalp_15s,USDJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,11:30:48,trend_scalp_15s,USDCAD_otc,SELL,1,WIN,+0.85,85,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,11:32:39,rsi_1m,GBPUSD_otc,SELL,1,WIN,+0.92,92,RSI=73.8
+2026-10-29,11:37:46,trend_scalp_15s,AUDUSD_otc,BUY,1,LOSS,-1.00,86,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,11:45:02,trend_scalp_15s,USDJPY_otc,SELL,1,LOSS,-1.00,79,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,11:51:53,trend_scalp_15s,AUDJPY_otc,SELL,1,LOSS,-1.00,90,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,11:59:39,rsi_1m,USDJPY_otc,SELL,1,WIN,+0.82,82,RSI=73.5
+2026-10-29,12:02:55,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,12:04:27,rsi_1m,USDJPY_otc,SELL,1,LOSS,-1.00,92,RSI=73.5
+2026-10-29,12:17:02,trend_scalp_15s,EURGBP_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,12:23:46,trend_scalp_15s,GBPUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,12:25:07,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=23.0
+2026-10-29,12:30:56,trend_scalp_15s,AUDUSD_otc,BUY,1,LOSS,-1.00,82,MA6x above MA14 4x15s ago; SAR below
+2026-10-29,12:32:02,rsi_1m,NZDUSD_otc,SELL,1,WIN,+0.83,83,RSI=74.0
+2026-10-29,12:37:52,trend_scalp_15s,USDCAD_otc,BUY,1,LOSS,-1.00,85,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,12:38:58,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=26.9
+2026-10-29,12:46:38,rsi_1m,GBPUSD_otc,BUY,1,WIN,+0.92,92,RSI=16.1
+2026-10-29,12:51:59,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,12:58:50,trend_scalp_15s,GBPUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,13:02:57,trend_scalp_15s,NZDUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,13:04:17,rsi_1m,GBPUSD_otc,BUY,1,WIN,+0.92,92,RSI=24.2
+2026-10-29,13:09:57,trend_scalp_15s,AUDJPY_otc,BUY,1,LOSS,-1.00,90,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,13:10:45,rsi_1m,EURUSD_otc,SELL,1,LOSS,-1.00,92,RSI=71.0
+2026-10-29,13:17:50,rsi_1m,USDJPY_otc,SELL,1,WIN,+0.92,92,RSI=72.2
+2026-10-29,13:23:48,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,13:30:59,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,13:31:56,rsi_1m,EURUSD_otc,BUY,1,WIN,+0.92,92,RSI=28.3
+2026-10-29,13:38:07,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,13:44:47,trend_scalp_15s,GBPUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-10-29,13:46:08,rsi_1m,AUDJPY_otc,BUY,1,LOSS,-1.00,90,RSI=29.0
+2026-10-29,13:51:51,trend_scalp_15s,AUDJPY_otc,BUY,1,WIN,+0.90,90,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,13:58:56,trend_scalp_15s,USDJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-10-29,14:00:25,rsi_1m,NZDUSD_otc,BUY,1,LOSS,-1.00,90,RSI=29.2
+2026-10-29,14:02:46,trend_scalp_15s,NZDUSD_otc,SELL,1,LOSS,-1.00,89,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,14:23:47,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,80,MA6x above MA14 3x15s ago; SAR below
+2026-10-29,14:31:03,trend_scalp_15s,EURUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-10-29,14:52:01,trend_scalp_15s,EURJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,15:09:47,trend_scalp_15s,USDCAD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-10-29,15:11:30,rsi_1m,EURUSD_otc,BUY,1,WIN,+0.92,92,RSI=28.2
+2026-10-29,15:23:48,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-06,21:17:30,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-06,21:24:02,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-06,21:33:23,trend_scalp_15s,EURGBP_otc,SELL,1,LOSS,-1.00,79,MA6x below MA14 2x15s ago; SAR above
+2026-11-06,21:37:40,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,79,MA6x above MA14 1x15s ago; SAR below
+2026-11-06,22:25:57,trend_scalp_15s,GBPUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-06,22:27:55,zigzag_ema_schaff_3m,EURUSD_otc,BUY,1,LOSS,-1.00,86,above EMA7
+2026-11-06,22:30:32,trend_scalp_15s,GBPUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-06,22:32:35,rsi_1m,EURGBP_otc,SELL,1,LOSS,-1.00,79,RSI=70.2
+2026-11-06,22:33:35,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-06,22:37:11,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,LOSS,-1.00,83,above EMA7
+2026-11-06,22:37:52,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-06,22:42:14,zigzag_ema_schaff_3m,EURUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-06,22:44:56,trend_scalp_15s,EURUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-06,22:48:00,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-06,22:54:52,zigzag_ema_schaff_3m,GBPJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-06,22:59:58,rsi_1m,EURGBP_otc,BUY,1,LOSS,-1.00,85,RSI=26.2
+2026-11-06,23:00:53,zigzag_ema_schaff_3m,GBPJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-06,23:05:16,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-06,23:09:45,trend_scalp_15s,GBPJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-06,23:12:52,zigzag_ema_schaff_3m,GBPJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-06,23:16:40,trend_scalp_15s,GBPUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 4x15s ago; SAR below
+2026-11-06,23:19:48,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-06,23:23:51,trend_scalp_15s,GBPJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-06,23:25:57,zigzag_ema_schaff_3m,GBPUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-06,23:32:54,zigzag_ema_schaff_3m,EURJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-06,23:37:46,trend_scalp_15s,EURGBP_otc,SELL,1,DRAW,+0.00,85,MA6x below MA14 3x15s ago; SAR above
+2026-11-06,23:39:28,zigzag_ema_schaff_3m,EURUSD_otc,SELL,1,WIN,+0.57,57,below EMA7
+2026-11-06,23:44:31,trend_scalp_15s,EURJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-06,23:47:24,zigzag_ema_schaff_3m,EURJPY_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-06,23:56:18,zigzag_ema_schaff_3m,EURJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,00:02:00,zigzag_ema_schaff_3m,GBPJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,00:05:28,zigzag_ema_schaff_3m,AUDUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,00:11:41,zigzag_ema_schaff_3m,AUDUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,00:16:41,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,00:19:08,zigzag_ema_schaff_3m,EURJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,00:23:32,trend_scalp_15s,USDCAD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-11-07,00:24:10,rsi_1m,EURJPY_otc,BUY,1,WIN,+0.92,92,RSI=27.3
+2026-11-07,00:26:03,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,00:31:08,trend_scalp_15s,EURUSD_otc,BUY,1,LOSS,-1.00,47,MA6x above MA14 4x15s ago; SAR below
+2026-11-07,00:32:49,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,00:37:42,trend_scalp_15s,AUDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,00:40:20,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,00:44:37,trend_scalp_15s,USDCAD_otc,SELL,1,WIN,+0.85,85,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,00:46:45,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,85,above EMA7
+2026-11-07,00:51:44,trend_scalp_15s,GBPJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-07,00:53:38,zigzag_ema_schaff_3m,AUDJPY_otc,SELL,1,LOSS,-1.00,90,below EMA7
+2026-11-07,01:02:13,rsi_1m,USDCAD_otc,BUY,1,UNKNOWN,+0.00,0,RSI=29.1
+2026-11-07,01:02:36,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-11-07,01:03:00,zigzag_ema_schaff_3m,AUDUSD_otc,SELL,1,UNKNOWN,+0.00,0,below EMA7
+2026-11-07,01:04:16,rsi_1m,USDCAD_otc,BUY,1,WIN,+0.87,87,RSI=19.5
+2026-11-07,01:06:01,zigzag_ema_schaff_3m,GBPJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,01:09:38,trend_scalp_15s,GBPJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 3x15s ago; SAR below
+2026-11-07,01:10:50,ema_vortex_macd_1m,AUDUSD_otc,SELL,1,WIN,+0.92,92,EMA cross Vortex MACD down
+2026-11-07,01:11:00,rsi_1m,GBPUSD_otc,BUY,1,LOSS,-1.00,92,RSI=19.7
+2026-11-07,01:12:51,zigzag_ema_schaff_3m,NZDUSD_otc,SELL,1,LOSS,-1.00,90,below EMA7
+2026-11-07,01:16:33,trend_scalp_15s,EURGBP_otc,BUY,1,LOSS,-1.00,91,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,01:19:23,zigzag_ema_schaff_3m,USDJPY_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,01:23:37,trend_scalp_15s,GBPUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,01:25:59,zigzag_ema_schaff_3m,GBPJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,01:30:42,trend_scalp_15s,AUDUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,01:32:21,rsi_1m,NZDUSD_otc,BUY,1,WIN,+0.89,89,RSI=27.5
+2026-11-07,01:32:47,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,01:37:43,trend_scalp_15s,AUDUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 4x15s ago; SAR below
+2026-11-07,01:38:56,rsi_1m,EURJPY_otc,SELL,1,LOSS,-1.00,90,RSI=76.1
+2026-11-07,01:40:26,zigzag_ema_schaff_3m,GBPJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,01:44:41,trend_scalp_15s,USDCAD_otc,SELL,1,LOSS,-1.00,86,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,01:47:03,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,86,above EMA7
+2026-11-07,01:51:44,trend_scalp_15s,USDJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,01:53:39,zigzag_ema_schaff_3m,USDJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,01:58:40,trend_scalp_15s,EURJPY_otc,BUY,1,LOSS,-1.00,79,MA6x above MA14 4x15s ago; SAR below
+2026-11-07,02:01:18,zigzag_ema_schaff_3m,USDCAD_otc,SELL,1,LOSS,-1.00,81,below EMA7
+2026-11-07,02:02:42,trend_scalp_15s,NZDUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,02:03:33,rsi_1m,USDJPY_otc,BUY,1,LOSS,-1.00,92,RSI=22.0
+2026-11-07,02:04:59,zigzag_ema_schaff_3m,USDJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,02:09:33,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,83,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,02:11:24,rsi_1m,USDJPY_otc,BUY,1,LOSS,-1.00,92,RSI=20.7
+2026-11-07,02:12:00,zigzag_ema_schaff_3m,EURGBP_otc,SELL,1,LOSS,-1.00,84,below EMA7
+2026-11-07,02:16:47,trend_scalp_15s,AUDUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,02:17:33,rsi_1m,USDJPY_otc,BUY,1,DRAW,+0.00,92,RSI=18.6
+2026-11-07,02:18:43,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,02:23:33,trend_scalp_15s,USDCAD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,02:27:13,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,02:30:43,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.84,84,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,02:32:21,rsi_1m,USDJPY_otc,BUY,1,WIN,+0.92,92,RSI=28.5
+2026-11-07,02:33:01,zigzag_ema_schaff_3m,EURUSD_otc,SELL,1,WIN,+0.75,75,below EMA7
+2026-11-07,02:36:39,zigzag_ema_schaff_3m,USDJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,02:37:36,trend_scalp_15s,NZDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,02:40:41,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,WIN,+0.84,84,above EMA7
+2026-11-07,02:44:41,trend_scalp_15s,NZDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-07,02:46:17,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.92,92,RSI=77.6
+2026-11-07,02:47:03,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,02:51:43,trend_scalp_15s,NZDUSD_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-07,02:53:52,zigzag_ema_schaff_3m,USDJPY_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,02:58:39,trend_scalp_15s,AUDJPY_otc,BUY,1,WIN,+0.90,90,MA6x above MA14 3x15s ago; SAR below
+2026-11-07,02:59:42,rsi_1m,USDCAD_otc,SELL,1,LOSS,-1.00,92,RSI=81.0
+2026-11-07,04:01:12,trend_scalp_15s,AUDJPY_otc,SELL,1,LOSS,-1.00,90,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,04:03:03,zigzag_ema_schaff_3m,EURUSD_otc,BUY,1,WIN,+0.90,90,above EMA7
+2026-11-07,04:14:32,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,88,above EMA7
+2026-11-07,04:17:24,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,81,MA6x below MA14 2x15s ago; SAR above
+2026-11-07,04:17:34,zigzag_ema_schaff_3m,USDJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,04:18:41,rsi_1m,EURUSD_otc,SELL,1,WIN,+0.92,92,RSI=72.7
+2026-11-07,04:28:49,zigzag_ema_schaff_3m,AUDUSD_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,04:34:35,zigzag_ema_schaff_3m,EURUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,04:38:35,trend_scalp_15s,USDJPY_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,04:40:32,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,04:45:23,trend_scalp_15s,USDCAD_otc,BUY,1,LOSS,-1.00,86,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,04:49:04,zigzag_ema_schaff_3m,USDJPY_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,04:54:43,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,04:59:29,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-07,05:01:19,rsi_1m,GBPUSD_otc,BUY,1,WIN,+0.92,92,RSI=27.2
+2026-11-07,05:03:20,zigzag_ema_schaff_3m,GBPUSD_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,05:03:23,trend_scalp_15s,EURUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-07,05:03:32,rsi_1m,AUDJPY_otc,BUY,1,WIN,+0.81,81,RSI=21.4
+2026-11-07,05:06:21,zigzag_ema_schaff_3m,EURUSD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,05:14:52,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,05:17:24,trend_scalp_15s,NZDUSD_otc,SELL,1,WIN,+0.87,87,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,05:20:38,zigzag_ema_schaff_3m,AUDJPY_otc,SELL,1,LOSS,-1.00,90,below EMA7
+2026-11-07,05:29:11,zigzag_ema_schaff_3m,AUDJPY_otc,SELL,1,LOSS,-1.00,90,below EMA7
+2026-11-07,05:32:07,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,05:35:06,zigzag_ema_schaff_3m,EURJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,05:38:26,trend_scalp_15s,AUDUSD_otc,SELL,1,WIN,+0.79,79,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,05:40:48,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,05:45:32,rsi_1m,EURJPY_otc,SELL,1,LOSS,-1.00,92,RSI=71.0
+2026-11-07,05:49:22,zigzag_ema_schaff_3m,USDCAD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,05:52:16,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 4x15s ago; SAR below
+2026-11-07,05:53:28,rsi_1m,EURJPY_otc,SELL,1,LOSS,-1.00,92,RSI=71.4
+2026-11-07,05:55:06,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,05:59:18,trend_scalp_15s,USDCAD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 3x15s ago; SAR below
+2026-11-07,06:01:34,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,79,above EMA7
+2026-11-07,06:06:27,zigzag_ema_schaff_3m,GBPJPY_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,06:10:30,trend_scalp_15s,EURGBP_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-07,06:11:43,rsi_1m,EURJPY_otc,SELL,1,LOSS,-1.00,92,RSI=84.5
+2026-11-07,06:12:29,zigzag_ema_schaff_3m,EURJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,06:17:25,trend_scalp_15s,EURJPY_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,06:18:44,rsi_1m,EURJPY_otc,SELL,1,WIN,+0.92,92,RSI=81.3
+2026-11-07,06:20:38,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,06:24:31,trend_scalp_15s,EURGBP_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 3x15s ago; SAR above
+2026-11-07,06:25:42,rsi_1m,EURJPY_otc,SELL,1,WIN,+0.92,92,RSI=78.4
+2026-11-07,06:26:35,zigzag_ema_schaff_3m,EURUSD_otc,BUY,1,WIN,+0.69,69,above EMA7
+2026-11-07,06:31:23,trend_scalp_15s,NZDUSD_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 4x15s ago; SAR above
+2026-11-07,06:35:00,zigzag_ema_schaff_3m,EURGBP_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,06:38:28,trend_scalp_15s,EURJPY_otc,SELL,1,LOSS,-1.00,92,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,06:40:51,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,06:49:20,zigzag_ema_schaff_3m,EURGBP_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,06:52:21,trend_scalp_15s,NZDUSD_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,06:55:17,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,06:59:20,trend_scalp_15s,EURGBP_otc,BUY,1,WIN,+0.80,80,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,07:03:50,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,07:07:30,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,86,above EMA7
+2026-11-07,07:12:26,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,07:19:36,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,07:24:27,trend_scalp_15s,EURUSD_otc,BUY,1,LOSS,-1.00,90,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,07:26:36,zigzag_ema_schaff_3m,NZDUSD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,07:32:56,rsi_1m,AUDUSD_otc,SELL,1,WIN,+0.92,92,RSI=73.6
+2026-11-07,07:33:47,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,07:38:14,trend_scalp_15s,GBPJPY_otc,BUY,1,LOSS,-1.00,92,MA6x above MA14 1x15s ago; SAR below
+2026-11-07,07:40:52,zigzag_ema_schaff_3m,GBPJPY_otc,BUY,1,WIN,+0.92,92,above EMA7
+2026-11-07,07:46:16,trend_scalp_15s,EURUSD_otc,BUY,1,WIN,+0.92,92,MA6x above MA14 2x15s ago; SAR below
+2026-11-07,07:46:19,rsi_1m,NZDUSD_otc,SELL,1,LOSS,-1.00,92,RSI=72.3
+2026-11-07,07:48:15,zigzag_ema_schaff_3m,EURUSD_otc,SELL,1,WIN,+0.92,92,below EMA7
+2026-11-07,07:52:18,trend_scalp_15s,USDCAD_otc,SELL,1,WIN,+0.83,83,MA6x below MA14 1x15s ago; SAR above
+2026-11-07,07:53:18,rsi_1m,EURGBP_otc,SELL,1,WIN,+0.92,92,RSI=73.7
+2026-11-07,07:56:57,zigzag_ema_schaff_3m,EURUSD_otc,SELL,1,DRAW,+0.00,92,below EMA7
+2026-11-07,07:59:32,trend_scalp_15s,GBPJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-07,08:00:21,rsi_1m,EURUSD_otc,BUY,1,LOSS,-1.00,92,RSI=26.5
+2026-11-07,08:02:56,zigzag_ema_schaff_3m,AUDUSD_otc,BUY,1,LOSS,-1.00,92,above EMA7
+2026-11-07,08:03:33,trend_scalp_15s,EURJPY_otc,SELL,1,WIN,+0.92,92,MA6x below MA14 2x15s ago; SAR above
+2026-11-07,08:04:26,rsi_1m,EURUSD_otc,BUY,1,WIN,+0.92,92,RSI=17.9
+2026-11-07,08:06:07,zigzag_ema_schaff_3m,EURGBP_otc,SELL,1,LOSS,-1.00,92,below EMA7
+2026-11-07,08:24:38,stoch_zigzag_keltner_2m,EURGBP_otc,SELL,1,LOSS,-1.00,92,Keltner upper + Stoch cross down
+2026-11-07,08:33:27,stoch_zigzag_keltner_2m,AUDJPY_otc,SELL,1,LOSS,-1.00,80,Keltner upper + Stoch cross down
+2026-11-07,08:56:53,stoch_zigzag_keltner_2m,AUDUSD_otc,SELL,1,UNKNOWN,+0.00,0,Keltner upper + Stoch cross down
+2026-11-07,17:04:17,video_reversal_2m,GBPJPY_otc,SELL,1,WIN,+0.82,82,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794067230; pivot=1794067200; entry_bar=1794067290; expiry=120s; payout=74%; ATR-ratio=0.93
+2026-11-07,17:11:35,video_reversal_2m,EURUSD_otc,BUY,1,WIN,+0.92,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794067650; pivot=1794067650; entry_bar=1794067710; expiry=120s; payout=92%; ATR-ratio=1.07
+2026-11-07,17:20:09,video_reversal_2m,AUDUSD_otc,SELL,1,LOSS,-1.00,90,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794068100; pivot=1794068070; entry_bar=1794068130; expiry=120s; payout=82%; ATR-ratio=1.16
+2026-11-07,17:39:23,video_reversal_2m,BHDCNY_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794069360; pivot=1794069330; entry_bar=1794069390; expiry=120s; payout=92%; ATR-ratio=1.16
+2026-11-07,17:46:17,video_reversal_2m,BHDCNY_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794069780; pivot=1794069750; entry_bar=1794069810; expiry=120s; payout=92%; ATR-ratio=1.09
+2026-11-07,17:53:33,video_reversal_2m,USDTHB_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794070170; pivot=1794070170; entry_bar=1794070230; expiry=120s; payout=92%; ATR-ratio=1.10
+2026-11-07,18:06:41,video_reversal_2m,EURRUB_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794070830; pivot=1794070830; entry_bar=1794070890; expiry=120s; payout=92%; ATR-ratio=1.00
+2026-11-07,18:25:23,video_reversal_2m,USDVND_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794072090; pivot=1794072060; entry_bar=1794072150; expiry=120s; payout=92%; ATR-ratio=1.05
+2026-11-07,18:32:49,video_reversal_2m,MADUSD_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794072510; pivot=1794072480; entry_bar=1794072570; expiry=120s; payout=92%; ATR-ratio=0.94
+2026-11-07,18:39:27,video_reversal_2m,TNDUSD_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794072930; pivot=1794072930; entry_bar=1794072990; expiry=120s; payout=92%; ATR-ratio=1.02
+2026-11-07,18:42:22,video_reversal_2m,CADCHF_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794072960; pivot=1794072930; entry_bar=1794072990; expiry=120s; payout=92%; ATR-ratio=1.08
+2026-11-07,18:46:17,video_reversal_2m,USDCOP_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794073350; pivot=1794073320; entry_bar=1794073410; expiry=120s; payout=92%; ATR-ratio=1.11
+2026-11-07,19:00:31,video_reversal_2m,USDCOP_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794074190; pivot=1794074160; entry_bar=1794074250; expiry=120s; payout=85%; ATR-ratio=0.99
+2026-11-07,19:06:31,video_reversal_2m,USDARS_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794074460; pivot=1794074430; entry_bar=1794074490; expiry=120s; payout=92%; ATR-ratio=1.06
+2026-11-07,19:09:10,video_reversal_2m,USDPHP_otc,SELL,1,WIN,+0.90,90,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794074460; pivot=1794074430; entry_bar=1794074490; expiry=120s; payout=82%; ATR-ratio=1.04
+2026-11-07,19:17:54,video_reversal_2m,ZARUSD_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794074850; pivot=1794074820; entry_bar=1794074910; expiry=120s; payout=85%; ATR-ratio=1.27
+2026-11-07,19:26:57,video_reversal_2m,USDCNH_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794075720; pivot=1794075690; entry_bar=1794075750; expiry=120s; payout=31%; ATR-ratio=0.93
+2026-11-07,19:32:15,video_reversal_2m,NZDUSD_otc,SELL,1,LOSS,-1.00,81,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794075720; pivot=1794075690; entry_bar=1794075750; expiry=120s; payout=73%; ATR-ratio=1.00
+2026-11-07,19:39:44,video_reversal_2m,USDRUB_otc,SELL,1,LOSS,-1.00,50,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794076530; pivot=1794076500; entry_bar=1794076590; expiry=120s; payout=42%; ATR-ratio=1.15
+2026-11-07,19:42:01,video_reversal_2m,USDCOP_otc,SELL,1,LOSS,-1.00,65,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794076530; pivot=1794076530; entry_bar=1794076590; expiry=120s; payout=57%; ATR-ratio=0.86
+2026-11-07,19:44:43,video_reversal_2m,USDMYR_otc,BUY,1,WIN,+0.92,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794076530; pivot=1794076500; entry_bar=1794076590; expiry=120s; payout=86%; ATR-ratio=0.88
+2026-11-07,20:03:43,video_reversal_2m,JODCNY_otc,BUY,1,WIN,+0.86,86,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794077790; pivot=1794077760; entry_bar=1794077850; expiry=120s; payout=78%; ATR-ratio=1.22; setup_OHLC=9.748248/9.748334/9.74822/9.748334; KC_upper/mid/lower=9.7487439/9.7485201/9.7482963; setup_low<=KC_lower=True
+2026-11-07,20:07:14,video_reversal_2m,GBPUSD_otc,SELL,1,LOSS,-1.00,60,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794078060; pivot=1794078030; entry_bar=1794078090; expiry=120s; payout=52%; ATR-ratio=0.98; setup_OHLC=1.32285/1.3229/1.32256/1.32256; KC_upper/mid/lower=1.3228299/1.3219462/1.3210626; setup_high>=KC_upper=True
+2026-11-07,20:09:36,video_reversal_2m,CHFNOK_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794078030; pivot=1794078000; entry_bar=1794078090; expiry=120s; payout=91%; ATR-ratio=0.95; setup_OHLC=10.304/10.304/10.276/10.287; KC_upper/mid/lower=10.280456/10.211547/10.142638; setup_high>=KC_upper=True
+2026-11-07,20:28:43,video_reversal_2m,USDCAD_otc,SELL,1,WIN,+0.92,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794079290; pivot=1794079260; entry_bar=1794079350; expiry=120s; payout=92%; ATR-ratio=1.15; setup_OHLC=1.41159/1.41159/1.41105/1.41115; KC_upper/mid/lower=1.4113789/1.4106862/1.4099935; setup_high>=KC_upper=True; stoch_cross_ts=1794079290; prev_K/D=95.72/84.20; cross_K/D=90.82/90.82; bearish_cross_and_both_above_80=True
+2026-11-07,20:34:37,video_reversal_2m,USDPHP_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794079710; pivot=1794079680; entry_bar=1794079770; expiry=120s; payout=92%; ATR-ratio=0.91; setup_OHLC=57.84515/57.84536/57.8448/57.84489; KC_upper/mid/lower=57.845231/57.844057/57.842882; setup_high>=KC_upper=True; stoch_cross_ts=1794079710; prev_K/D=93.54/85.40; cross_K/D=85.41/87.71; bearish_cross_and_both_above_80=True
+2026-11-07,20:37:41,video_reversal_2m,USDCHF_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794079710; pivot=1794079680; entry_bar=1794079770; expiry=120s; payout=85%; ATR-ratio=0.90; setup_OHLC=0.79292/0.79357/0.79288/0.79338; KC_upper/mid/lower=0.79517997/0.79423816/0.79329634; setup_low<=KC_lower=True; stoch_cross_ts=1794079710; prev_K/D=3.65/5.83; cross_K/D=9.08/5.32; bullish_cross_and_both_below_20=True
+2026-11-07,21:00:19,video_reversal_2m,AUDNZD_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794081390; pivot=1794081390; entry_bar=1794081450; expiry=120s; payout=92%; ATR-ratio=0.93; setup_OHLC=1.21856/1.21977/1.21831/1.21928; KC_upper/mid/lower=1.2225982/1.2205782/1.2185582; setup_low<=KC_lower=True; stoch_cross_ts=1794081420; prev_K/D=8.92/9.40; cross_K/D=13.10/9.40; bullish_cross_and_both_below_20=True
+2026-11-07,21:18:25,video_reversal_2m,USDARS_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794082470; pivot=1794082470; entry_bar=1794082530; expiry=120s; payout=92%; ATR-ratio=1.03; setup_OHLC=1426.29/1426.47/1426.22/1426.22; KC_upper/mid/lower=1426.448/1425.8825/1425.3171; setup_high>=KC_upper=True; stoch_cross_ts=1794082500; prev_K/D=86.16/82.91; cross_K/D=81.08/83.44; bearish_cross_and_both_above_80=True
+2026-11-07,21:20:37,video_reversal_2m,EURJPY_otc,BUY,1,LOSS,-1.00,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794082500; pivot=1794082470; entry_bar=1794082530; expiry=120s; payout=84%; ATR-ratio=0.98; setup_OHLC=178.978/179.03/178.978/179.019; KC_upper/mid/lower=179.15939/179.07321/178.98703; setup_low<=KC_lower=True; stoch_cross_ts=1794082500; prev_K/D=8.58/8.66; cross_K/D=13.35/10.42; bullish_cross_and_both_below_20=True
+2026-11-07,21:27:27,video_reversal_2m,USDDZD_otc,BUY,1,WIN,+0.92,92,lower Keltner touch + bullish Stochastic cross + confirmed causal ZigZag low + live reversal; setup=1794082920; pivot=1794082890; entry_bar=1794082950; expiry=120s; payout=92%; ATR-ratio=1.01; setup_OHLC=132.051/132.094/132.045/132.082; KC_upper/mid/lower=132.25301/132.17028/132.08755; setup_low<=KC_lower=True; stoch_cross_ts=1794082920; prev_K/D=3.00/4.67; cross_K/D=6.10/4.47; bullish_cross_and_both_below_20=True
+2026-11-07,21:35:13,video_reversal_2m,OMRCNY_otc,SELL,1,WIN,+0.64,64,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794083340; pivot=1794083310; entry_bar=1794083370; expiry=120s; payout=56%; ATR-ratio=0.91; setup_OHLC=18.01077/18.01079/18.01064/18.01064; KC_upper/mid/lower=18.010776/18.010341/18.009907; setup_high>=KC_upper=True; stoch_cross_ts=1794083340; prev_K/D=97.06/90.83; cross_K/D=91.04/92.87; bearish_cross_and_both_above_80=True
+2026-11-07,21:39:37,video_reversal_2m,EURUSD_otc,SELL,1,LOSS,-1.00,92,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794083730; pivot=1794083700; entry_bar=1794083790; expiry=120s; payout=92%; ATR-ratio=1.02; setup_OHLC=1.1181/1.1181/1.1178/1.1178; KC_upper/mid/lower=1.1180993/1.1175902/1.1170811; setup_high>=KC_upper=True; stoch_cross_ts=1794083730; prev_K/D=95.10/85.79; cross_K/D=87.08/89.48; bearish_cross_and_both_above_80=True
+2026-11-07,21:43:27,video_reversal_2m,EURNZD_otc,SELL,1,WIN,+0.46,46,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794083760; pivot=1794083730; entry_bar=1794083790; expiry=120s; payout=38%; ATR-ratio=0.96; setup_OHLC=2.03901/2.03929/2.03849/2.03851; KC_upper/mid/lower=2.0385171/2.0364608/2.0344044; setup_high>=KC_upper=True; stoch_cross_ts=1794083730; prev_K/D=97.22/96.69; cross_K/D=95.80/96.90; bearish_cross_and_both_above_80=True
+2026-11-07,21:46:03,video_reversal_2m,CADJPY_otc,SELL,1,LOSS,-1.00,68,upper Keltner touch + bearish Stochastic cross + confirmed causal ZigZag high + live reversal; setup=1794083730; pivot=1794083730; entry_bar=1794083790; expiry=120s; payout=60%; ATR-ratio=0.87; setup_OHLC=111.774/111.823/111.757/111.765; KC_upper/mid/lower=111.78173/111.66155/111.54137; setup_high>=KC_upper=True; stoch_cross_ts=1794083730; prev_K/D=92.88/90.09; cross_K/D=91.48/92.32; bearish_cross_and_both_above_80=True

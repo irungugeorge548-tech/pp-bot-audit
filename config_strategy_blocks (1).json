@@ -1,0 +1,26 @@
+{
+  "strategies": {
+    "ema200_rsi_1m": {
+      "enabled": false,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "momentum_cci_ema_1m": {
+      "enabled": false,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {
+        "momentum_period": 13,
+        "cci_period": 18,
+        "ema_period": 28
+      }
+    }
+  }
+}

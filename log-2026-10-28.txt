@@ -1,0 +1,1123 @@
+[16:07:49] ==========================================================
+[16:07:49] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[16:07:49] strategies: rsi_1m, trend_scalp_15s
+[16:07:49] assets: 10 currency pairs
+[16:07:49] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[16:07:49] ==========================================================
+[16:07:49] Connecting...
+[16:09:23] Checking account mode...
+[16:09:23] CONNECTED | DEMO | mode=browser | balance=$0.00
+[16:09:23] CONNECTION ISSUE | browser socket not ready (page closed?)
+[16:09:23] Retry in 10s...
+[16:09:34] Connecting...
+[16:10:36] Checking account mode...
+[16:10:46] CONNECTED | DEMO | mode=browser | balance=$49568.98
+[16:11:01] SELF-TEST WARN | candles=0 balance=49568.98
+[16:11:49] CONNECTION ISSUE | browser socket not ready (page closed?)
+[16:11:49] Retry in 10s...
+[16:11:59] Connecting...
+[16:12:15] Checking account mode...
+[16:12:15] CONNECTED | DEMO | mode=browser | balance=$49568.98
+[16:12:30] SELF-TEST WARN | candles=0 balance=49568.98
+[16:12:30] SIGNAL | rsi_1m | EURUSD_otc | BUY | RSI=18.9
+[16:12:31] ORDER OPEN | rsi_1m | EURUSD_otc | BUY $1 | id=95882217
+[16:12:31] RSI | AUDUSD_otc | candle 1793200020 | RSI=39.5 closes=0.70172 0.70180 0.70157
+[16:12:32] RSI | NZDUSD_otc | candle 1793200020 | RSI=30.9 closes=0.57510 0.57473 0.57401
+[16:12:32] RSI | USDJPY_otc | candle 1793200020 | RSI=65.4 closes=159.07200 159.05300 159.06100
+[16:12:32] RSI | AUDJPY_otc | candle 1793200020 | RSI=46.9 closes=112.31800 112.25000 112.23400
+[16:12:33] RSI | EURJPY_otc | candle 1793200020 | RSI=50.8 closes=176.41900 176.36600 176.26300
+[16:12:33] RSI | GBPJPY_otc | candle 1793200020 | RSI=54.7 closes=217.95400 218.13800 218.25700
+[16:12:34] RSI | USDCAD_otc | candle 1793200020 | RSI=51.1 closes=1.41292 1.41297 1.41330
+[16:12:37] RSI | GBPUSD_otc | candle 1793200020 | RSI=60.3 closes=1.30226 1.30287 1.30266
+[16:13:30] TRADE CLOSE | rsi_1m | EURUSD_otc | WIN +0.92
+[16:15:11] ==========================================================
+[16:15:11] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[16:15:11] strategies: rsi_1m, trend_scalp_15s
+[16:15:11] assets: 10 currency pairs
+[16:15:11] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[16:15:11] ==========================================================
+[16:15:11] Connecting...
+[16:16:08] Checking account mode...
+[16:16:08] CONNECTED | DEMO | mode=browser | balance=$49569.90
+[16:16:23] SELF-TEST WARN | candles=0 balance=49569.90
+[16:16:36] RSI | GBPUSD_otc | candle 1793200020 | RSI=60.3 closes=1.30226 1.30287 1.30266
+[16:16:36] SIGNAL | trend_scalp_15s | GBPUSD_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[16:16:36] RSI | AUDUSD_otc | candle 1793200020 | RSI=39.4 closes=0.70172 0.70180 0.70157
+[16:16:36] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | BUY $1 | id=55937330
+[16:16:37] RSI | NZDUSD_otc | candle 1793200440 | RSI=40.9 closes=0.57478 0.57449 0.57442
+[16:16:38] RSI | USDJPY_otc | candle 1793200020 | RSI=65.5 closes=159.07200 159.05300 159.06100
+[16:16:38] RSI | AUDJPY_otc | candle 1793200020 | RSI=46.9 closes=112.31800 112.25000 112.23400
+[16:16:39] RSI | EURJPY_otc | candle 1793200440 | RSI=58.9 closes=176.28400 176.29200 176.35100
+[16:16:40] RSI | GBPJPY_otc | candle 1793200020 | RSI=54.7 closes=217.95400 218.13800 218.25700
+[16:16:40] RSI | USDCAD_otc | candle 1793200020 | RSI=51.1 closes=1.41292 1.41297 1.41330
+[16:16:40] SIGNAL | rsi_1m | EURGBP_otc | SELL | RSI=70.4
+[16:16:41] ORDER OPEN | rsi_1m | EURGBP_otc | SELL $1 | id=73864749
+[16:17:33] RSI | EURUSD_otc | candle 1793200440 | RSI=51.6 closes=1.09534 1.09544 1.09551
+[16:17:33] RSI | GBPUSD_otc | candle 1793200440 | RSI=55.6 closes=1.30197 1.30210 1.30263
+[16:17:36] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | WIN +0.92
+[16:17:36] RSI | USDJPY_otc | candle 1793200440 | RSI=65.7 closes=159.04500 159.05900 159.10700
+[16:17:37] RSI | AUDJPY_otc | candle 1793200440 | RSI=44.5 closes=112.12200 112.17800 112.17900
+[16:17:39] RSI | GBPJPY_otc | candle 1793200440 | RSI=60.7 closes=218.57400 218.74300 218.62200
+[16:17:39] RSI | USDCAD_otc | candle 1793200440 | RSI=44.8 closes=1.41334 1.41286 1.41289
+[16:17:40] TRADE CLOSE | rsi_1m | EURGBP_otc | LOSS -1.00
+[16:17:40] RSI | EURGBP_otc | candle 1793200440 | RSI=51.6 closes=0.81875 0.81896 0.81770
+[16:22:51] SIGNAL | trend_scalp_15s | AUDJPY_otc | BUY | MA6x above MA14 1x15s ago; SAR below
+[16:22:52] ORDER OPEN | trend_scalp_15s | AUDJPY_otc | BUY $1 | id=29496575
+[16:23:53] TRADE CLOSE | trend_scalp_15s | AUDJPY_otc | WIN +0.76
+[16:23:59] RSI | EURUSD_otc | candle 1793200860 | RSI=51.7 closes=1.09576 1.09614 1.09571
+[16:24:31] RSI | GBPUSD_otc | candle 1793200860 | RSI=54.5 closes=1.30298 1.30296 1.30274
+[16:24:32] SIGNAL | rsi_1m | AUDUSD_otc | BUY | RSI=28.2
+[16:24:32] ORDER OPEN | rsi_1m | AUDUSD_otc | BUY $1 | id=14690197
+[16:24:36] RSI | USDJPY_otc | candle 1793200860 | RSI=55.1 closes=159.09900 159.05300 159.07400
+[16:24:37] RSI | AUDJPY_otc | candle 1793200860 | RSI=46.7 closes=112.20200 112.12900 112.18600
+[16:24:38] RSI | EURJPY_otc | candle 1793200860 | RSI=56.5 closes=176.36000 176.35400 176.36400
+[16:24:39] RSI | GBPJPY_otc | candle 1793200860 | RSI=60.7 closes=218.75800 218.69000 218.69700
+[16:24:41] RSI | USDCAD_otc | candle 1793200860 | RSI=30.5 closes=1.41154 1.41123 1.41137
+[16:24:42] RSI | EURGBP_otc | candle 1793200860 | RSI=44.9 closes=0.81768 0.81796 0.81709
+[16:25:33] TRADE CLOSE | rsi_1m | AUDUSD_otc | LOSS -1.00
+[16:29:52] SIGNAL | trend_scalp_15s | NZDUSD_otc | SELL | MA6x below MA14 4x15s ago; SAR above
+[16:29:53] ORDER OPEN | trend_scalp_15s | NZDUSD_otc | SELL $1 | id=26580664
+[16:30:07] RSI | USDCAD_otc | candle 1793201280 | RSI=32.8 closes=1.41047 1.41055 1.41067
+[16:30:26] RSI | GBPUSD_otc | candle 1793201280 | RSI=42.0 closes=1.30073 1.30121 1.30127
+[16:30:27] SIGNAL | rsi_1m | NZDUSD_otc | BUY | RSI=28.0
+[16:30:27] ORDER OPEN | rsi_1m | NZDUSD_otc | BUY $1 | id=61141697
+[16:30:52] TRADE CLOSE | trend_scalp_15s | NZDUSD_otc | LOSS -1.00
+[16:31:00] RSI | EURUSD_otc | candle 1793201280 | RSI=43.0 closes=1.09559 1.09538 1.09521
+[16:31:04] RSI | GBPJPY_otc | candle 1793201280 | RSI=54.3 closes=218.67300 218.73800 218.66500
+[16:31:05] RSI | EURGBP_otc | candle 1793201280 | RSI=64.8 closes=0.81838 0.81911 0.81919
+[16:31:24] RSI | AUDUSD_otc | candle 1793201280 | RSI=38.6 closes=0.70020 0.70035 0.70021
+[16:31:28] TRADE CLOSE | rsi_1m | NZDUSD_otc | WIN +0.82
+[16:31:52] RSI | USDJPY_otc | candle 1793201280 | RSI=54.3 closes=159.12700 159.15900 159.10000
+[16:31:52] RSI | AUDJPY_otc | candle 1793201280 | RSI=55.5 closes=112.36200 112.35400 112.31700
+[16:31:53] RSI | EURJPY_otc | candle 1793201280 | RSI=46.5 closes=176.29400 176.26300 176.26400
+[16:36:56] SIGNAL | trend_scalp_15s | EURJPY_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[16:37:16] ORDER UNCONFIRMED | trend_scalp_15s | EURJPY_otc | SELL $1 | watching for the result...
+[16:37:25] RSI | GBPUSD_otc | candle 1793201700 | RSI=40.9 closes=1.30117 1.30031 1.30077
+[16:37:43] RSI | USDJPY_otc | candle 1793201700 | RSI=44.5 closes=159.07700 159.04500 159.02300
+[16:37:43] RSI | AUDJPY_otc | candle 1793201700 | RSI=36.7 closes=112.19900 112.13700 112.09900
+[16:37:45] RSI | EURJPY_otc | candle 1793201700 | RSI=37.0 closes=176.15600 176.14700 176.09600
+[16:37:47] RSI | EURUSD_otc | candle 1793201700 | RSI=52.7 closes=1.09565 1.09567 1.09562
+[16:38:05] RSI | GBPJPY_otc | candle 1793201700 | RSI=41.2 closes=218.76000 218.44500 218.25000
+[16:38:05] RSI | USDCAD_otc | candle 1793201700 | RSI=46.7 closes=1.41116 1.41128 1.41138
+[16:38:18] RSI | EURGBP_otc | candle 1793201700 | RSI=62.1 closes=0.81904 0.81930 0.81932
+[16:38:36] RSI | NZDUSD_otc | candle 1793201700 | RSI=36.2 closes=0.57171 0.57191 0.57201
+[16:39:31] RSI | AUDUSD_otc | candle 1793201700 | RSI=44.0 closes=0.69993 0.70022 0.70018
+[16:39:46] TRADE CLOSE | trend_scalp_15s | EURJPY_otc | UNKNOWN +0.00
+[16:43:58] SIGNAL | trend_scalp_15s | EURJPY_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[16:43:58] ORDER OPEN | trend_scalp_15s | EURJPY_otc | BUY $1 | id=74326348
+[16:44:02] RSI | EURUSD_otc | candle 1793202120 | RSI=43.7 closes=1.09569 1.09545 1.09531
+[16:44:10] RSI | USDCAD_otc | candle 1793202120 | RSI=50.7 closes=1.41199 1.41179 1.41169
+[16:44:16] SIGNAL | rsi_1m | EURGBP_otc | SELL | RSI=75.5
+[16:44:16] ORDER OPEN | rsi_1m | EURGBP_otc | SELL $1 | id=59886119
+[16:44:54] RSI | USDJPY_otc | candle 1793202120 | RSI=40.4 closes=158.96600 158.95400 158.97100
+[16:44:54] RSI | AUDJPY_otc | candle 1793202120 | RSI=58.8 closes=112.25500 112.38000 112.35100
+[16:44:55] RSI | EURJPY_otc | candle 1793202120 | RSI=37.8 closes=176.00500 176.07800 176.03600
+[16:44:58] TRADE CLOSE | trend_scalp_15s | EURJPY_otc | LOSS -1.00
+[16:45:06] RSI | GBPJPY_otc | candle 1793202120 | RSI=56.7 closes=218.44500 218.46700 218.78600
+[16:45:09] RSI | GBPUSD_otc | candle 1793202120 | RSI=38.6 closes=1.30096 1.30065 1.30017
+[16:45:17] TRADE CLOSE | rsi_1m | EURGBP_otc | WIN +0.92
+[16:45:22] SIGNAL | rsi_1m | AUDUSD_otc | BUY | RSI=22.4
+[16:45:22] ORDER OPEN | rsi_1m | AUDUSD_otc | BUY $1 | id=59909283
+[16:46:22] TRADE CLOSE | rsi_1m | AUDUSD_otc | WIN +0.77
+[16:50:55] RSI | AUDJPY_otc | candle 1793202540 | RSI=59.2 closes=112.44900 112.43300 112.42700
+[16:50:57] RSI | USDCAD_otc | candle 1793202540 | RSI=68.9 closes=1.41290 1.41295 1.41320
+[16:51:55] SIGNAL | rsi_1m | NZDUSD_otc | BUY | RSI=25.6
+[16:51:56] ORDER OPEN | rsi_1m | NZDUSD_otc | BUY $1 | id=77104192
+[16:51:56] RSI | USDJPY_otc | candle 1793202540 | RSI=53.6 closes=159.01800 159.05100 159.03900
+[16:51:58] RSI | EURJPY_otc | candle 1793202540 | RSI=48.6 closes=176.10300 176.08900 176.12300
+[16:51:59] RSI | GBPJPY_otc | candle 1793202540 | RSI=64.8 closes=219.02400 219.08700 219.20500
+[16:52:03] RSI | EURUSD_otc | candle 1793202540 | RSI=55.5 closes=1.09546 1.09595 1.09578
+[16:52:04] RSI | GBPUSD_otc | candle 1793202540 | RSI=50.8 closes=1.30141 1.30108 1.30111
+[16:52:05] RSI | EURGBP_otc | candle 1793202540 | RSI=59.7 closes=0.82076 0.82059 0.82075
+[16:52:52] RSI | AUDUSD_otc | candle 1793202540 | RSI=44.6 closes=0.69857 0.69875 0.69867
+[16:52:56] TRADE CLOSE | rsi_1m | NZDUSD_otc | LOSS -1.00
+[17:06:58] ==========================================================
+[17:06:58] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[17:06:58] strategies: rsi_1m, trend_scalp_15s
+[17:06:58] universe: ['currency'] >= 70% payout, max 12 pairs
+[17:06:58] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[17:06:58] ==========================================================
+[17:06:58] Connecting...
+[17:07:42] Checking account mode...
+[17:18:37] ==========================================================
+[17:18:37] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[17:18:37] strategies: rsi_1m, trend_scalp_15s
+[17:18:37] universe: ['currency'] >= 70% payout, max 12 pairs
+[17:18:37] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[17:18:37] ==========================================================
+[17:18:37] Connecting...
+[17:19:30] Checking account mode...
+[17:24:16] ==========================================================
+[17:24:16] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[17:24:16] strategies: rsi_1m, trend_scalp_15s
+[17:24:16] universe: ['currency'] >= 70% payout, max 12 pairs
+[17:24:16] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[17:24:16] ==========================================================
+[17:24:16] Connecting...
+[17:24:49] Checking account mode...
+[17:24:49] CONNECTED | DEMO | mode=browser | balance=$49569.09
+[17:25:04] SELF-TEST WARN | candles=0 balance=49569.09
+[17:25:04] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURTRY_otc, EURUSD_otc, KESUSD_otc, NGNUSD_otc, NZDJPY_otc, OMRCNY_otc, QARCNY_otc
+[17:25:04] RSI | EURUSD_otc | candle 1793204460 | RSI=54.4 closes=1.09563 1.09531 1.09549
+[17:25:05] RSI | GBPUSD_otc | candle 1793204460 | RSI=56.1 closes=1.30123 1.30139 1.30124
+[17:25:06] SIGNAL | trend_scalp_15s | GBPUSD_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[17:25:06] RSI | AUDUSD_otc | candle 1793204460 | RSI=49.3 closes=0.69759 0.69729 0.69760
+[17:25:06] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | SELL $1 | id=61616399
+[17:25:07] RSI | NZDUSD_otc | candle 1793204460 | RSI=36.6 closes=0.56853 0.56832 0.56810
+[17:25:08] RSI | USDJPY_otc | candle 1793204460 | RSI=56.9 closes=159.28200 159.20500 159.26600
+[17:25:09] RSI | AUDJPY_otc | candle 1793204460 | RSI=67.7 closes=112.85200 112.90800 112.96600
+[17:25:09] RSI | EURJPY_otc | candle 1793204460 | RSI=59.4 closes=176.30100 176.32800 176.32400
+[17:25:11] RSI | GBPJPY_otc | candle 1793204460 | RSI=45.3 closes=218.93800 218.87500 218.67700
+[17:25:12] RSI | USDCAD_otc | candle 1793204460 | RSI=66.1 closes=1.41490 1.41520 1.41496
+[17:25:13] RSI | EURGBP_otc | candle 1793204460 | RSI=47.3 closes=0.82123 0.82099 0.82082
+[17:26:06] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | LOSS -1.00
+[17:29:48] SIGNAL | trend_scalp_15s | EURUSD_otc | BUY | MA6x above MA14 3x15s ago; SAR below
+[17:29:49] ORDER OPEN | trend_scalp_15s | EURUSD_otc | BUY $1 | id=10120728
+[17:30:04] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURTRY_otc, EURUSD_otc, JODCNY_otc, KESUSD_otc, NGNUSD_otc, NZDJPY_otc, OMRCNY_otc
+[17:30:22] RSI | NZDUSD_otc | candle 1793204880 | RSI=51.0 closes=0.56880 0.56866 0.56901
+[17:30:49] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | LOSS -1.00
+[17:31:11] RSI | GBPJPY_otc | candle 1793204880 | RSI=55.7 closes=219.04600 219.17300 219.09100
+[17:31:13] RSI | EURUSD_otc | candle 1793204880 | RSI=60.7 closes=1.09596 1.09583 1.09624
+[17:31:14] RSI | GBPUSD_otc | candle 1793204880 | RSI=52.7 closes=1.30255 1.30232 1.30145
+[17:31:17] RSI | AUDUSD_otc | candle 1793204880 | RSI=56.8 closes=0.69799 0.69784 0.69819
+[17:31:20] RSI | USDJPY_otc | candle 1793204880 | RSI=53.8 closes=159.27600 159.28500 159.26800
+[17:31:20] SIGNAL | rsi_1m | AUDJPY_otc | SELL | RSI=74.3
+[17:31:20] RSI | EURJPY_otc | candle 1793204880 | RSI=60.0 closes=176.44600 176.39900 176.39100
+[17:31:20] ORDER OPEN | rsi_1m | AUDJPY_otc | SELL $1 | id=93653145
+[17:31:20] RSI | USDCAD_otc | candle 1793204880 | RSI=67.0 closes=1.41610 1.41617 1.41584
+[17:31:21] RSI | EURGBP_otc | candle 1793204880 | RSI=59.6 closes=0.82170 0.82188 0.82183
+[17:32:21] TRADE CLOSE | rsi_1m | AUDJPY_otc | LOSS -1.00
+[17:35:09] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURUSD_otc, JODCNY_otc, KESUSD_otc, NGNUSD_otc, NZDJPY_otc, OMRCNY_otc, USDBRL_otc
+[17:36:55] SIGNAL | trend_scalp_15s | GBPJPY_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[17:36:56] ORDER OPEN | trend_scalp_15s | GBPJPY_otc | SELL $1 | id=66135217
+[17:37:36] RSI | GBPJPY_otc | candle 1793205300 | RSI=54.6 closes=218.99900 219.10300 219.07300
+[17:37:58] TRADE CLOSE | trend_scalp_15s | GBPJPY_otc | LOSS -1.00
+[17:38:28] RSI | EURUSD_otc | candle 1793205300 | RSI=47.4 closes=1.09606 1.09581 1.09564
+[17:38:29] RSI | GBPUSD_otc | candle 1793205300 | RSI=50.3 closes=1.30176 1.30114 1.30138
+[17:38:31] RSI | AUDUSD_otc | candle 1793205300 | RSI=40.6 closes=0.69770 0.69730 0.69698
+[17:38:37] RSI | NZDUSD_otc | candle 1793205300 | RSI=66.6 closes=0.56982 0.57036 0.57049
+[17:38:50] SIGNAL | rsi_1m | AUDJPY_otc | SELL | RSI=78.6
+[17:38:50] ORDER OPEN | rsi_1m | AUDJPY_otc | SELL $1 | id=39849897
+[17:38:51] RSI | EURJPY_otc | candle 1793205300 | RSI=43.3 closes=176.22100 176.22600 176.21600
+[17:38:52] RSI | USDCAD_otc | candle 1793205300 | RSI=56.3 closes=1.41524 1.41490 1.41526
+[17:38:53] RSI | EURGBP_otc | candle 1793205300 | RSI=41.2 closes=0.81985 0.82018 0.82032
+[17:39:46] RSI | USDJPY_otc | candle 1793205300 | RSI=62.0 closes=159.26300 159.30200 159.33400
+[17:39:51] TRADE CLOSE | rsi_1m | AUDJPY_otc | WIN +0.90
+[17:40:09] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, CADCHF_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURUSD_otc, JODCNY_otc, KESUSD_otc, NGNUSD_otc, NZDJPY_otc, OMRCNY_otc
+[17:43:58] SKIP | trend_scalp_15s | USDCAD_otc | payout 61% < 70%
+[17:44:00] SIGNAL | trend_scalp_15s | EURGBP_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[17:44:01] ORDER OPEN | trend_scalp_15s | EURGBP_otc | SELL $1 | id=99187003
+[17:44:52] RSI | USDJPY_otc | candle 1793205720 | RSI=56.4 closes=159.34100 159.35600 159.32400
+[17:44:53] SIGNAL | rsi_1m | AUDJPY_otc | SELL | RSI=75.9
+[17:44:53] RSI | EURJPY_otc | candle 1793205720 | RSI=61.6 closes=176.33100 176.35700 176.39800
+[17:44:53] ORDER OPEN | rsi_1m | AUDJPY_otc | SELL $1 | id=82476937
+[17:44:54] RSI | GBPJPY_otc | candle 1793205720 | RSI=56.0 closes=219.10700 218.94400 219.18700
+[17:44:54] RSI | USDCAD_otc | candle 1793205720 | RSI=61.9 closes=1.41588 1.41574 1.41592
+[17:44:59] RSI | EURGBP_otc | candle 1793205720 | RSI=55.6 closes=0.82142 0.82189 0.82146
+[17:45:02] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | LOSS -1.00
+[17:45:17] UNIVERSE | trading 12 pairs >= 70%: GBPJPY_otc, AUDCAD_otc, AUDUSD_otc, CADCHF_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURUSD_otc, JODCNY_otc, KESUSD_otc, NGNUSD_otc, NZDJPY_otc
+[17:45:18] RSI | EURUSD_otc | candle 1793205720 | RSI=50.8 closes=1.09532 1.09552 1.09573
+[17:45:21] RSI | GBPUSD_otc | candle 1793205720 | RSI=50.2 closes=1.30286 1.30186 1.30165
+[17:45:40] RSI | AUDUSD_otc | candle 1793205720 | RSI=40.3 closes=0.69667 0.69693 0.69679
+[17:45:50] RSI | NZDUSD_otc | candle 1793205720 | RSI=54.4 closes=0.57017 0.57006 0.56995
+[17:45:54] TRADE CLOSE | rsi_1m | AUDJPY_otc | LOSS -1.00
+[17:51:18] SKIP | trend_scalp_15s | GBPJPY_otc | payout 67% < 70%
+[17:51:19] RSI | USDCAD_otc | candle 1793206140 | RSI=66.3 closes=1.41743 1.41715 1.41700
+[17:51:19] SKIP | trend_scalp_15s | USDCAD_otc | payout 63% < 70%
+[17:51:22] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDUSD_otc, CADCHF_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURUSD_otc, JODCNY_otc, KESUSD_otc, NGNUSD_otc, OMRCNY_otc, USDBRL_otc
+[17:51:23] SIGNAL | trend_scalp_15s | EURUSD_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[17:51:23] RSI | GBPUSD_otc | candle 1793206140 | RSI=58.8 closes=1.30266 1.30237 1.30277
+[17:51:23] ORDER OPEN | trend_scalp_15s | EURUSD_otc | BUY $1 | id=61316199
+[17:51:29] RSI | NZDUSD_otc | candle 1793206140 | RSI=63.7 closes=0.57087 0.57083 0.57102
+[17:51:30] RSI | USDJPY_otc | candle 1793206140 | RSI=50.9 closes=159.35200 159.32100 159.31500
+[17:51:30] SIGNAL | rsi_1m | AUDJPY_otc | SELL | RSI=71.3
+[17:51:31] ORDER OPEN | rsi_1m | AUDJPY_otc | SELL $1 | id=54041599
+[17:53:33] TRADE CLOSE | rsi_1m | AUDJPY_otc | WIN +0.90
+[17:53:33] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | LOSS -1.00
+[17:55:32] RSI | GBPJPY_otc | candle 1793206140 | RSI=63.0 closes=219.47800 219.52800 219.51100
+[17:55:45] RSI | EURGBP_otc | candle 1793206140 | RSI=53.8 closes=0.82117 0.82092 0.82154
+[17:55:55] RSI | EURUSD_otc | candle 1793206140 | RSI=55.2 closes=1.09543 1.09556 1.09602
+[17:56:15] RSI | AUDUSD_otc | candle 1793206140 | RSI=36.6 closes=0.69563 0.69585 0.69601
+[17:56:22] RSI | EURJPY_otc | candle 1793206140 | RSI=66.0 closes=176.61600 176.56400 176.58700
+[17:56:25] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDUSD_otc, CADCHF_otc, CADJPY_otc, EURCHF_otc, EURGBP_otc, JODCNY_otc, KESUSD_otc, LBPUSD_otc, NGNUSD_otc, OMRCNY_otc, USDBDT_otc
+[17:57:52] SKIP | trend_scalp_15s | USDCAD_otc | payout 53% < 70%
+[17:57:52] SIGNAL | trend_scalp_15s | EURGBP_otc | SELL | MA6x below MA14 2x15s ago; SAR above
+[17:57:52] ORDER OPEN | trend_scalp_15s | EURGBP_otc | SELL $1 | id=15023430
+[17:58:13] RSI | NZDUSD_otc | candle 1793206560 | RSI=50.7 closes=0.56932 0.56958 0.57003
+[17:58:18] RSI | USDJPY_otc | candle 1793206560 | RSI=57.4 closes=159.30100 159.35800 159.36300
+[17:58:24] RSI | AUDJPY_otc | candle 1793206560 | RSI=54.0 closes=113.49100 113.53200 113.48400
+[17:58:52] RSI | EURUSD_otc | candle 1793206560 | RSI=42.9 closes=1.09513 1.09525 1.09507
+[17:58:52] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | LOSS -1.00
+[17:59:07] RSI | GBPUSD_otc | candle 1793206560 | RSI=51.2 closes=1.30383 1.30335 1.30274
+[17:59:11] RSI | AUDUSD_otc | candle 1793206560 | RSI=47.3 closes=0.69621 0.69624 0.69626
+[17:59:23] RSI | EURJPY_otc | candle 1793206560 | RSI=55.2 closes=176.54700 176.55400 176.51400
+[17:59:37] RSI | GBPJPY_otc | candle 1793206560 | RSI=65.5 closes=219.42800 219.45400 219.70200
+[17:59:38] SKIP | rsi_1m | USDCAD_otc | payout 53% < 70%
+[17:59:38] RSI | EURGBP_otc | candle 1793206560 | RSI=49.9 closes=0.82147 0.82166 0.82126
+[18:20:17] ==========================================================
+[18:20:17] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[18:20:17] strategies: rsi_1m, trend_scalp_15s
+[18:20:17] universe: ['currency'] >= 70% payout, max 12 pairs
+[18:20:17] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[18:20:17] ==========================================================
+[18:20:17] Connecting...
+[21:40:01] ==========================================================
+[21:40:01] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[21:40:01] strategies: rsi_1m, trend_scalp_15s
+[21:40:01] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:40:01] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[21:40:01] ==========================================================
+[21:40:01] Connecting...
+[21:40:47] Checking account mode...
+[21:49:30] ==========================================================
+[21:49:30] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[21:49:30] strategies: rsi_1m, trend_scalp_15s
+[21:49:30] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:49:30] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[21:49:30] ==========================================================
+[21:49:30] Connecting...
+[21:50:02] Checking account mode...
+[21:50:02] CONNECTED | DEMO | mode=browser | balance=$49562.89
+[21:50:03] SELF-TEST PASS | candles + balance OK
+[21:50:03] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDUSD_otc, EURCHF_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, EURRUB_otc, EURUSD_otc, GBPAUD_otc, GBPUSD_otc, NGNUSD_otc, QARCNY_otc
+[21:50:03] RSI | EURUSD_otc | candle 1793220120 | RSI=45.7 closes=1.09703 1.09702 1.09657
+[21:50:16] RSI | GBPUSD_otc | candle 1793220120 | RSI=57.3 closes=1.30739 1.30660 1.30613
+[21:50:17] RSI | AUDUSD_otc | candle 1793220120 | RSI=62.6 closes=0.70173 0.70138 0.70206
+[21:50:18] RSI | NZDUSD_otc | candle 1793220120 | RSI=37.8 closes=0.57728 0.57724 0.57711
+[21:50:19] RSI | USDJPY_otc | candle 1793220120 | RSI=44.0 closes=159.26900 159.26700 159.23100
+[21:50:19] SIGNAL | trend_scalp_15s | USDJPY_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[21:50:20] RSI | AUDJPY_otc | candle 1793220120 | RSI=57.6 closes=113.54300 113.53000 113.52800
+[21:50:20] ORDER OPEN | trend_scalp_15s | USDJPY_otc | SELL $1 | id=88165444
+[21:50:21] RSI | EURJPY_otc | candle 1793220120 | RSI=35.0 closes=175.96700 175.92500 175.94900
+[21:50:22] RSI | GBPJPY_otc | candle 1793220120 | RSI=41.4 closes=218.19100 218.39800 218.25400
+[21:50:23] RSI | USDCAD_otc | candle 1793220120 | RSI=65.4 closes=1.41803 1.41847 1.41879
+[21:50:25] RSI | EURGBP_otc | candle 1793220120 | RSI=63.4 closes=0.82286 0.82274 0.82282
+[21:51:19] TRADE CLOSE | trend_scalp_15s | USDJPY_otc | LOSS -1.00
+[21:52:17] RSI | GBPUSD_otc | candle 1793220540 | RSI=61.3 closes=1.30675 1.30640 1.30682
+[21:52:18] RSI | AUDUSD_otc | candle 1793220540 | RSI=64.4 closes=0.70200 0.70208 0.70278
+[21:52:19] RSI | NZDUSD_otc | candle 1793220540 | RSI=33.8 closes=0.57662 0.57634 0.57640
+[21:52:32] RSI | USDJPY_otc | candle 1793220540 | RSI=48.2 closes=159.22900 159.20000 159.22600
+[21:52:33] RSI | AUDJPY_otc | candle 1793220540 | RSI=50.4 closes=113.53900 113.51800 113.48200
+[21:52:34] RSI | EURJPY_otc | candle 1793220540 | RSI=35.1 closes=175.97500 175.93200 175.90400
+[21:52:35] RSI | GBPJPY_otc | candle 1793220540 | RSI=48.1 closes=218.17200 218.25500 218.36200
+[21:52:36] RSI | USDCAD_otc | candle 1793220540 | RSI=61.8 closes=1.41869 1.41880 1.41910
+[21:52:38] SIGNAL | rsi_1m | EURGBP_otc | SELL | RSI=71.8
+[21:52:38] ORDER OPEN | rsi_1m | EURGBP_otc | SELL $1 | id=58638363
+[21:53:14] RSI | EURUSD_otc | candle 1793220540 | RSI=38.7 closes=1.09690 1.09620 1.09595
+[21:53:38] TRADE CLOSE | rsi_1m | EURGBP_otc | WIN +0.92
+[21:54:57] ==========================================================
+[21:54:57] QX MULTI-STRATEGY ENGINE v4 | GUARDIAN | QUOTEX DEMO ONLY
+[21:54:57] strategies: rsi_1m, trend_scalp_15s
+[21:54:57] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:54:57] limits: daily loss -$3000.0 | max 300 trades/day (edit via limits_qx.txt)
+[21:54:57] ==========================================================
+[21:54:57] Connecting...
+[21:55:03] Checking account mode...
+[21:55:03] CONNECTED | DEMO | mode=browser | balance=$9683.40
+[21:55:04] SELF-TEST PASS | candles + balance OK
+[21:55:10] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, CADJPY
+[21:55:10] RSI | GBPUSD | candle 1793213640 | RSI=57.1 closes=1.33261 1.33238 1.33251
+[21:55:11] RSI | EURUSD | candle 1793213640 | RSI=57.1 closes=1.11564 1.11550 1.11560
+[21:55:12] RSI | AUDUSD | candle 1793213640 | RSI=57.0 closes=0.70502 0.70503 0.70517
+[21:55:13] RSI | USDJPY | candle 1793213640 | RSI=39.5 closes=157.94800 157.98400 157.89300
+[21:55:15] RSI | USDCAD | candle 1793213640 | RSI=30.1 closes=1.40102 1.40108 1.40050
+[21:55:16] RSI | EURGBP | candle 1793213640 | RSI=55.2 closes=0.83718 0.83719 0.83722
+[21:55:16] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDUSD_otc, EURCHF_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, EURRUB_otc, EURUSD_otc, GBPAUD_otc, GBPUSD_otc, NGNUSD_otc, QARCNY_otc
+[21:55:16] RSI | AUDJPY | candle 1793213640 | RSI=54.8 closes=111.39200 111.41000 111.41600
+[21:55:17] RSI | GBPJPY | candle 1793213640 | RSI=48.5 closes=210.53600 210.54400 210.52200
+[21:55:18] RSI | EURJPY | candle 1793213640 | RSI=53.9 closes=176.26400 176.27000 176.27000
+[21:57:55] SIGNAL | trend_scalp_15s | AUDUSD_otc | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:57:55] ORDER OPEN | trend_scalp_15s | AUDUSD_otc | BUY $1 | id=16585230
+[21:58:55] TRADE CLOSE | trend_scalp_15s | AUDUSD_otc | WIN +0.92
+[22:04:00] ==========================================================
+[22:04:00] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[22:04:00] strategies: rsi_1m, trend_scalp_15s
+[22:04:00] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:04:00] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[22:04:00] ==========================================================
+[22:04:00] Connecting...
+[22:16:44] ==========================================================
+[22:16:44] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[22:16:44] strategies: rsi_1m, trend_scalp_15s
+[22:16:44] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:16:44] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[22:16:44] ==========================================================
+[22:16:44] Connecting...
+[22:35:45] ==========================================================
+[22:35:45] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[22:35:45] strategies: rsi_1m, trend_scalp_15s
+[22:35:45] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:35:45] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[22:35:45] ==========================================================
+[22:35:45] Connecting...
+[22:36:32] Checking account mode...
+[22:36:32] CONNECTED | DEMO | mode=browser | balance=$49563.73
+[22:36:47] SELF-TEST WARN | candles=0 balance=49563.73
+[22:36:47] UNIVERSE | trading 12 pairs >= 70%: AUDNZD_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, EURRUB_otc, GBPAUD_otc, OMRCNY_otc, QARCNY_otc, USDCAD_otc, USDCNH_otc, USDIDR_otc, USDMXN_otc
+[22:36:47] RSI | EURUSD_otc | candle 1793222880 | RSI=56.3 closes=1.09702 1.09702 1.09722
+[22:36:48] SIGNAL | rsi_1m | GBPUSD_otc | BUY | RSI=21.7
+[22:36:49] SIGNAL | trend_scalp_15s | GBPUSD_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[22:36:49] ORDER OPEN | rsi_1m | GBPUSD_otc | BUY $1 | id=78084669
+[22:36:49] RSI | AUDUSD_otc | candle 1793222880 | RSI=53.7 closes=0.70368 0.70387 0.70417
+[22:36:49] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | BUY $1 | id=38295670
+[22:36:50] RSI | NZDUSD_otc | candle 1793222880 | RSI=42.9 closes=0.57856 0.57851 0.57798
+[22:36:51] RSI | USDJPY_otc | candle 1793222880 | RSI=56.6 closes=159.41000 159.41900 159.44400
+[22:36:52] RSI | AUDJPY_otc | candle 1793223300 | RSI=63.2 closes=113.66700 113.67300 113.70100
+[22:36:55] RSI | EURJPY_otc | candle 1793222880 | RSI=47.3 closes=175.68400 175.71100 175.72500
+[22:36:56] RSI | GBPJPY_otc | candle 1793223300 | RSI=63.9 closes=219.64000 219.55100 219.65300
+[22:36:58] RSI | USDCAD_otc | candle 1793222880 | RSI=59.6 closes=1.41945 1.41967 1.41958
+[22:37:07] ==========================================================
+[22:37:07] QX MULTI-STRATEGY ENGINE v4 | GUARDIAN | QUOTEX DEMO ONLY
+[22:37:07] strategies: rsi_1m, trend_scalp_15s
+[22:37:07] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:37:07] limits: daily loss -$3000.0 | max 300 trades/day (edit via limits_qx.txt)
+[22:37:07] ==========================================================
+[22:37:07] Connecting...
+[22:37:14] Checking account mode...
+[22:37:14] CONNECTED | DEMO | mode=browser | balance=$9683.40
+[22:37:14] SELF-TEST PASS | candles + balance OK
+[22:37:20] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF
+[22:37:21] RSI | GBPUSD | candle 1793216040 | RSI=55.0 closes=1.33258 1.33293 1.33283
+[22:37:22] RSI | EURUSD | candle 1793216040 | RSI=54.0 closes=1.11572 1.11599 1.11594
+[22:37:23] RSI | AUDUSD | candle 1793216040 | RSI=54.5 closes=0.70549 0.70562 0.70555
+[22:37:24] RSI | USDJPY | candle 1793216040 | RSI=45.5 closes=157.86200 157.83800 157.85400
+[22:37:25] RSI | USDCAD | candle 1793216040 | RSI=41.9 closes=1.40013 1.39987 1.39984
+[22:37:26] RSI | EURGBP | candle 1793216040 | RSI=46.8 closes=0.83723 0.83722 0.83725
+[22:37:27] RSI | AUDJPY | candle 1793216040 | RSI=48.7 closes=111.39400 111.38500 111.38600
+[22:37:28] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[22:37:28] RSI | GBPJPY | candle 1793216040 | RSI=44.3 closes=210.41800 210.41600 210.40900
+[22:37:29] RSI | EURJPY | candle 1793216040 | RSI=42.4 closes=176.17400 176.17500 176.17000
+[22:37:46] RSI | AUDUSD_otc | candle 1793223300 | RSI=30.8 closes=0.70349 0.70279 0.70245
+[22:37:47] RSI | NZDUSD_otc | candle 1793223300 | RSI=38.9 closes=0.57760 0.57760 0.57759
+[22:37:48] RSI | USDJPY_otc | candle 1793223300 | RSI=50.0 closes=159.47800 159.44900 159.42100
+[22:37:49] TRADE CLOSE | rsi_1m | GBPUSD_otc | WIN +0.92
+[22:37:50] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | WIN +0.92
+[22:37:54] RSI | EURJPY_otc | candle 1793223300 | RSI=69.3 closes=175.94400 175.95700 176.04300
+[22:37:56] RSI | USDCAD_otc | candle 1793223300 | RSI=32.3 closes=1.41777 1.41730 1.41720
+[22:37:58] RSI | EURGBP_otc | candle 1793223300 | RSI=61.4 closes=0.82619 0.82627 0.82649
+[22:38:58] RSI | EURUSD_otc | candle 1793223300 | RSI=38.6 closes=1.09566 1.09603 1.09582
+[22:39:00] RSI | GBPUSD_otc | candle 1793223300 | RSI=40.0 closes=1.30355 1.30318 1.30382
+[22:39:45] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:39:46] SIGNAL | trend_scalp_15s | NZDUSD | BUY | MA6x above MA14 1x15s ago; SAR below
+[22:39:47] ORDER FAILED | trend_scalp_15s | NZDUSD | Order rejected: {'error': 'unexpected', 'amount': 1, 'requestId': 1793216386}
+[22:40:21] RSI | GBPUSD | candle 1793216340 | RSI=43.8 closes=1.33202 1.33207 1.33212
+[22:40:22] RSI | EURUSD | candle 1793216340 | RSI=41.0 closes=1.11517 1.11511 1.11518
+[22:40:22] RSI | AUDUSD | candle 1793216340 | RSI=45.2 closes=0.70510 0.70510 0.70517
+[22:40:22] RSI | USDJPY | candle 1793216340 | RSI=63.0 closes=157.94000 157.97800 157.97200
+[22:40:23] RSI | USDCAD | candle 1793216340 | RSI=45.9 closes=1.40009 1.40021 1.40000
+[22:40:24] RSI | EURGBP | candle 1793216340 | RSI=32.6 closes=0.83719 0.83712 0.83710
+[22:40:24] RSI | AUDJPY | candle 1793216340 | RSI=59.5 closes=111.40000 111.40900 111.41500
+[22:40:25] RSI | GBPJPY | candle 1793216340 | RSI=64.6 closes=210.45000 210.45400 210.47300
+[22:40:25] RSI | EURJPY | candle 1793216340 | RSI=52.0 closes=176.19000 176.19200 176.19300
+[22:41:02] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:41:17] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:41:23] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:41:32] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:41:38] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:41:54] UNIVERSE | trading 12 pairs >= 70%: GBPJPY_otc, AUDNZD_otc, EURGBP_otc, EURNZD_otc, EURRUB_otc, GBPAUD_otc, OMRCNY_otc, QARCNY_otc, USDCAD_otc, USDCNH_otc, USDIDR_otc, USDINR_otc
+[22:41:55] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:43:49] RSI | EURUSD_otc | candle 1793223720 | RSI=45.4 closes=1.09594 1.09591 1.09607
+[22:43:55] SIGNAL | trend_scalp_15s | AUDUSD_otc | BUY | MA6x above MA14 2x15s ago; SAR below
+[22:43:55] ORDER OPEN | trend_scalp_15s | AUDUSD_otc | BUY $1 | id=94225707
+[22:44:04] ==========================================================
+[22:44:04] QX MULTI-STRATEGY ENGINE v4 | GUARDIAN | QUOTEX DEMO ONLY
+[22:44:04] strategies: rsi_1m, trend_scalp_15s
+[22:44:04] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:44:04] limits: daily loss -$3000.0 | max 300 trades/day (edit via limits_qx.txt)
+[22:44:04] ==========================================================
+[22:44:04] Connecting...
+[22:44:09] Checking account mode...
+[22:44:09] CONNECTED | DEMO | mode=browser | balance=$9683.40
+[22:44:10] SELF-TEST PASS | candles + balance OK
+[22:44:15] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF
+[22:44:16] RSI | GBPUSD | candle 1793216340 | RSI=43.8 closes=1.33202 1.33207 1.33212
+[22:44:17] RSI | EURUSD | candle 1793216340 | RSI=41.0 closes=1.11517 1.11511 1.11518
+[22:44:18] RSI | AUDUSD | candle 1793216340 | RSI=45.2 closes=0.70510 0.70510 0.70517
+[22:44:19] RSI | USDJPY | candle 1793216340 | RSI=63.0 closes=157.94000 157.97800 157.97200
+[22:44:21] RSI | USDCAD | candle 1793216340 | RSI=45.9 closes=1.40009 1.40021 1.40000
+[22:44:21] RSI | EURGBP | candle 1793216340 | RSI=32.6 closes=0.83719 0.83712 0.83710
+[22:44:22] RSI | AUDJPY | candle 1793216340 | RSI=59.5 closes=111.40000 111.40900 111.41500
+[22:44:25] RSI | GBPJPY | candle 1793216340 | RSI=64.6 closes=210.45000 210.45400 210.47300
+[22:44:26] RSI | EURJPY | candle 1793216340 | RSI=52.0 closes=176.19000 176.19200 176.19300
+[22:44:46] RSI | NZDUSD_otc | candle 1793223720 | RSI=31.5 closes=0.57685 0.57660 0.57644
+[22:44:47] RSI | USDJPY_otc | candle 1793223720 | RSI=48.3 closes=159.38600 159.36200 159.39900
+[22:44:48] RSI | AUDJPY_otc | candle 1793223720 | RSI=34.8 closes=113.34000 113.36100 113.36200
+[22:44:49] RSI | EURJPY_otc | candle 1793223720 | RSI=61.2 closes=176.09400 176.13200 176.08800
+[22:44:49] RSI | GBPJPY_otc | candle 1793223720 | RSI=45.6 closes=219.17400 219.33000 219.17600
+[22:44:50] SIGNAL | rsi_1m | USDCAD_otc | BUY | RSI=27.9
+[22:44:51] RSI | EURGBP_otc | candle 1793223720 | RSI=64.2 closes=0.82746 0.82711 0.82726
+[22:44:51] ORDER OPEN | rsi_1m | USDCAD_otc | BUY $1 | id=68564622
+[22:44:54] RSI | GBPUSD_otc | candle 1793223720 | RSI=45.4 closes=1.30473 1.30352 1.30390
+[22:44:55] RSI | AUDUSD_otc | candle 1793223720 | RSI=34.9 closes=0.70246 0.70244 0.70235
+[22:44:56] TRADE CLOSE | trend_scalp_15s | AUDUSD_otc | WIN +0.81
+[22:45:13] RSI | GBPUSD | candle 1793216640 | RSI=46.0 closes=1.33201 1.33212 1.33213
+[22:45:13] RSI | EURUSD | candle 1793216640 | RSI=43.0 closes=1.11504 1.11514 1.11515
+[22:45:16] RSI | AUDUSD | candle 1793216640 | RSI=48.5 closes=0.70505 0.70517 0.70521
+[22:45:17] RSI | USDJPY | candle 1793216640 | RSI=54.3 closes=157.96800 157.96400 157.94700
+[22:45:18] RSI | USDCAD | candle 1793216640 | RSI=39.1 closes=1.40000 1.39980 1.39960
+[22:45:18] RSI | EURGBP | candle 1793216640 | RSI=34.0 closes=0.83710 0.83710 0.83710
+[22:45:24] RSI | AUDJPY | candle 1793216640 | RSI=56.3 closes=111.41300 111.40600 111.41100
+[22:45:25] RSI | GBPJPY | candle 1793216640 | RSI=51.3 closes=210.47500 210.45700 210.44600
+[22:45:25] RSI | EURJPY | candle 1793216640 | RSI=41.7 closes=176.18800 176.17800 176.16900
+[22:45:39] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:45:51] TRADE CLOSE | rsi_1m | USDCAD_otc | WIN +0.92
+[22:45:55] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:46:10] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:46:27] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:47:05] UNIVERSE | trading 12 pairs >= 70%: AUDNZD_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, EURRUB_otc, GBPAUD_otc, OMRCNY_otc, QARCNY_otc, USDCAD_otc, USDCNH_otc, USDIDR_otc, USDMXN_otc
+[22:47:44] SIGNAL | trend_scalp_15s | NZDUSD | SELL | MA6x below MA14 1x15s ago; SAR above
+[22:47:45] ORDER FAILED | trend_scalp_15s | NZDUSD | Order rejected: {'error': 'unexpected', 'amount': 1, 'requestId': 1793216864}
+[22:47:45] REJECT FALLBACK | NZDUSD refused (Order rejected: {'error': 'unexpected', 'amount': ) - preferring OTC twin for NZDUSD
+[22:48:17] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:48:30] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:48:34] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:48:48] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:48:59] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:49:16] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF
+[22:49:34] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:49:49] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:50:03] RSI | GBPUSD | candle 1793216940 | RSI=55.2 closes=1.33224 1.33222 1.33252
+[22:50:04] RSI | EURUSD | candle 1793216940 | RSI=52.2 closes=1.11525 1.11521 1.11548
+[22:50:05] RSI | AUDUSD | candle 1793216940 | RSI=57.7 closes=0.70539 0.70537 0.70552
+[22:50:06] RSI | USDJPY | candle 1793216940 | RSI=50.2 closes=157.95300 157.94400 157.92900
+[22:50:07] RSI | USDCAD | candle 1793216940 | RSI=36.6 closes=1.39947 1.39952 1.39943
+[22:50:17] RSI | EURGBP | candle 1793216940 | RSI=36.8 closes=0.83710 0.83711 0.83710
+[22:50:17] RSI | AUDJPY | candle 1793216940 | RSI=63.6 closes=111.42500 111.43000 111.43400
+[22:50:17] RSI | GBPJPY | candle 1793216940 | RSI=56.1 closes=210.45600 210.45000 210.46100
+[22:50:18] RSI | EURJPY | candle 1793216940 | RSI=50.2 closes=176.18100 176.17400 176.18500
+[22:50:56] RSI | USDJPY_otc | candle 1793224140 | RSI=60.1 closes=159.45900 159.46500 159.47400
+[22:51:02] SKIP | trend_scalp_15s | EURUSD_otc | payout 62% < 70%
+[22:51:10] RSI | AUDUSD_otc | candle 1793224140 | RSI=49.9 closes=0.70353 0.70321 0.70315
+[22:51:20] RSI | GBPUSD_otc | candle 1793224140 | RSI=44.2 closes=1.30343 1.30370 1.30356
+[22:51:24] SKIP | trend_scalp_15s | USDCAD | payout 40% < 70%
+[22:51:55] RSI | AUDJPY_otc | candle 1793224140 | RSI=38.0 closes=113.31900 113.33800 113.31100
+[22:52:04] SKIP | trend_scalp_15s | EURUSD | payout 65% < 70%
+[22:52:06] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, IRRUSD_otc, OMRCNY_otc, QARCNY_otc, SYPUSD_otc, USDCAD_otc, USDCNH_otc, USDCOP_otc
+[22:52:07] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:52:10] RSI | EURJPY_otc | candle 1793224140 | RSI=62.4 closes=176.06500 176.09700 176.13600
+[22:52:10] RSI | GBPJPY_otc | candle 1793224140 | RSI=54.7 closes=219.00400 219.11900 219.37700
+[22:52:15] RSI | USDCAD_otc | candle 1793224140 | RSI=33.0 closes=1.41676 1.41658 1.41596
+[22:52:15] RSI | EURGBP_otc | candle 1793224140 | RSI=53.3 closes=0.82798 0.82740 0.82700
+[22:52:17] RSI | EURUSD_otc | candle 1793224140 | RSI=35.9 closes=1.09483 1.09484 1.09512
+[22:52:23] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:52:39] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:52:40] SKIP | trend_scalp_15s | USDCAD | payout 40% < 70%
+[22:52:59] SIGNAL | rsi_1m | NZDUSD_otc | BUY | RSI=22.0
+[22:53:00] ORDER OPEN | rsi_1m | NZDUSD_otc | BUY $1 | id=19591271
+[22:54:00] TRADE CLOSE | rsi_1m | NZDUSD_otc | LOSS -1.00
+[22:54:18] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF, CADCHF_otc
+[22:54:21] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:54:36] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:54:50] SKIP | trend_scalp_15s | USDCAD | payout 40% < 70%
+[22:55:03] SKIP | trend_scalp_15s | GBPUSD | payout 45% < 70%
+[22:55:05] SKIP | trend_scalp_15s | USDCAD | payout 40% < 70%
+[22:55:05] RSI | EURGBP | candle 1793217240 | RSI=44.6 closes=0.83720 0.83716 0.83713
+[22:55:06] RSI | AUDJPY | candle 1793217240 | RSI=64.8 closes=111.45400 111.45700 111.44800
+[22:55:07] RSI | GBPJPY | candle 1793217240 | RSI=63.3 closes=210.48600 210.49100 210.49400
+[22:55:08] RSI | EURJPY | candle 1793217240 | RSI=61.1 closes=176.22400 176.22400 176.21800
+[22:55:20] SKIP | trend_scalp_15s | GBPUSD | payout 45% < 70%
+[22:55:21] SIGNAL | trend_scalp_15s | USDJPY | SELL | MA6x below MA14 3x15s ago; SAR above
+[22:55:21] ORDER OPEN | trend_scalp_15s | USDJPY | SELL $1 | id=1793217321
+[22:55:54] RSI | GBPUSD | candle 1793217240 | RSI=49.1 closes=1.33218 1.33222 1.33227
+[22:55:54] RSI | EURUSD | candle 1793217240 | RSI=47.8 closes=1.11533 1.11533 1.11533
+[22:55:54] RSI | AUDUSD | candle 1793217240 | RSI=51.6 closes=0.70541 0.70541 0.70539
+[22:55:55] RSI | USDJPY | candle 1793217240 | RSI=60.7 closes=157.97800 157.99200 157.98800
+[22:55:59] RSI | USDCAD | candle 1793217240 | RSI=47.7 closes=1.39960 1.39976 1.39973
+[22:56:22] TRADE CLOSE | trend_scalp_15s | USDJPY | WIN +0.76
+[22:56:22] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:56:37] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:56:52] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:57:00] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:57:08] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[22:57:14] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, IRRUSD_otc, OMRCNY_otc, QARCNY_otc, USDCAD_otc, USDCNH_otc, USDMYR_otc, USDPKR_otc
+[22:57:16] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:57:23] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[22:57:33] SKIP | trend_scalp_15s | AUDUSD | payout 48% < 70%
+[22:57:49] SIGNAL | trend_scalp_15s | NZDUSD_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[22:57:50] ORDER OPEN | trend_scalp_15s | NZDUSD_otc | SELL $1 | id=56433213
+[22:57:53] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:58:08] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:58:23] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:58:37] RSI | USDCAD_otc | candle 1793224560 | RSI=45.4 closes=1.41719 1.41704 1.41669
+[22:58:40] SKIP | trend_scalp_15s | EURGBP | payout 40% < 70%
+[22:58:50] TRADE CLOSE | trend_scalp_15s | NZDUSD_otc | LOSS -1.00
+[22:58:52] RSI | USDJPY_otc | candle 1793224560 | RSI=69.7 closes=159.49300 159.51800 159.56700
+[22:58:53] RSI | AUDJPY_otc | candle 1793224560 | RSI=37.9 closes=113.27800 113.21900 113.21700
+[22:59:00] RSI | AUDUSD_otc | candle 1793224560 | RSI=61.8 closes=0.70412 0.70400 0.70428
+[22:59:05] SIGNAL | rsi_1m | NZDUSD_otc | BUY | RSI=25.5
+[22:59:05] ORDER OPEN | rsi_1m | NZDUSD_otc | BUY $1 | id=70091720
+[22:59:21] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY
+[22:59:33] RSI | EURJPY_otc | candle 1793224560 | RSI=62.6 closes=176.08600 176.11300 176.16500
+[22:59:33] RSI | GBPJPY_otc | candle 1793224560 | RSI=47.9 closes=219.38600 219.35500 219.25800
+[22:59:56] RSI | EURGBP_otc | candle 1793224560 | RSI=53.4 closes=0.82617 0.82662 0.82691
+[23:00:00] RSI | EURUSD_otc | candle 1793224560 | RSI=60.4 closes=1.09621 1.09627 1.09644
+[23:00:01] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:00:02] RSI | GBPUSD_otc | candle 1793224560 | RSI=55.1 closes=1.30439 1.30483 1.30463
+[23:00:05] TRADE CLOSE | rsi_1m | NZDUSD_otc | WIN +0.79
+[23:00:06] RSI | GBPJPY | candle 1793217540 | RSI=53.9 closes=210.47700 210.50800 210.47700
+[23:00:06] RSI | EURJPY | candle 1793217540 | RSI=49.2 closes=176.21400 176.22300 176.19600
+[23:00:47] RSI | GBPUSD | candle 1793217540 | RSI=56.4 closes=1.33234 1.33251 1.33252
+[23:00:47] RSI | EURUSD | candle 1793217540 | RSI=52.8 closes=1.11544 1.11549 1.11547
+[23:00:48] RSI | AUDUSD | candle 1793217540 | RSI=57.3 closes=0.70547 0.70552 0.70552
+[23:00:49] SKIP | trend_scalp_15s | EURGBP | payout 25% < 70%
+[23:00:52] RSI | USDJPY | candle 1793217540 | RSI=44.4 closes=157.96800 157.97100 157.92100
+[23:00:53] RSI | USDCAD | candle 1793217540 | RSI=34.8 closes=1.39928 1.39928 1.39919
+[23:00:53] RSI | EURGBP | candle 1793217540 | RSI=39.7 closes=0.83713 0.83712 0.83709
+[23:00:54] RSI | AUDJPY | candle 1793217540 | RSI=57.6 closes=111.45000 111.45900 111.44400
+[23:01:04] SKIP | trend_scalp_15s | EURGBP | payout 25% < 70%
+[23:01:20] SKIP | trend_scalp_15s | EURGBP | payout 25% < 70%
+[23:02:10] SKIP | trend_scalp_15s | GBPUSD_otc | payout 66% < 70%
+[23:02:11] RSI | AUDUSD_otc | candle 1793224800 | RSI=64.3 closes=0.70483 0.70438 0.70495
+[23:02:12] SKIP | trend_scalp_15s | AUDUSD_otc | payout 64% < 70%
+[23:02:12] RSI | NZDUSD_otc | candle 1793224800 | RSI=41.2 closes=0.57389 0.57400 0.57435
+[23:02:16] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, IRRUSD_otc, OMRCNY_otc, USDCAD_otc, USDCNH_otc, USDMYR_otc
+[23:02:55] RSI | EURUSD_otc | candle 1793224800 | RSI=47.9 closes=1.09617 1.09581 1.09583
+[23:02:57] SIGNAL | rsi_1m | USDJPY_otc | SELL | RSI=75.2
+[23:02:57] ORDER OPEN | rsi_1m | USDJPY_otc | SELL $1 | id=42669403
+[23:02:58] RSI | AUDJPY_otc | candle 1793224800 | RSI=37.4 closes=113.08300 113.10000 113.14500
+[23:03:01] RSI | EURGBP_otc | candle 1793224800 | RSI=39.3 closes=0.82617 0.82615 0.82564
+[23:03:09] RSI | GBPUSD_otc | candle 1793224800 | RSI=52.9 closes=1.30443 1.30466 1.30452
+[23:03:12] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:03:28] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:03:44] RSI | EURJPY_otc | candle 1793224800 | RSI=55.0 closes=176.01400 176.08300 176.10000
+[23:03:45] RSI | GBPJPY_otc | candle 1793224800 | RSI=60.6 closes=219.40900 219.46000 219.64600
+[23:03:46] RSI | USDCAD_otc | candle 1793224800 | RSI=42.6 closes=1.41679 1.41610 1.41635
+[23:03:57] TRADE CLOSE | rsi_1m | USDJPY_otc | LOSS -1.00
+[23:04:32] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc
+[23:05:09] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:05:24] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:05:36] RSI | GBPUSD | candle 1793217840 | RSI=60.2 closes=1.33290 1.33293 1.33290
+[23:05:37] RSI | EURUSD | candle 1793217840 | RSI=59.6 closes=1.11580 1.11585 1.11586
+[23:05:37] RSI | AUDUSD | candle 1793217840 | RSI=65.4 closes=0.70588 0.70589 0.70593
+[23:05:43] RSI | USDJPY | candle 1793217840 | RSI=41.4 closes=157.83400 157.84900 157.86800
+[23:05:44] RSI | USDCAD | candle 1793217840 | RSI=41.3 closes=1.39912 1.39921 1.39922
+[23:05:45] RSI | EURGBP | candle 1793217840 | RSI=46.5 closes=0.83713 0.83710 0.83712
+[23:05:45] RSI | AUDJPY | candle 1793217840 | RSI=59.5 closes=111.43300 111.43100 111.46400
+[23:05:55] RSI | GBPJPY | candle 1793217840 | RSI=46.9 closes=210.42300 210.41600 210.44400
+[23:05:56] RSI | EURJPY | candle 1793217840 | RSI=45.9 closes=176.16000 176.15100 176.17700
+[23:07:21] UNIVERSE | trading 12 pairs >= 70%: GBPJPY_otc, AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, CHFJPY_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, OMRCNY_otc, USDCAD_otc, USDCNH_otc, USDMYR_otc
+[23:07:29] SKIP | trend_scalp_15s | USDCAD | payout 59% < 70%
+[23:08:10] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:08:55] RSI | USDCAD_otc | candle 1793225220 | RSI=57.4 closes=1.41710 1.41740 1.41748
+[23:09:03] RSI | USDJPY_otc | candle 1793225220 | RSI=63.7 closes=159.70200 159.65200 159.65400
+[23:09:16] RSI | GBPUSD_otc | candle 1793225220 | RSI=61.2 closes=1.30556 1.30508 1.30562
+[23:09:17] RSI | AUDUSD_otc | candle 1793225220 | RSI=62.6 closes=0.70482 0.70484 0.70506
+[23:09:22] RSI | NZDUSD_otc | candle 1793225220 | RSI=48.0 closes=0.57424 0.57466 0.57469
+[23:09:42] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc
+[23:09:47] SKIP | trend_scalp_15s | USDCAD | payout 58% < 70%
+[23:09:50] RSI | GBPJPY_otc | candle 1793225220 | RSI=47.5 closes=219.53500 219.51500 219.34700
+[23:09:51] SIGNAL | trend_scalp_15s | GBPJPY | SELL | MA6x below MA14 3x15s ago; SAR above
+[23:09:51] ORDER FAILED | trend_scalp_15s | GBPJPY | Order rejected: {'error': 'open_time', 'amount': 1, 'requestId': 1793218191}
+[23:09:51] REJECT FALLBACK | GBPJPY refused (Order rejected: {'error': 'open_time', 'amount': 1) - preferring OTC twin for GBPJPY
+[23:10:01] RSI | EURUSD_otc | candle 1793225220 | RSI=38.7 closes=1.09510 1.09510 1.09518
+[23:10:02] RSI | AUDJPY_otc | candle 1793225220 | RSI=55.0 closes=113.38300 113.37100 113.36100
+[23:10:02] SKIP | trend_scalp_15s | USDCAD | payout 58% < 70%
+[23:10:05] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:10:09] RSI | EURGBP_otc | candle 1793225220 | RSI=51.4 closes=0.82612 0.82609 0.82648
+[23:10:31] SKIP | trend_scalp_15s | EURUSD | payout 24% < 70%
+[23:10:32] RSI | EURJPY_otc | candle 1793225220 | RSI=48.5 closes=176.08800 176.03200 176.03500
+[23:10:41] RSI | GBPUSD | candle 1793218140 | RSI=58.9 closes=1.33283 1.33303 1.33296
+[23:10:41] RSI | EURUSD | candle 1793218140 | RSI=56.9 closes=1.11577 1.11594 1.11585
+[23:10:42] RSI | AUDUSD | candle 1793218140 | RSI=58.4 closes=0.70579 0.70585 0.70583
+[23:10:42] RSI | USDJPY | candle 1793218140 | RSI=39.2 closes=157.88200 157.87400 157.84600
+[23:10:45] SIGNAL | trend_scalp_15s | GBPUSD | SELL | MA6x below MA14 4x15s ago; SAR above
+[23:10:46] ORDER FAILED | trend_scalp_15s | GBPUSD | Order rejected: {'error': 'open_time', 'amount': 1, 'requestId': 1793218245}
+[23:10:46] REJECT FALLBACK | GBPUSD refused (Order rejected: {'error': 'open_time', 'amount': 1) - preferring OTC twin for GBPUSD
+[23:10:48] RSI | USDCAD | candle 1793218140 | RSI=46.1 closes=1.39924 1.39922 1.39932
+[23:10:48] RSI | EURGBP | candle 1793218140 | RSI=45.8 closes=0.83710 0.83710 0.83711
+[23:10:49] RSI | AUDJPY | candle 1793218140 | RSI=49.4 closes=111.43500 111.44500 111.43400
+[23:10:49] RSI | GBPJPY | candle 1793218140 | RSI=43.5 closes=210.44400 210.46800 210.42500
+[23:10:49] RSI | EURJPY | candle 1793218140 | RSI=40.2 closes=176.17200 176.18800 176.15200
+[23:11:01] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:11:01] SKIP | trend_scalp_15s | USDJPY | payout 44% < 70%
+[23:11:16] SKIP | trend_scalp_15s | USDJPY | payout 44% < 70%
+[23:12:15] SKIP | trend_scalp_15s | EURUSD | payout 23% < 70%
+[23:12:22] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, CADJPY_otc, CHFJPY_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, OMRCNY_otc, USDARS_otc, USDCAD_otc, USDCNH_otc
+[23:12:32] SKIP | trend_scalp_15s | EURUSD | payout 23% < 70%
+[23:12:47] SKIP | trend_scalp_15s | EURUSD | payout 23% < 70%
+[23:13:02] SKIP | trend_scalp_15s | EURUSD | payout 23% < 70%
+[23:13:50] SKIP | trend_scalp_15s | AUDUSD | payout 25% < 70%
+[23:14:05] SKIP | trend_scalp_15s | AUDUSD | payout 25% < 70%
+[23:14:43] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc
+[23:14:50] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:15:05] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:15:05] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:15:21] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:15:21] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:15:32] SKIP | trend_scalp_15s | AUDUSD | payout 25% < 70%
+[23:15:36] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:15:40] RSI | GBPUSD | candle 1793218440 | RSI=58.7 closes=1.33304 1.33306 1.33303
+[23:15:40] RSI | EURUSD | candle 1793218440 | RSI=54.3 closes=1.11584 1.11585 1.11580
+[23:15:43] RSI | AUDUSD | candle 1793218440 | RSI=55.0 closes=0.70571 0.70573 0.70576
+[23:15:43] RSI | USDJPY | candle 1793218440 | RSI=38.0 closes=157.82400 157.82500 157.82900
+[23:15:44] RSI | USDCAD | candle 1793218440 | RSI=57.9 closes=1.39955 1.39954 1.39966
+[23:15:49] RSI | EURGBP | candle 1793218440 | RSI=37.3 closes=0.83700 0.83705 0.83701
+[23:15:49] RSI | AUDJPY | candle 1793218440 | RSI=40.4 closes=111.38400 111.38700 111.39600
+[23:15:50] RSI | GBPJPY | candle 1793218440 | RSI=40.0 closes=210.40900 210.40400 210.40400
+[23:15:50] RSI | EURJPY | candle 1793218440 | RSI=33.3 closes=176.12000 176.12000 176.12000
+[23:15:59] RSI | GBPJPY_otc | candle 1793225640 | RSI=61.9 closes=219.62300 219.56400 219.77400
+[23:16:00] RSI | USDCAD_otc | candle 1793225640 | RSI=62.3 closes=1.41747 1.41758 1.41799
+[23:16:02] SKIP | trend_scalp_15s | AUDUSD | payout 32% < 70%
+[23:16:18] SKIP | trend_scalp_15s | AUDUSD | payout 32% < 70%
+[23:16:22] SKIP | trend_scalp_15s | USDCAD | payout 60% < 70%
+[23:16:22] SKIP | rsi_1m | GBPUSD_otc | payout 60% < 70%
+[23:16:23] RSI | AUDUSD_otc | candle 1793225640 | RSI=49.1 closes=0.70524 0.70478 0.70449
+[23:16:51] SKIP | trend_scalp_15s | USDCAD | payout 60% < 70%
+[23:17:03] RSI | USDJPY_otc | candle 1793225640 | RSI=57.4 closes=159.61400 159.63200 159.64500
+[23:17:04] RSI | AUDJPY_otc | candle 1793225640 | RSI=69.4 closes=113.46700 113.48500 113.58900
+[23:17:05] RSI | EURGBP_otc | candle 1793225640 | RSI=61.7 closes=0.82695 0.82767 0.82758
+[23:17:06] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:17:19] RSI | EURUSD_otc | candle 1793225640 | RSI=37.8 closes=1.09464 1.09444 1.09474
+[23:17:21] RSI | NZDUSD_otc | candle 1793225640 | RSI=58.8 closes=0.57602 0.57563 0.57578
+[23:17:21] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:17:21] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:17:22] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:17:23] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, BHDCNY_otc, CADJPY_otc, CHFJPY_otc, EURJPY_otc, EURNZD_otc, EURUSD_otc, GBPAUD_otc, OMRCNY_otc, USDCAD_otc
+[23:17:34] RSI | EURJPY_otc | candle 1793225640 | RSI=59.7 closes=176.10900 176.11500 176.17100
+[23:17:35] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:17:36] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:17:50] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:18:06] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:18:06] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:18:08] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:18:21] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:18:36] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:18:50] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:19:30] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD
+[23:19:35] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:20:04] SKIP | trend_scalp_15s | USDJPY | payout 52% < 70%
+[23:20:18] SKIP | trend_scalp_15s | USDJPY | payout 52% < 70%
+[23:20:19] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:20:19] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:20:32] SKIP | trend_scalp_15s | EURUSD | payout 40% < 70%
+[23:20:32] SKIP | trend_scalp_15s | AUDUSD | payout 38% < 70%
+[23:20:33] SKIP | trend_scalp_15s | USDJPY | payout 52% < 70%
+[23:20:34] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:20:34] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:20:38] RSI | GBPUSD | candle 1793218740 | RSI=46.4 closes=1.33287 1.33271 1.33265
+[23:20:39] RSI | EURUSD | candle 1793218740 | RSI=43.2 closes=1.11564 1.11550 1.11547
+[23:20:39] RSI | AUDUSD | candle 1793218740 | RSI=42.1 closes=0.70557 0.70551 0.70547
+[23:20:40] RSI | USDJPY | candle 1793218740 | RSI=45.2 closes=157.86100 157.87100 157.85500
+[23:20:41] RSI | USDCAD | candle 1793218740 | RSI=56.9 closes=1.39955 1.39970 1.39967
+[23:20:41] RSI | EURGBP | candle 1793218740 | RSI=38.7 closes=0.83700 0.83701 0.83700
+[23:20:41] RSI | AUDJPY | candle 1793218740 | RSI=37.8 closes=111.39100 111.39800 111.38000
+[23:20:42] RSI | GBPJPY | candle 1793218740 | RSI=38.8 closes=210.42000 210.42100 210.39400
+[23:20:42] RSI | EURJPY | candle 1793218740 | RSI=34.1 closes=176.12600 176.13200 176.11100
+[23:20:47] SKIP | trend_scalp_15s | EURUSD | payout 40% < 70%
+[23:20:48] SKIP | trend_scalp_15s | AUDUSD | payout 38% < 70%
+[23:20:48] SKIP | trend_scalp_15s | USDJPY | payout 52% < 70%
+[23:20:49] SIGNAL | trend_scalp_15s | NZDUSD | BUY | MA6x above MA14 1x15s ago; SAR below
+[23:20:49] ORDER FAILED | trend_scalp_15s | NZDUSD | Order rejected: {'error': 'unexpected', 'amount': 1, 'requestId': 1793218849}
+[23:20:49] REJECT FALLBACK | NZDUSD refused (Order rejected: {'error': 'unexpected', 'amount': ) - preferring OTC twin for NZDUSD
+[23:20:50] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:21:04] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:21:04] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:21:17] SKIP | trend_scalp_15s | AUDUSD | payout 38% < 70%
+[23:22:18] SKIP | trend_scalp_15s | EURUSD | payout 33% < 70%
+[23:22:18] SKIP | trend_scalp_15s | AUDUSD | payout 30% < 70%
+[23:22:28] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, BHDCNY_otc, CADJPY_otc, CHFJPY_otc, EURJPY_otc, EURNZD_otc, EURUSD_otc, GBPAUD_otc, IRRUSD_otc, OMRCNY_otc
+[23:22:34] SKIP | trend_scalp_15s | EURUSD | payout 33% < 70%
+[23:22:35] SKIP | trend_scalp_15s | AUDUSD | payout 30% < 70%
+[23:22:50] SKIP | trend_scalp_15s | AUDUSD | payout 30% < 70%
+[23:22:52] RSI | AUDJPY_otc | candle 1793226060 | RSI=54.3 closes=113.51500 113.54900 113.47800
+[23:22:56] SKIP | trend_scalp_15s | GBPJPY_otc | payout 4% < 70%
+[23:23:06] SKIP | trend_scalp_15s | AUDUSD | payout 30% < 70%
+[23:23:07] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:23:11] SIGNAL | trend_scalp_15s | EURUSD_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[23:23:12] ORDER OPEN | trend_scalp_15s | EURUSD_otc | SELL $1 | id=94988093
+[23:23:24] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:23:38] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:23:39] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:23:48] RSI | USDJPY_otc | candle 1793226060 | RSI=49.9 closes=159.64400 159.59900 159.59900
+[23:23:51] RSI | GBPJPY_otc | candle 1793226060 | RSI=66.9 closes=220.15400 220.17400 220.13500
+[23:23:51] RSI | USDCAD_otc | candle 1793226060 | RSI=60.2 closes=1.41825 1.41837 1.41815
+[23:23:53] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:23:54] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:24:06] RSI | EURGBP_otc | candle 1793226060 | RSI=64.9 closes=0.82794 0.82815 0.82827
+[23:24:08] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:24:12] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | WIN +0.92
+[23:24:23] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:24:26] RSI | EURUSD_otc | candle 1793226060 | RSI=48.6 closes=1.09537 1.09542 1.09520
+[23:24:26] RSI | GBPUSD_otc | candle 1793226060 | RSI=66.8 closes=1.30884 1.30821 1.30824
+[23:24:28] RSI | AUDUSD_otc | candle 1793226060 | RSI=41.4 closes=0.70429 0.70415 0.70403
+[23:24:28] RSI | NZDUSD_otc | candle 1793226060 | RSI=53.0 closes=0.57590 0.57602 0.57560
+[23:24:29] RSI | EURJPY_otc | candle 1793226060 | RSI=63.7 closes=176.32700 176.31500 176.29500
+[23:24:32] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD
+[23:24:37] SKIP | trend_scalp_15s | USDJPY | payout 45% < 70%
+[23:25:41] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:25:45] RSI | GBPUSD | candle 1793219040 | RSI=45.5 closes=1.33271 1.33273 1.33263
+[23:25:45] RSI | EURUSD | candle 1793219040 | RSI=42.6 closes=1.11547 1.11545 1.11544
+[23:25:46] RSI | AUDUSD | candle 1793219040 | RSI=37.8 closes=0.70547 0.70541 0.70535
+[23:25:46] RSI | USDJPY | candle 1793219040 | RSI=43.9 closes=157.86500 157.85600 157.84700
+[23:25:47] RSI | USDCAD | candle 1793219040 | RSI=59.6 closes=1.39950 1.39968 1.39977
+[23:25:47] RSI | EURGBP | candle 1793219040 | RSI=38.5 closes=0.83698 0.83696 0.83698
+[23:25:48] SKIP | rsi_1m | AUDJPY | payout 50% < 70%
+[23:25:48] RSI | GBPJPY | candle 1793219040 | RSI=31.6 closes=210.39900 210.38800 210.36000
+[23:25:49] SKIP | rsi_1m | EURJPY | payout 63% < 70%
+[23:25:56] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:26:12] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:26:45] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:26:46] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:27:00] SKIP | trend_scalp_15s | USDJPY | payout 40% < 70%
+[23:27:01] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:27:01] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:27:13] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:27:16] SKIP | trend_scalp_15s | USDJPY | payout 40% < 70%
+[23:27:18] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:27:28] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, CADJPY_otc, EURJPY_otc, EURNZD_otc, EURUSD_otc, GBPAUD_otc, IRRUSD_otc, KESUSD_otc, USDCAD_otc, USDCNH_otc
+[23:27:28] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:27:32] SKIP | trend_scalp_15s | USDCAD | payout 56% < 70%
+[23:27:32] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:28:05] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:28:20] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:28:34] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:28:35] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:28:35] SKIP | trend_scalp_15s | USDJPY | payout 31% < 70%
+[23:28:49] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:28:50] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:28:50] SKIP | trend_scalp_15s | USDJPY | payout 31% < 70%
+[23:28:51] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:28:52] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:29:05] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:29:05] SKIP | trend_scalp_15s | USDJPY | payout 31% < 70%
+[23:29:06] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:29:07] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:29:20] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:29:21] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:29:22] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:29:33] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD
+[23:29:37] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:29:59] SKIP | trend_scalp_15s | GBPJPY_otc | payout 3% < 70%
+[23:29:59] RSI | USDCAD_otc | candle 1793226480 | RSI=61.5 closes=1.41845 1.41885 1.41885
+[23:30:01] SIGNAL | trend_scalp_15s | EURGBP_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[23:30:02] ORDER OPEN | trend_scalp_15s | EURGBP_otc | SELL $1 | id=68604443
+[23:30:36] RSI | AUDUSD | candle 1793219340 | RSI=31.3 closes=0.70530 0.70515 0.70513
+[23:30:37] RSI | USDJPY | candle 1793219340 | RSI=51.6 closes=157.84900 157.86800 157.87000
+[23:30:39] RSI | USDCAD | candle 1793219340 | RSI=56.6 closes=1.39965 1.39968 1.39972
+[23:30:40] RSI | EURGBP | candle 1793219340 | RSI=43.9 closes=0.83702 0.83699 0.83699
+[23:30:41] SKIP | rsi_1m | AUDJPY | payout 50% < 70%
+[23:30:42] RSI | GBPJPY | candle 1793219340 | RSI=32.5 closes=210.35600 210.36200 210.34900
+[23:30:43] SKIP | rsi_1m | EURJPY | payout 63% < 70%
+[23:30:45] RSI | GBPUSD | candle 1793219340 | RSI=35.3 closes=1.33252 1.33242 1.33232
+[23:30:45] RSI | EURUSD | candle 1793219340 | RSI=32.8 closes=1.11538 1.11524 1.11518
+[23:30:52] RSI | USDJPY_otc | candle 1793226480 | RSI=48.9 closes=159.61800 159.61100 159.59100
+[23:30:54] RSI | AUDJPY_otc | candle 1793226480 | RSI=50.6 closes=113.57900 113.54700 113.48800
+[23:30:55] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:30:55] RSI | GBPJPY_otc | candle 1793226480 | RSI=53.8 closes=220.08100 220.07000 219.98700
+[23:30:59] SIGNAL | rsi_1m | EURGBP_otc | SELL | RSI=77.2
+[23:31:00] ORDER OPEN | rsi_1m | EURGBP_otc | SELL $1 | id=70812506
+[23:31:02] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | WIN +0.86
+[23:31:10] RSI | GBPUSD_otc | candle 1793226480 | RSI=61.9 closes=1.30877 1.30804 1.30892
+[23:31:11] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:31:21] RSI | EURJPY_otc | candle 1793226480 | RSI=61.8 closes=176.20500 176.25700 176.31500
+[23:31:24] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:31:25] RSI | EURUSD_otc | candle 1793226480 | RSI=43.6 closes=1.09519 1.09524 1.09496
+[23:31:25] RSI | AUDUSD_otc | candle 1793226480 | RSI=47.5 closes=0.70443 0.70410 0.70419
+[23:31:26] RSI | NZDUSD_otc | candle 1793226480 | RSI=59.3 closes=0.57572 0.57577 0.57610
+[23:31:28] SKIP | trend_scalp_15s | USDCAD | payout 57% < 70%
+[23:31:29] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:31:40] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:31:50] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:31:56] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:31:56] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:32:00] TRADE CLOSE | rsi_1m | EURGBP_otc | WIN +0.86
+[23:32:06] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:32:12] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:32:12] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:32:24] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:32:27] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:32:38] UNIVERSE | trading 12 pairs >= 70%: GBPJPY_otc, AEDCNY_otc, AUDNZD_otc, BHDCNY_otc, CADCHF_otc, CADJPY_otc, EURJPY_otc, EURNZD_otc, EURUSD_otc, GBPAUD_otc, IRRUSD_otc, KESUSD_otc
+[23:32:39] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:32:54] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:32:58] SKIP | trend_scalp_15s | USDJPY | payout 27% < 70%
+[23:33:09] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:33:13] SKIP | trend_scalp_15s | USDJPY | payout 27% < 70%
+[23:33:28] SKIP | trend_scalp_15s | USDJPY | payout 27% < 70%
+[23:33:43] SKIP | trend_scalp_15s | USDJPY | payout 36% < 70%
+[23:34:00] SKIP | trend_scalp_15s | USDJPY | payout 36% < 70%
+[23:34:10] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:34:25] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:34:32] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD
+[23:34:41] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:34:42] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:34:57] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:34:58] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:35:11] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:35:27] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:35:30] RSI | AUDUSD | candle 1793219640 | RSI=41.8 closes=0.70525 0.70525 0.70527
+[23:35:33] RSI | USDJPY | candle 1793219640 | RSI=46.4 closes=157.87400 157.86300 157.85700
+[23:35:34] RSI | USDCAD | candle 1793219640 | RSI=46.1 closes=1.39948 1.39951 1.39951
+[23:35:35] RSI | EURGBP | candle 1793219640 | RSI=32.2 closes=0.83695 0.83692 0.83691
+[23:35:42] RSI | AUDJPY | candle 1793219640 | RSI=36.7 closes=111.34600 111.34700 111.34100
+[23:35:43] RSI | GBPJPY | candle 1793219640 | RSI=40.8 closes=210.36300 210.36400 210.36600
+[23:35:44] SKIP | rsi_1m | EURJPY | payout 63% < 70%
+[23:35:47] RSI | GBPUSD | candle 1793219640 | RSI=48.6 closes=1.33244 1.33244 1.33257
+[23:35:48] RSI | EURUSD | candle 1793219640 | RSI=38.1 closes=1.11522 1.11522 1.11525
+[23:36:40] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:36:50] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:36:54] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:37:00] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:37:02] RSI | NZDUSD_otc | candle 1793226900 | RSI=45.8 closes=0.57566 0.57510 0.57526
+[23:37:04] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:37:07] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:37:09] RSI | USDCAD_otc | candle 1793226900 | RSI=41.9 closes=1.41745 1.41736 1.41713
+[23:37:09] SIGNAL | trend_scalp_15s | USDCAD_otc | BUY | MA6x above MA14 1x15s ago; SAR below
+[23:37:11] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:37:13] ORDER OPEN | trend_scalp_15s | USDCAD_otc | BUY $1 | id=62574380
+[23:37:15] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:37:20] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:37:23] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:37:27] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:37:31] SKIP | trend_scalp_15s | USDCAD | payout 47% < 70%
+[23:37:33] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:37:40] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:37:43] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, AUDUSD_otc, CADCHF_otc, CADJPY_otc, EURCHF_otc, EURGBP_otc, EURUSD_otc, GBPAUD_otc, GBPUSD_otc, KESUSD_otc, UAHUSD_otc
+[23:37:48] SKIP | trend_scalp_15s | USDCAD | payout 49% < 70%
+[23:37:56] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:38:03] RSI | EURJPY_otc | candle 1793226900 | RSI=50.7 closes=176.23600 176.21200 176.22600
+[23:38:04] SKIP | trend_scalp_15s | USDCAD | payout 49% < 70%
+[23:38:04] RSI | GBPJPY_otc | candle 1793226900 | RSI=40.3 closes=219.68200 219.64500 219.58200
+[23:38:11] TRADE CLOSE | trend_scalp_15s | USDCAD_otc | LOSS -1.00
+[23:38:11] RSI | GBPUSD_otc | candle 1793226900 | RSI=53.3 closes=1.30879 1.30842 1.30828
+[23:38:13] RSI | AUDUSD_otc | candle 1793226900 | RSI=45.2 closes=0.70361 0.70410 0.70391
+[23:38:13] RSI | EURGBP_otc | candle 1793226900 | RSI=49.6 closes=0.82952 0.82909 0.82861
+[23:38:15] RSI | EURUSD_otc | candle 1793226900 | RSI=32.4 closes=1.09432 1.09380 1.09399
+[23:38:31] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:38:32] SKIP | trend_scalp_15s | USDJPY | payout 49% < 70%
+[23:38:34] RSI | USDJPY_otc | candle 1793226900 | RSI=62.4 closes=159.63200 159.66800 159.67300
+[23:38:35] RSI | AUDJPY_otc | candle 1793226900 | RSI=53.9 closes=113.33900 113.42400 113.48400
+[23:38:36] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:38:46] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:38:52] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:39:02] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:39:03] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:39:06] SKIP | trend_scalp_15s | USDCAD | payout 49% < 70%
+[23:39:07] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:39:17] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:39:17] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:39:21] SKIP | trend_scalp_15s | USDCAD | payout 49% < 70%
+[23:39:26] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:39:44] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD, BRLUSD_otc, CHFJPY
+[23:39:46] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:39:47] SKIP | trend_scalp_15s | USDCAD | payout 50% < 70%
+[23:39:48] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:39:51] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:40:03] SIGNAL | trend_scalp_15s | USDJPY | SELL | MA6x below MA14 1x15s ago; SAR above
+[23:40:03] ORDER FAILED | trend_scalp_15s | USDJPY | Order rejected: {'error': 'open_time', 'amount': 1, 'requestId': 1793220003}
+[23:40:03] REJECT FALLBACK | USDJPY refused (Order rejected: {'error': 'open_time', 'amount': 1) - preferring OTC twin for USDJPY
+[23:40:04] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:40:06] SKIP | trend_scalp_15s | EURJPY | payout 63% < 70%
+[23:40:18] RSI | AUDUSD | candle 1793219940 | RSI=40.2 closes=0.70534 0.70528 0.70523
+[23:40:20] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:40:24] RSI | USDJPY | candle 1793219940 | RSI=45.8 closes=157.85300 157.85500 157.85500
+[23:40:25] RSI | USDCAD | candle 1793219940 | RSI=50.2 closes=1.39941 1.39944 1.39955
+[23:40:42] RSI | GBPUSD | candle 1793219940 | RSI=45.0 closes=1.33263 1.33263 1.33251
+[23:40:42] RSI | EURUSD | candle 1793219940 | RSI=37.4 closes=1.11531 1.11532 1.11521
+[23:40:45] RSI | EURGBP | candle 1793219940 | RSI=38.5 closes=0.83692 0.83693 0.83692
+[23:40:46] RSI | AUDJPY | candle 1793219940 | RSI=34.4 closes=111.34300 111.34100 111.33400
+[23:40:48] RSI | GBPJPY | candle 1793219940 | RSI=39.7 closes=210.36800 210.37300 210.36000
+[23:40:49] RSI | EURJPY | candle 1793219940 | RSI=32.2 closes=176.06700 176.07200 176.05500
+[23:41:00] SKIP | trend_scalp_15s | GBPUSD | payout 33% < 70%
+[23:41:03] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:41:09] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:41:19] SKIP | trend_scalp_15s | GBPUSD | payout 33% < 70%
+[23:41:20] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:41:24] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:41:25] SKIP | trend_scalp_15s | USDCAD | payout 50% < 70%
+[23:41:35] SKIP | trend_scalp_15s | GBPUSD | payout 33% < 70%
+[23:41:36] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:41:40] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:41:41] SKIP | trend_scalp_15s | USDCAD | payout 59% < 70%
+[23:41:53] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:41:55] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:41:57] SKIP | trend_scalp_15s | USDCAD | payout 59% < 70%
+[23:42:05] SIGNAL | trend_scalp_15s | GBPJPY | BUY | MA6x above MA14 1x15s ago; SAR below
+[23:42:06] ORDER FAILED | trend_scalp_15s | GBPJPY | Order rejected: {'error': 'open_time', 'amount': 1, 'requestId': 1793220125}
+[23:42:06] REJECT FALLBACK | GBPJPY refused (Order rejected: {'error': 'open_time', 'amount': 1) - preferring OTC twin for GBPJPY
+[23:42:12] SKIP | trend_scalp_15s | USDCAD | payout 59% < 70%
+[23:42:46] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, CADCHF_otc, CADJPY_otc, EURGBP_otc, EURUSD_otc, GBPAUD_otc, GBPUSD_otc, IRRUSD_otc, KESUSD_otc, NGNUSD_otc, OMRCNY_otc
+[23:43:00] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:43:18] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:43:35] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:43:46] SIGNAL | trend_scalp_15s | EURUSD_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[23:43:46] ORDER OPEN | trend_scalp_15s | EURUSD_otc | SELL $1 | id=41500632
+[23:44:35] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY_otc, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD, BRLUSD_otc, CHFJPY
+[23:44:38] SKIP | trend_scalp_15s | USDCAD | payout 67% < 70%
+[23:44:46] RSI | AUDUSD_otc | candle 1793227320 | RSI=51.4 closes=0.70420 0.70437 0.70431
+[23:44:47] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | DRAW +0.00
+[23:44:53] SKIP | trend_scalp_15s | USDCAD | payout 67% < 70%
+[23:44:53] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:44:56] RSI | GBPJPY_otc | candle 1793227320 | RSI=48.0 closes=219.63800 219.75500 219.74200
+[23:45:09] SKIP | trend_scalp_15s | USDCAD | payout 67% < 70%
+[23:45:09] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:45:12] RSI | AUDUSD | candle 1793220240 | RSI=59.4 closes=0.70539 0.70546 0.70549
+[23:45:13] SIGNAL | rsi_1m | USDJPY | BUY | RSI=23.9
+[23:45:14] ORDER FAILED | rsi_1m | USDJPY | Order rejected: {'error': 'open_time', 'amount': 1, 'requestId': 1793220313}
+[23:45:14] REJECT FALLBACK | USDJPY refused (Order rejected: {'error': 'open_time', 'amount': 1) - preferring OTC twin for USDJPY
+[23:45:14] RSI | USDCAD | candle 1793220240 | RSI=39.4 closes=1.39934 1.39926 1.39931
+[23:45:18] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:45:25] SKIP | trend_scalp_15s | USDCAD | payout 67% < 70%
+[23:45:25] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:45:31] RSI | NZDUSD_otc | candle 1793227320 | RSI=58.6 closes=0.57565 0.57571 0.57616
+[23:45:32] RSI | USDJPY_otc | candle 1793227320 | RSI=62.9 closes=159.72600 159.76600 159.73100
+[23:45:33] RSI | GBPUSD | candle 1793220240 | RSI=67.7 closes=1.33312 1.33317 1.33312
+[23:45:33] RSI | AUDJPY_otc | candle 1793227320 | RSI=41.2 closes=113.35900 113.34900 113.32100
+[23:45:34] RSI | EURJPY_otc | candle 1793227320 | RSI=46.5 closes=176.25700 176.27000 176.18300
+[23:45:36] RSI | USDCAD_otc | candle 1793227320 | RSI=40.2 closes=1.41782 1.41776 1.41700
+[23:45:36] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:45:37] SIGNAL | rsi_1m | EURGBP_otc | BUY | RSI=29.6
+[23:45:37] RSI | EURUSD | candle 1793220240 | RSI=55.5 closes=1.11547 1.11549 1.11546
+[23:45:38] ORDER OPEN | rsi_1m | EURGBP_otc | BUY $1 | id=79508057
+[23:45:40] RSI | EURUSD_otc | candle 1793227320 | RSI=36.4 closes=1.09432 1.09424 1.09378
+[23:45:40] SKIP | rsi_1m | EURGBP | payout 20% < 70%
+[23:45:41] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:45:42] RSI | AUDJPY | candle 1793220240 | RSI=34.4 closes=111.31300 111.31900 111.31900
+[23:45:42] RSI | GBPJPY | candle 1793220240 | RSI=44.8 closes=210.35900 210.36900 210.35800
+[23:45:42] SKIP | rsi_1m | EURJPY | payout 65% < 70%
+[23:45:43] RSI | GBPUSD_otc | candle 1793227320 | RSI=45.5 closes=1.30694 1.30742 1.30726
+[23:45:45] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:45:50] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:46:01] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:46:16] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:46:24] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:46:37] TRADE CLOSE | rsi_1m | EURGBP_otc | WIN +0.92
+[23:46:41] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:46:42] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:46:43] SKIP | trend_scalp_15s | USDCAD | payout 61% < 70%
+[23:46:56] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:46:56] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:47:00] SKIP | trend_scalp_15s | USDCAD | payout 61% < 70%
+[23:47:12] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:47:16] SKIP | trend_scalp_15s | USDCAD | payout 61% < 70%
+[23:47:20] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:47:22] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:47:29] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:47:37] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:47:39] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:47:51] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, CADCHF_otc, CADJPY_otc, EURGBP_otc, EURUSD_otc, GBPUSD_otc, KESUSD_otc, NGNUSD_otc, OMRCNY_otc, UAHUSD_otc, USDCNH_otc
+[23:47:51] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:47:54] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:48:09] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:48:11] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:48:33] SKIP | trend_scalp_15s | USDCAD | payout 51% < 70%
+[23:48:42] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:48:48] SKIP | trend_scalp_15s | USDCAD | payout 51% < 70%
+[23:48:57] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:48:59] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:49:06] SKIP | trend_scalp_15s | USDCAD | payout 51% < 70%
+[23:49:12] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:49:15] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:49:20] SKIP | trend_scalp_15s | USDCAD | payout 51% < 70%
+[23:49:27] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:49:30] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:49:42] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY_otc, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD, BRLUSD_otc, CHFJPY
+[23:49:45] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:50:02] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:50:05] RSI | AUDUSD | candle 1793220540 | RSI=44.1 closes=0.70541 0.70534 0.70530
+[23:50:07] RSI | USDJPY | candle 1793220540 | RSI=32.6 closes=157.77200 157.78200 157.78700
+[23:50:09] RSI | USDCAD | candle 1793220540 | RSI=52.9 closes=1.39919 1.39927 1.39949
+[23:50:17] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:50:20] RSI | GBPUSD | candle 1793220540 | RSI=51.9 closes=1.33305 1.33282 1.33282
+[23:50:26] RSI | EURUSD | candle 1793220540 | RSI=48.4 closes=1.11551 1.11538 1.11538
+[23:50:30] RSI | EURGBP | candle 1793220540 | RSI=42.9 closes=0.83680 0.83679 0.83682
+[23:50:31] SKIP | rsi_1m | AUDJPY | payout 50% < 70%
+[23:50:32] RSI | GBPJPY | candle 1793220540 | RSI=36.4 closes=210.32700 210.33800 210.31900
+[23:50:33] SKIP | rsi_1m | EURJPY | payout 65% < 70%
+[23:50:46] SIGNAL | trend_scalp_15s | EURGBP_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[23:50:46] ORDER OPEN | trend_scalp_15s | EURGBP_otc | BUY $1 | id=60666233
+[23:50:49] RSI | GBPUSD_otc | candle 1793227740 | RSI=35.1 closes=1.30678 1.30619 1.30577
+[23:51:06] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:51:23] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:51:37] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:51:39] RSI | NZDUSD_otc | candle 1793227740 | RSI=66.4 closes=0.57661 0.57662 0.57706
+[23:51:39] RSI | USDJPY_otc | candle 1793227740 | RSI=61.6 closes=159.78400 159.81100 159.77900
+[23:51:39] RSI | AUDJPY_otc | candle 1793227740 | RSI=45.6 closes=113.42500 113.40500 113.37100
+[23:51:42] RSI | USDCAD_otc | candle 1793227740 | RSI=42.3 closes=1.41741 1.41737 1.41705
+[23:51:47] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | WIN +0.92
+[23:51:52] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:51:52] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:52:01] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:52:08] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:52:10] RSI | GBPJPY_otc | candle 1793227740 | RSI=37.2 closes=219.89900 219.76400 219.39900
+[23:52:18] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:52:24] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:52:32] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:52:36] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:52:38] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:52:39] RSI | AUDUSD_otc | candle 1793227740 | RSI=58.5 closes=0.70501 0.70519 0.70492
+[23:52:41] RSI | EURJPY_otc | candle 1793227740 | RSI=45.2 closes=176.14300 176.12100 176.15200
+[23:52:43] SIGNAL | rsi_1m | EURGBP_otc | BUY | RSI=26.3
+[23:52:43] ORDER OPEN | rsi_1m | EURGBP_otc | BUY $1 | id=28183326
+[23:52:45] RSI | EURUSD_otc | candle 1793227740 | RSI=57.1 closes=1.09470 1.09495 1.09486
+[23:52:46] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:52:56] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, CADCHF_otc, CADJPY_otc, EURUSD_otc, GBPUSD_otc, KESUSD_otc, NGNUSD_otc, OMRCNY_otc, UAHUSD_otc, USDCHF_otc, USDCNH_otc
+[23:53:01] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:53:32] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:53:38] SKIP | trend_scalp_15s | USDCAD | payout 29% < 70%
+[23:53:41] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:53:44] TRADE CLOSE | rsi_1m | EURGBP_otc | WIN +0.80
+[23:53:52] SIGNAL | trend_scalp_15s | NZDUSD | SELL | MA6x below MA14 1x15s ago; SAR above
+[23:53:52] ORDER FAILED | trend_scalp_15s | NZDUSD | Order rejected: {'error': 'unexpected', 'amount': 1, 'requestId': 1793220832}
+[23:53:52] REJECT FALLBACK | NZDUSD refused (Order rejected: {'error': 'unexpected', 'amount': ) - preferring OTC twin for NZDUSD
+[23:54:13] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:54:28] SKIP | trend_scalp_15s | GBPUSD | payout 20% < 70%
+[23:54:28] SKIP | trend_scalp_15s | USDCAD | payout 22% < 70%
+[23:54:29] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:54:53] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY_otc, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD, BRLUSD_otc, CHFJPY
+[23:55:04] RSI | USDCAD | candle 1793220840 | RSI=55.5 closes=1.39958 1.39952 1.39956
+[23:55:11] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:55:15] RSI | GBPUSD | candle 1793220840 | RSI=50.7 closes=1.33281 1.33281 1.33280
+[23:55:16] RSI | EURUSD | candle 1793220840 | RSI=45.4 closes=1.11530 1.11533 1.11533
+[23:55:18] RSI | EURGBP | candle 1793220840 | RSI=40.2 closes=0.83678 0.83678 0.83679
+[23:55:20] RSI | AUDJPY | candle 1793220840 | RSI=50.0 closes=111.30200 111.32000 111.32500
+[23:55:21] RSI | GBPJPY | candle 1793220840 | RSI=52.3 closes=210.33600 210.36100 210.36100
+[23:55:21] RSI | EURJPY | candle 1793220840 | RSI=49.5 closes=176.01300 176.03700 176.04100
+[23:55:26] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:55:53] RSI | AUDUSD | candle 1793220840 | RSI=45.3 closes=0.70527 0.70528 0.70529
+[23:55:58] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:56:01] RSI | USDJPY | candle 1793220840 | RSI=55.9 closes=157.81100 157.82600 157.83200
+[23:56:45] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:57:01] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:57:17] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:57:17] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:57:20] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:57:27] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:57:33] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:57:33] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:57:33] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:57:36] SKIP | trend_scalp_15s | EURJPY | payout 65% < 70%
+[23:57:41] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:57:47] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:57:48] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:57:48] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:57:54] SKIP | trend_scalp_15s | GBPJPY_otc | payout 43% < 70%
+[23:57:54] SIGNAL | trend_scalp_15s | USDCAD_otc | BUY | MA6x above MA14 2x15s ago; SAR below
+[23:57:55] ORDER OPEN | trend_scalp_15s | USDCAD_otc | BUY $1 | id=77599910
+[23:57:56] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:57:57] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:57:57] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDNZD_otc, CADJPY_otc, EURUSD_otc, GBPUSD_otc, OMRCNY_otc, QARCNY_otc, SYPUSD_otc, USDCHF_otc, USDCNH_otc, USDIDR_otc, USDMXN_otc
+[23:58:03] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:58:04] SKIP | trend_scalp_15s | EURGBP | payout 20% < 70%
+[23:58:04] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:58:13] SKIP | trend_scalp_15s | EURUSD | payout 20% < 70%
+[23:58:13] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:58:22] SKIP | trend_scalp_15s | AUDJPY | payout 50% < 70%
+[23:58:28] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:58:42] RSI | NZDUSD_otc | candle 1793228160 | RSI=63.9 closes=0.57730 0.57734 0.57734
+[23:58:43] SKIP | rsi_1m | USDJPY_otc | payout 67% < 70%
+[23:58:44] RSI | EURGBP_otc | candle 1793228160 | RSI=59.9 closes=0.82741 0.82771 0.82782
+[23:58:46] RSI | EURUSD_otc | candle 1793228160 | RSI=53.7 closes=1.09438 1.09482 1.09474
+[23:58:47] RSI | GBPUSD_otc | candle 1793228160 | RSI=46.3 closes=1.30520 1.30526 1.30611
+[23:58:55] TRADE CLOSE | trend_scalp_15s | USDCAD_otc | WIN +0.79
+[23:58:57] RSI | GBPJPY_otc | candle 1793228160 | RSI=53.3 closes=219.81900 219.75900 219.82400
+[23:59:16] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:59:24] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:59:29] RSI | AUDUSD_otc | candle 1793228160 | RSI=65.9 closes=0.70549 0.70547 0.70573
+[23:59:29] RSI | EURJPY_otc | candle 1793228160 | RSI=47.3 closes=176.24500 176.21800 176.18500
+[23:59:31] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%
+[23:59:41] RSI | AUDJPY_otc | candle 1793228160 | RSI=36.9 closes=113.32500 113.26900 113.23800
+[23:59:42] RSI | USDCAD_otc | candle 1793228160 | RSI=49.3 closes=1.41753 1.41751 1.41744
+[23:59:43] UNIVERSE | trading: GBPUSD_otc, EURUSD, AUDUSD, USDJPY_otc, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY_otc, EURJPY, AUDCAD, AUDCHF, CADCHF_otc, CADJPY, GBPAUD, GBPNZD_otc, USDBDT_otc, GBPCAD, BRLUSD_otc, CHFJPY, EURCAD
+[23:59:44] SKIP | trend_scalp_15s | USDCAD | payout 20% < 70%
+[23:59:45] SKIP | trend_scalp_15s | AUDJPY | payout 45% < 70%
+[23:59:49] SKIP | trend_scalp_15s | AUDUSD | payout 20% < 70%

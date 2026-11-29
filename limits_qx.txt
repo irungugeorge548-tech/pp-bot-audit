@@ -1,0 +1,1 @@
+{"daily_loss_limit": 3000.0, "max_trades": 300}

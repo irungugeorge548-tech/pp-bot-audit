@@ -1,0 +1,44 @@
+{
+  "assets": [
+    "EURUSD_otc",
+    "GBPUSD_otc",
+    "AUDUSD_otc",
+    "NZDUSD_otc",
+    "USDJPY_otc",
+    "AUDJPY_otc",
+    "EURJPY_otc",
+    "GBPJPY_otc",
+    "USDCAD_otc",
+    "EURGBP_otc"
+  ],
+  "scan_interval_seconds": 2,
+  "strategies": {
+    "stoch_zigzag_keltner_2m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 120,
+      "cooldown_seconds": 120,
+      "max_concurrent": 1,
+      
+    "default_max_trades_per_day": 50
+  },
+  "telegram": {
+    "enabled": true,
+    "token": "9067911660:AAH7smrfh5JF0CBOcqHliINhB1ffpkYPytk",
+    "token_file": "telegram_token.txt",
+    "chat_file": "telegram_chat.txt"
+  },
+  "universe": {
+    "enabled": true,
+    "min_payout": 70,
+    "types": [
+      "currency"
+    ],
+    "max_assets": 12,
+    "refresh_seconds": 300
+  },
+  "news_guard": {
+    "enabled": true
+  }
+}

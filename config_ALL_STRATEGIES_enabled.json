@@ -1,0 +1,98 @@
+{
+  "strategies": {
+    "ema200_rsi_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "ma_rsi_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "ma_rsi_alt_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "macd_ema_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "ema_stoch_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "ao_aroon_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "zigzag_ema_schaff_3m": {
+      "enabled": true,
+      "period": 180,
+      "amount": 1,
+      "duration": 180,
+      "cooldown_seconds": 180,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "ema_vortex_macd_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "keltner_stoch_zigzag_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {}
+    },
+    "momentum_cci_ema_1m": {
+      "enabled": true,
+      "period": 60,
+      "amount": 1,
+      "duration": 60,
+      "cooldown_seconds": 60,
+      "max_concurrent": 1,
+      "params": {
+        "momentum_period": 13,
+        "cci_period": 18,
+        "ema_period": 28
+      }
+    }
+  }
+}

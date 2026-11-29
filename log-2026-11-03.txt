@@ -1,0 +1,76 @@
+[11:57:22] ==========================================================
+[11:57:22] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[11:57:22] strategies: rsi_1m, trend_scalp_15s
+[11:57:22] universe: ['currency'] >= 70% payout, max 12 pairs
+[11:57:22] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[11:57:22] ==========================================================
+[11:57:22] Connecting...
+[11:57:35] AUTH FAILED | could not load pocketoption.com: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://pocketoption.com/", waiting until "domcontentloaded"
+ | retry in 30s
+[11:58:11] ==========================================================
+[11:58:11] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[11:58:11] strategies: rsi_1m, trend_scalp_15s
+[11:58:11] universe: ['currency'] >= 70% payout, max 12 pairs
+[11:58:11] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[11:58:11] ==========================================================
+[11:58:11] Connecting...
+[11:58:57] AUTH FAILED | could not load pocketoption.com: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://pocketoption.com/", waiting until "domcontentloaded"
+ | retry in 30s
+[11:59:27] Connecting...
+[11:59:28] UNEXPECTED ERROR | BrowserType.launch_persistent_context: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Users\HP\AppData\Local\ms-playwright\chromium-1223\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --window-size=900,700 --disable-backgrounding-occluded-windows --disable-background-timer-throttling --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion --user-data-dir=C:\pp\po_profile --remote-debugging-pipe about:blank
+  - <launched> pid=20380
+  - [pid=20380][out] Opening in existing browser session.
+  - [pid=20380] <gracefully close start>
+  - [pid=20380] <kill>
+  - [pid=20380] <will force kill>
+  - [pid=20380] taskkill stderr: ERROR: The process "20380" not found.
+  - [pid=20380] <process did exit: exitCode=0, signal=null>
+  - [pid=20380] starting temporary directories cleanup
+  - [pid=20380] finished temporary directories cleanup
+  - [pid=20380] <gracefully close end>
+
+[12:00:20] ==========================================================
+[12:00:20] QX MULTI-STRATEGY ENGINE v4 | GUARDIAN | QUOTEX DEMO ONLY
+[12:00:20] strategies: rsi_1m, trend_scalp_15s
+[12:00:20] universe: ['currency'] >= 70% payout, max 12 pairs
+[12:00:20] limits: daily loss -$3000.0 | max 300 trades/day (edit via limits_qx.txt)
+[12:00:20] ==========================================================
+[12:00:20] Connecting...
+[12:01:29] Checking account mode...
+[12:01:29] CONNECTED | DEMO | mode=browser | balance=$9663.89
+[12:01:30] SELF-TEST PASS | candles + balance OK
+[12:01:45] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, CADCHF_otc, AUDCAD
+[12:01:46] RSI | GBPUSD | candle 1793696340 | RSI=56.5 closes=1.34153 1.34171 1.34168
+[12:01:47] SIGNAL | trend_scalp_15s | GBPUSD | SELL | MA6x below MA14 2x15s ago; SAR above
+[12:01:48] RSI | EURUSD | candle 1793696340 | RSI=45.6 closes=1.11916 1.11923 1.11922
+[12:01:48] ORDER OPEN | trend_scalp_15s | GBPUSD | SELL $1 | id=1793696507
+[12:01:50] RSI | AUDUSD | candle 1793696340 | RSI=38.7 closes=0.69632 0.69653 0.69654
+[12:01:52] SIGNAL | rsi_1m | USDJPY | SELL | RSI=75.8
+[12:01:53] ORDER OPEN | rsi_1m | USDJPY | SELL $1 | id=1793696512
+[12:01:56] RSI | USDCAD | candle 1793696340 | RSI=46.6 closes=1.39644 1.39641 1.39644
+[12:02:02] RSI | AUDJPY | candle 1793696340 | RSI=46.1 closes=109.99800 110.02700 110.03500
+[12:02:04] RSI | GBPJPY | candle 1793696340 | RSI=67.0 closes=211.92000 211.94700 211.95100
+[12:02:06] RSI | EURJPY | candle 1793696340 | RSI=57.2 closes=176.79100 176.80500 176.80800
+[12:02:27] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:02:42] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:02:48] TRADE CLOSE | trend_scalp_15s | GBPUSD | LOSS -1.00
+[12:02:53] TRADE CLOSE | rsi_1m | USDJPY | LOSS -1.00
+[12:03:04] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:03:06] SIGNAL | trend_scalp_15s | USDJPY | SELL | MA6x below MA14 3x15s ago; SAR above
+[12:03:07] ORDER OPEN | trend_scalp_15s | USDJPY | SELL $1 | id=1793696586
+[12:03:54] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:04:08] TRADE CLOSE | trend_scalp_15s | USDJPY | DRAW +0.00
+[12:04:15] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:04:24] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:04:28] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[12:04:31] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:04:39] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[12:04:57] CONNECTION ISSUE | browser socket not ready (page closed?)
+[12:04:57] Retry in 10s...
+[12:05:08] Connecting...

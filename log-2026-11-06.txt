@@ -1,0 +1,668 @@
+[21:11:08] ==========================================================
+[21:11:08] QX MULTI-STRATEGY ENGINE v4 | GUARDIAN | QUOTEX DEMO ONLY
+[21:11:08] strategies: rsi_1m, trend_scalp_15s
+[21:11:08] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:11:08] limits: daily loss -$3000.0 | max 300 trades/day (edit via limits_qx.txt)
+[21:11:08] ==========================================================
+[21:11:08] Connecting...
+[21:12:34] Checking account mode...
+[21:12:34] CONNECTED | DEMO | mode=browser | balance=$10145.35
+[21:12:34] SELF-TEST PASS | candles + balance OK
+[21:12:51] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD
+[21:12:51] RSI | GBPUSD | candle 1793988540 | RSI=37.0 closes=1.33539 1.33523 1.33521
+[21:12:52] SIGNAL | trend_scalp_15s | GBPUSD | BUY | MA6x above MA14 4x15s ago; SAR below
+[21:12:53] RSI | EURUSD | candle 1793988540 | RSI=38.3 closes=1.11456 1.11447 1.11441
+[21:12:53] ORDER OPEN | trend_scalp_15s | GBPUSD | BUY $1 | id=1793988772
+[21:12:54] RSI | AUDUSD | candle 1793988540 | RSI=48.5 closes=0.68623 0.68610 0.68611
+[21:12:55] RSI | USDJPY | candle 1793988540 | RSI=56.1 closes=158.21000 158.21800 158.22200
+[21:12:55] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:12:56] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:12:57] RSI | USDCAD | candle 1793988540 | RSI=68.7 closes=1.41236 1.41268 1.41281
+[21:12:57] RSI | EURGBP | candle 1793988540 | RSI=57.4 closes=0.83461 0.83462 0.83461
+[21:12:58] RSI | AUDJPY | candle 1793988540 | RSI=52.6 closes=108.57500 108.55600 108.55900
+[21:12:59] RSI | GBPJPY | candle 1793988540 | RSI=48.4 closes=211.29100 211.26500 211.26700
+[21:13:00] RSI | EURJPY | candle 1793988540 | RSI=50.9 closes=176.35200 176.33600 176.33400
+[21:13:10] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:13:26] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:13:28] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:13:41] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:13:53] TRADE CLOSE | trend_scalp_15s | GBPUSD | LOSS -1.00
+[21:13:57] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:14:13] SIGNAL | trend_scalp_15s | EURUSD | SELL | MA6x below MA14 1x15s ago; SAR above
+[21:14:14] ORDER OPEN | trend_scalp_15s | EURUSD | SELL $1 | id=1793988853
+[21:14:43] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:14:48] RSI | GBPUSD | candle 1793988840 | RSI=39.4 closes=1.33524 1.33528 1.33523
+[21:14:49] RSI | EURUSD | candle 1793988840 | RSI=44.1 closes=1.11452 1.11450 1.11448
+[21:14:50] RSI | AUDUSD | candle 1793988840 | RSI=51.5 closes=0.68606 0.68612 0.68615
+[21:14:50] RSI | USDJPY | candle 1793988840 | RSI=61.5 closes=158.23300 158.24200 158.25300
+[21:14:51] RSI | USDCAD | candle 1793988840 | RSI=65.1 closes=1.41268 1.41275 1.41280
+[21:14:52] RSI | EURGBP | candle 1793988840 | RSI=60.3 closes=0.83465 0.83465 0.83465
+[21:14:56] RSI | AUDJPY | candle 1793988840 | RSI=57.0 closes=108.55900 108.57500 108.58600
+[21:15:02] RSI | GBPJPY | candle 1793988840 | RSI=55.5 closes=211.28100 211.30500 211.31300
+[21:15:03] RSI | EURJPY | candle 1793988840 | RSI=59.7 closes=176.35800 176.36800 176.37800
+[21:15:14] TRADE CLOSE | trend_scalp_15s | EURUSD | LOSS -1.00
+[21:15:17] SKIP | trend_scalp_15s | EURGBP | payout 58% < 70%
+[21:15:19] ==========================================================
+[21:15:19] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[21:15:19] strategies: rsi_1m, trend_scalp_15s
+[21:15:19] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:15:19] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[21:15:19] ==========================================================
+[21:15:19] Connecting...
+[21:16:04] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:16:13] Checking account mode...
+[21:16:13] CONNECTED | DEMO | mode=browser | balance=$49579.24
+[21:16:15] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:16:19] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:16:28] SELF-TEST WARN | candles=0 balance=49579.24
+[21:16:28] UNIVERSE | trading 12 pairs >= 70%: GBPJPY_otc, AUDCAD_otc, AUDCHF_otc, CADCHF_otc, EURTRY_otc, EURUSD_otc, KESUSD_otc, LBPUSD_otc, TNDUSD_otc, USDARS_otc, USDBRL_otc, USDCNH_otc
+[21:16:29] RSI | EURUSD_otc | candle 1793995620 | RSI=62.2 closes=1.12891 1.12912 1.12896
+[21:16:30] SIGNAL | trend_scalp_15s | EURUSD_otc | SELL | MA6x below MA14 4x15s ago; SAR above
+[21:16:30] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:16:30] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:16:30] RSI | GBPUSD_otc | candle 1793996040 | RSI=65.3 closes=1.34495 1.34526 1.34579
+[21:16:30] ORDER OPEN | trend_scalp_15s | EURUSD_otc | SELL $1 | id=15402082
+[21:16:31] RSI | AUDUSD_otc | candle 1793996040 | RSI=52.7 closes=0.69596 0.69631 0.69615
+[21:16:32] RSI | NZDUSD_otc | candle 1793996040 | RSI=53.0 closes=0.58580 0.58539 0.58555
+[21:16:33] RSI | USDJPY_otc | candle 1793996040 | RSI=67.3 closes=159.52200 159.55700 159.53200
+[21:16:34] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:16:34] RSI | AUDJPY_otc | candle 1793996040 | RSI=31.4 closes=106.44800 106.47900 106.41600
+[21:16:35] RSI | EURJPY_otc | candle 1793996040 | RSI=54.3 closes=176.88100 176.95200 177.01300
+[21:16:36] RSI | GBPJPY_otc | candle 1793996040 | RSI=44.0 closes=200.93000 200.89600 200.91500
+[21:16:37] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[21:16:38] RSI | EURGBP_otc | candle 1793996040 | RSI=55.1 closes=0.82303 0.82298 0.82304
+[21:16:45] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:16:53] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:17:10] SIGNAL | trend_scalp_15s | EURJPY | SELL | MA6x below MA14 1x15s ago; SAR above
+[21:17:11] ORDER OPEN | trend_scalp_15s | EURJPY | SELL $1 | id=1793989030
+[21:17:26] RSI | EURUSD_otc | candle 1793996040 | RSI=54.5 closes=1.12898 1.12921 1.12890
+[21:17:30] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | WIN +0.92
+[21:17:52] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD
+[21:18:11] TRADE CLOSE | trend_scalp_15s | EURJPY | LOSS -1.00
+[21:18:23] SIGNAL | trend_scalp_15s | EURUSD | SELL | MA6x below MA14 2x15s ago; SAR above
+[21:18:24] ORDER OPEN | trend_scalp_15s | EURUSD | SELL $1 | id=1793989103
+[21:18:55] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:18:55] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:19:11] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:19:24] TRADE CLOSE | trend_scalp_15s | EURUSD | WIN +0.80
+[21:19:26] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:19:27] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:19:32] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:19:33] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:19:41] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:19:42] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:19:49] RSI | AUDUSD | candle 1793989140 | RSI=48.7 closes=0.68605 0.68607 0.68610
+[21:19:49] RSI | USDJPY | candle 1793989140 | RSI=59.9 closes=158.23000 158.24200 158.25400
+[21:19:51] SIGNAL | trend_scalp_15s | EURJPY | BUY | MA6x above MA14 3x15s ago; SAR below
+[21:19:52] ORDER OPEN | trend_scalp_15s | EURJPY | BUY $1 | id=1793989191
+[21:19:54] RSI | USDCAD | candle 1793989140 | RSI=68.8 closes=1.41287 1.41290 1.41294
+[21:19:55] RSI | EURGBP | candle 1793989140 | RSI=62.8 closes=0.83482 0.83482 0.83475
+[21:19:55] RSI | AUDJPY | candle 1793989140 | RSI=55.5 closes=108.55500 108.56600 108.58500
+[21:19:56] RSI | GBPJPY | candle 1793989140 | RSI=52.0 closes=211.26100 211.27000 211.29300
+[21:19:56] RSI | EURJPY | candle 1793989140 | RSI=59.6 closes=176.37000 176.37500 176.38300
+[21:20:00] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:20:45] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:20:47] RSI | GBPUSD | candle 1793989140 | RSI=34.6 closes=1.33510 1.33509 1.33510
+[21:20:48] RSI | EURUSD | candle 1793989140 | RSI=44.7 closes=1.11460 1.11458 1.11449
+[21:20:52] TRADE CLOSE | trend_scalp_15s | EURJPY | LOSS -1.00
+[21:21:01] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:21:16] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:21:46] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDCHF_otc, CADCHF_otc, CADJPY_otc, EURTRY_otc, EURUSD_otc, KESUSD_otc, LBPUSD_otc, TNDUSD_otc, USDARS_otc, USDBRL_otc, USDCNH_otc
+[21:22:08] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:22:23] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:22:29] SIGNAL | trend_scalp_15s | GBPUSD | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:22:30] ORDER OPEN | trend_scalp_15s | GBPUSD | BUY $1 | id=1793989349
+[21:22:37] RSI | AUDUSD_otc | candle 1793996460 | RSI=47.2 closes=0.69603 0.69613 0.69587
+[21:22:40] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:22:41] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[21:22:44] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD, NZDJPY_otc
+[21:22:57] RSI | EURGBP_otc | candle 1793996460 | RSI=36.1 closes=0.82153 0.82149 0.82117
+[21:23:01] SIGNAL | trend_scalp_15s | EURUSD_otc | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:23:01] ORDER OPEN | trend_scalp_15s | EURUSD_otc | BUY $1 | id=53202015
+[21:23:02] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:23:16] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:23:17] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:23:31] RSI | GBPUSD_otc | candle 1793996460 | RSI=61.4 closes=1.34678 1.34616 1.34612
+[21:23:31] TRADE CLOSE | trend_scalp_15s | GBPUSD | WIN +0.77
+[21:23:32] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:23:33] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:23:37] RSI | NZDUSD_otc | candle 1793996460 | RSI=41.8 closes=0.58444 0.58401 0.58442
+[21:23:46] SIGNAL | trend_scalp_15s | EURUSD | BUY | MA6x above MA14 4x15s ago; SAR below
+[21:23:47] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:23:47] ORDER OPEN | trend_scalp_15s | EURUSD | BUY $1 | id=1793989426
+[21:23:51] RSI | GBPJPY_otc | candle 1793996460 | RSI=48.4 closes=200.63000 200.73000 200.85400
+[21:23:53] RSI | USDCAD_otc | candle 1793996460 | RSI=65.8 closes=1.39291 1.39278 1.39270
+[21:24:01] RSI | AUDJPY_otc | candle 1793996460 | RSI=51.4 closes=106.48400 106.52400 106.59900
+[21:24:02] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | WIN +0.92
+[21:24:02] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:24:03] RSI | EURJPY_otc | candle 1793996460 | RSI=36.1 closes=176.86600 176.86900 176.79500
+[21:24:27] RSI | EURUSD_otc | candle 1793996460 | RSI=45.8 closes=1.12855 1.12861 1.12846
+[21:24:47] TRADE CLOSE | trend_scalp_15s | EURUSD | LOSS -1.00
+[21:24:53] RSI | GBPUSD | candle 1793989440 | RSI=53.5 closes=1.33507 1.33514 1.33533
+[21:24:53] RSI | EURUSD | candle 1793989440 | RSI=51.3 closes=1.11446 1.11448 1.11455
+[21:24:54] RSI | AUDUSD | candle 1793989440 | RSI=56.7 closes=0.68612 0.68613 0.68622
+[21:24:54] RSI | USDJPY | candle 1793989440 | RSI=63.2 closes=158.26900 158.26800 158.27100
+[21:24:55] RSI | USDCAD | candle 1793989440 | RSI=50.7 closes=1.41288 1.41269 1.41265
+[21:24:55] RSI | EURGBP | candle 1793989440 | RSI=49.3 closes=0.83471 0.83468 0.83465
+[21:24:56] RSI | AUDJPY | candle 1793989440 | RSI=60.0 closes=108.59200 108.59300 108.61000
+[21:24:56] RSI | GBPJPY | candle 1793989440 | RSI=60.8 closes=211.31000 211.32000 211.34700
+[21:24:57] RSI | EURJPY | candle 1793989440 | RSI=64.7 closes=176.39100 176.39400 176.40600
+[21:25:17] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:25:31] SIGNAL | trend_scalp_15s | GBPUSD | SELL | MA6x below MA14 1x15s ago; SAR above
+[21:25:32] ORDER OPEN | trend_scalp_15s | GBPUSD | SELL $1 | id=1793989531
+[21:25:32] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:25:33] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:25:34] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:25:46] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:25:48] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:25:48] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:25:49] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:26:03] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:26:03] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:26:04] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:26:05] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:26:19] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:26:19] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:26:20] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:26:32] TRADE CLOSE | trend_scalp_15s | GBPUSD | WIN +0.77
+[21:26:34] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:26:36] SKIP | trend_scalp_15s | GBPJPY | payout 55% < 70%
+[21:26:36] SIGNAL | trend_scalp_15s | EURJPY | SELL | MA6x below MA14 4x15s ago; SAR above
+[21:26:37] ORDER OPEN | trend_scalp_15s | EURJPY | SELL $1 | id=1793989596
+[21:27:38] TRADE CLOSE | trend_scalp_15s | EURJPY | LOSS -1.00
+[21:27:46] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD, NZDJPY_otc
+[21:27:52] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:28:50] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:28:53] SKIP | trend_scalp_15s | GBPJPY | payout 55% < 70%
+[21:29:06] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:29:07] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:29:09] SKIP | trend_scalp_15s | GBPJPY | payout 55% < 70%
+[21:29:21] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:29:22] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:29:37] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:29:37] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:29:57] RSI | GBPUSD | candle 1793989740 | RSI=40.4 closes=1.33518 1.33509 1.33507
+[21:29:57] RSI | EURUSD | candle 1793989740 | RSI=35.2 closes=1.11441 1.11432 1.11432
+[21:29:57] RSI | AUDUSD | candle 1793989740 | RSI=47.0 closes=0.68607 0.68605 0.68608
+[21:29:58] RSI | USDJPY | candle 1793989740 | RSI=69.6 closes=158.28900 158.28900 158.29700
+[21:29:59] RSI | USDCAD | candle 1793989740 | RSI=66.0 closes=1.41291 1.41298 1.41305
+[21:29:59] RSI | EURGBP | candle 1793989740 | RSI=45.4 closes=0.83465 0.83464 0.83462
+[21:30:00] RSI | AUDJPY | candle 1793989740 | RSI=57.9 closes=108.59800 108.59600 108.60500
+[21:30:00] RSI | GBPJPY | candle 1793989740 | RSI=58.7 closes=211.34400 211.34100 211.34400
+[21:30:01] RSI | EURJPY | candle 1793989740 | RSI=58.0 closes=176.40000 176.39300 176.39400
+[21:30:20] SIGNAL | trend_scalp_15s | EURUSD | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:30:21] ORDER OPEN | trend_scalp_15s | EURUSD | BUY $1 | id=1793989820
+[21:30:37] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:30:56] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:31:21] TRADE CLOSE | trend_scalp_15s | EURUSD | LOSS -1.00
+[21:31:30] SKIP | trend_scalp_15s | GBPJPY | payout 53% < 70%
+[21:31:35] SIGNAL | trend_scalp_15s | EURJPY | BUY | MA6x above MA14 2x15s ago; SAR below
+[21:31:35] ORDER OPEN | trend_scalp_15s | EURJPY | BUY $1 | id=1793989895
+[21:31:37] ==========================================================
+[21:31:37] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[21:31:37] strategies: rsi_1m, trend_scalp_15s
+[21:31:37] universe: ['currency'] >= 70% payout, max 12 pairs
+[21:31:37] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[21:31:37] ==========================================================
+[21:31:37] Connecting...
+[21:31:57] Checking account mode...
+[21:31:57] CONNECTED | DEMO | mode=browser | balance=$49581.08
+[21:32:00] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:32:01] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:32:12] SELF-TEST WARN | candles=0 balance=49581.08
+[21:32:12] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDCHF_otc, CADCHF_otc, EURNZD_otc, EURTRY_otc, KESUSD_otc, LBPUSD_otc, TNDUSD_otc, USDBRL_otc, USDCNH_otc, USDCOP_otc, USDDZD_otc
+[21:32:13] RSI | EURUSD_otc | candle 1793996880 | RSI=66.5 closes=1.12904 1.12943 1.12983
+[21:32:14] RSI | GBPUSD_otc | candle 1793996880 | RSI=44.2 closes=1.34493 1.34431 1.34461
+[21:32:15] SKIP | trend_scalp_15s | GBPUSD_otc | payout 52% < 70%
+[21:32:15] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:32:15] RSI | AUDUSD_otc | candle 1793996880 | RSI=50.9 closes=0.69556 0.69583 0.69597
+[21:32:16] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:32:16] RSI | NZDUSD_otc | candle 1793996880 | RSI=41.1 closes=0.58407 0.58400 0.58417
+[21:32:18] RSI | USDJPY_otc | candle 1793996880 | RSI=66.3 closes=159.64100 159.62800 159.62600
+[21:32:19] RSI | AUDJPY_otc | candle 1793996880 | RSI=58.0 closes=106.61500 106.58900 106.69200
+[21:32:19] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:32:20] RSI | EURJPY_otc | candle 1793996880 | RSI=62.1 closes=176.96500 177.00900 177.07800
+[21:32:20] RSI | GBPJPY_otc | candle 1793996880 | RSI=48.7 closes=200.76800 200.84900 200.85100
+[21:32:21] RSI | USDCAD_otc | candle 1793996880 | RSI=67.0 closes=1.39273 1.39345 1.39330
+[21:32:23] RSI | EURGBP_otc | candle 1793996880 | RSI=49.9 closes=0.82250 0.82263 0.82220
+[21:32:23] SIGNAL | trend_scalp_15s | EURGBP_otc | SELL | MA6x below MA14 2x15s ago; SAR above
+[21:32:23] ORDER OPEN | trend_scalp_15s | EURGBP_otc | SELL $1 | id=51364882
+[21:32:30] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:32:35] TRADE CLOSE | trend_scalp_15s | EURJPY | WIN +0.83
+[21:33:07] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD, NZDJPY_otc, USDNGN_otc
+[21:33:23] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | LOSS -1.00
+[21:34:43] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:34:57] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:35:04] RSI | GBPUSD | candle 1793990040 | RSI=60.2 closes=1.33523 1.33539 1.33542
+[21:35:04] RSI | EURUSD | candle 1793990040 | RSI=46.1 closes=1.11437 1.11442 1.11442
+[21:35:05] RSI | AUDUSD | candle 1793990040 | RSI=69.1 closes=0.68627 0.68643 0.68646
+[21:35:06] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:35:10] RSI | USDCAD | candle 1793990040 | RSI=45.8 closes=1.41278 1.41269 1.41265
+[21:35:11] RSI | EURGBP | candle 1793990040 | RSI=37.8 closes=0.83447 0.83448 0.83451
+[21:35:11] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:35:12] SKIP | rsi_1m | GBPJPY | payout 53% < 70%
+[21:35:12] SIGNAL | rsi_1m | EURJPY | SELL | RSI=72.6
+[21:35:13] ORDER OPEN | rsi_1m | EURJPY | SELL $1 | id=1793990112
+[21:35:15] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:35:16] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:35:17] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:35:31] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:35:33] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:35:46] SKIP | news | AUDUSD | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:35:48] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:36:13] TRADE CLOSE | rsi_1m | EURJPY | LOSS -1.00
+[21:36:33] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:36:39] SIGNAL | trend_scalp_15s | EURGBP_otc | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:36:39] ORDER OPEN | trend_scalp_15s | EURGBP_otc | BUY $1 | id=64694017
+[21:36:44] RSI | USDJPY_otc | candle 1793997300 | RSI=53.4 closes=159.60100 159.57300 159.57900
+[21:36:47] RSI | EURJPY_otc | candle 1793997300 | RSI=62.3 closes=177.18900 177.16800 177.14100
+[21:37:03] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:37:04] SKIP | trend_scalp_15s | EURGBP | payout 60% < 70%
+[21:37:14] UNIVERSE | trading 12 pairs >= 70%: AUDCAD_otc, AUDCHF_otc, CADCHF_otc, EURTRY_otc, KESUSD_otc, LBPUSD_otc, TNDUSD_otc, USDBRL_otc, USDCNH_otc, USDDZD_otc, USDMYR_otc, USDPHP_otc
+[21:37:16] SIGNAL | trend_scalp_15s | EURUSD | SELL | MA6x below MA14 2x15s ago; SAR above
+[21:37:17] ORDER OPEN | trend_scalp_15s | EURUSD | SELL $1 | id=1793990236
+[21:37:20] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:37:31] RSI | AUDUSD_otc | candle 1793997300 | RSI=57.7 closes=0.69627 0.69607 0.69635
+[21:37:34] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:37:34] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:37:40] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | LOSS -1.00
+[21:37:41] RSI | NZDUSD_otc | candle 1793997300 | RSI=47.1 closes=0.58425 0.58446 0.58442
+[21:37:43] RSI | AUDJPY_otc | candle 1793997300 | RSI=66.0 closes=106.88600 106.92800 106.90300
+[21:38:02] RSI | GBPJPY_otc | candle 1793997300 | RSI=52.3 closes=200.88200 200.86200 200.88400
+[21:38:08] UNIVERSE | trading: GBPUSD, EURUSD, AUDUSD, USDJPY, NZDUSD_otc, USDCAD, EURGBP, AUDJPY, GBPJPY, EURJPY, BRLUSD_otc, AUDCAD, NZDJPY_otc, USDNGN_otc
+[21:38:09] RSI | USDCAD_otc | candle 1793997300 | RSI=56.0 closes=1.39287 1.39283 1.39283
+[21:38:13] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:38:16] RSI | EURGBP_otc | candle 1793997300 | RSI=56.0 closes=0.82293 0.82310 0.82281
+[21:38:18] TRADE CLOSE | trend_scalp_15s | EURUSD | WIN +0.80
+[21:38:27] RSI | EURUSD_otc | candle 1793997300 | RSI=58.1 closes=1.12962 1.12952 1.12969
+[21:38:28] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:38:28] SKIP | news | NZDUSD | RBA / BoJ / RBNZ (edit dates) (NZD)
+[21:38:32] SKIP | trend_scalp_15s | GBPJPY | payout 53% < 70%
+[21:38:32] SIGNAL | trend_scalp_15s | EURJPY | BUY | MA6x above MA14 1x15s ago; SAR below
+[21:38:33] ORDER OPEN | trend_scalp_15s | EURJPY | BUY $1 | id=1793990312
+[21:38:39] RSI | GBPUSD_otc | candle 1793997300 | RSI=62.2 closes=1.34677 1.34726 1.34706
+[21:38:44] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:38:59] SKIP | news | USDJPY | US NFP (1st Friday) (USD)
+[21:39:16] SKIP | news | USDCAD | US NFP (1st Friday) (USD)
+[21:39:18] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:39:33] SKIP | news | AUDJPY | RBA / BoJ / RBNZ (edit dates) (AUD)
+[21:39:34] CONNECTION ISSUE | browser socket not ready (page closed?)
+[21:39:34] Retry in 10s...
+[21:39:34] TRADE CLOSE | trend_scalp_15s | EURJPY | LOSS -1.00
+[21:39:56] CONNECTION ISSUE | browser socket not ready (page closed?)
+[21:39:56] Retry in 10s...
+[21:39:56] Connecting...
+[21:39:58] AUTH FAILED | could not load pocketoption.com: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://pocketoption.com/
+Call log:
+  - navigating to "https://pocketoption.com/", waiting until "domcontentloaded"
+ | retry in 30s
+[21:40:13] Connecting...
+[21:40:20] Checking account mode...
+[21:40:20] CONNECTED | DEMO | mode=browser | balance=$10140.32
+[21:40:21] SELF-TEST PASS | candles + balance OK
+[21:40:23] RSI | GBPUSD | candle 1793990340 | RSI=64.0 closes=1.33549 1.33548 1.33554
+[21:40:28] Connecting...
+[22:24:02] ==========================================================
+[22:24:02] PP MULTI-STRATEGY ENGINE v4 | GUARDIAN | DEMO ONLY
+[22:24:02] strategies: rsi_1m, trend_scalp_15s, ema200_rsi_1m, ma_rsi_1m, ma_rsi_alt_1m, macd_ema_1m, ema_stoch_1m, ao_aroon_1m, zigzag_ema_schaff_3m, ema_vortex_macd_1m, keltner_stoch_zigzag_1m, momentum_cci_ema_1m
+[22:24:02] universe: ['currency'] >= 70% payout, max 12 pairs
+[22:24:02] limits: daily loss -$1000.0 | max 300 trades/day (edit via limits.txt)
+[22:24:02] ==========================================================
+[22:24:02] Connecting...
+[22:24:38] Checking account mode...
+[22:24:38] CONNECTED | DEMO | mode=browser | balance=$49579.08
+[22:24:53] SELF-TEST WARN | candles=0 balance=49579.08
+[22:24:53] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, AUDUSD_otc, EURNZD_otc, EURTRY_otc, GBPUSD_otc, USDBDT_otc, USDBRL_otc, USDJPY_otc, USDMXN_otc, USDMYR_otc
+[22:24:54] RSI | EURUSD_otc | candle 1794000060 | RSI=49.4 closes=1.12790 1.12787 1.12772
+[22:24:55] SIGNAL | zigzag_ema_schaff_3m | EURUSD_otc | BUY | above EMA7
+[22:24:55] RSI | GBPUSD_otc | candle 1794000060 | RSI=44.4 closes=1.34626 1.34549 1.34632
+[22:24:55] ORDER OPEN | zigzag_ema_schaff_3m | EURUSD_otc | BUY $1 | id=84995553
+[22:24:56] SIGNAL | trend_scalp_15s | GBPUSD_otc | BUY | MA6x above MA14 2x15s ago; SAR below
+[22:24:58] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | BUY $1 | id=52589932
+[22:24:59] RSI | AUDUSD_otc | candle 1794000060 | RSI=39.5 closes=0.69587 0.69576 0.69563
+[22:25:01] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:25:01] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:25:03] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:25:04] RSI | USDJPY_otc | candle 1794000060 | RSI=32.0 closes=159.51700 159.47500 159.46000
+[22:25:05] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[22:25:09] RSI | AUDJPY_otc | candle 1794000060 | RSI=46.2 closes=106.85100 106.88800 106.75900
+[22:25:10] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:25:12] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:25:13] RSI | EURJPY_otc | candle 1794000060 | RSI=44.0 closes=177.11300 177.10500 177.13400
+[22:25:16] RSI | GBPJPY_otc | candle 1794000060 | RSI=52.7 closes=199.77200 199.67100 199.73600
+[22:25:20] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:25:21] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:25:22] RSI | EURGBP_otc | candle 1794000060 | RSI=69.4 closes=0.82602 0.82679 0.82657
+[22:25:57] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | WIN +0.92
+[22:27:55] TRADE CLOSE | zigzag_ema_schaff_3m | EURUSD_otc | LOSS -1.00
+[22:29:31] SIGNAL | trend_scalp_15s | GBPUSD_otc | SELL | MA6x below MA14 2x15s ago; SAR above
+[22:29:31] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | SELL $1 | id=43341319
+[22:29:34] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:29:53] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:29:57] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, EURNZD_otc, EURTRY_otc, GBPUSD_otc, NZDUSD_otc, USDBDT_otc, USDJPY_otc, USDMYR_otc, USDPHP_otc, USDPKR_otc
+[22:30:32] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | WIN +0.92
+[22:30:35] SIGNAL | zigzag_ema_schaff_3m | GBPUSD_otc | SELL | below EMA7
+[22:30:35] ORDER OPEN | zigzag_ema_schaff_3m | GBPUSD_otc | SELL $1 | id=37789799
+[22:30:43] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:30:44] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:30:45] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[22:30:53] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:30:59] RSI | AUDUSD_otc | candle 1794000480 | RSI=31.2 closes=0.69490 0.69493 0.69457
+[22:31:00] RSI | NZDUSD_otc | candle 1794000480 | RSI=36.1 closes=0.58067 0.58048 0.58106
+[22:31:01] RSI | USDJPY_otc | candle 1794000480 | RSI=35.6 closes=159.35100 159.32200 159.38800
+[22:31:03] RSI | AUDJPY_otc | candle 1794000480 | RSI=58.9 closes=106.89700 106.90300 106.92600
+[22:31:04] SKIP | rsi_1m | EURJPY_otc | payout 39% < 70%
+[22:31:04] RSI | GBPJPY_otc | candle 1794000480 | RSI=54.3 closes=199.62500 199.64500 199.77100
+[22:31:08] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:31:25] RSI | EURUSD_otc | candle 1794000480 | RSI=33.5 closes=1.12715 1.12707 1.12682
+[22:31:27] RSI | GBPUSD_otc | candle 1794000480 | RSI=43.3 closes=1.34647 1.34620 1.34600
+[22:31:31] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:31:33] SIGNAL | rsi_1m | EURGBP_otc | SELL | RSI=70.2
+[22:31:33] ORDER OPEN | rsi_1m | EURGBP_otc | SELL $1 | id=35942602
+[22:32:35] TRADE CLOSE | rsi_1m | EURGBP_otc | LOSS -1.00
+[22:33:35] TRADE CLOSE | zigzag_ema_schaff_3m | GBPUSD_otc | LOSS -1.00
+[22:34:10] SIGNAL | zigzag_ema_schaff_3m | EURGBP_otc | BUY | above EMA7
+[22:34:11] ORDER OPEN | zigzag_ema_schaff_3m | EURGBP_otc | BUY $1 | id=22320390
+[22:34:57] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, AUDCHF_otc, EURNZD_otc, EURTRY_otc, GBPUSD_otc, MADUSD_otc, USDBDT_otc, USDCAD_otc, USDEGP_otc, USDJPY_otc, USDMYR_otc
+[22:36:37] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:36:37] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:36:41] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[22:36:41] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:36:42] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:36:43] SKIP | trend_scalp_15s | EURJPY_otc | payout 39% < 70%
+[22:36:45] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:36:51] SIGNAL | trend_scalp_15s | EURUSD_otc | SELL | MA6x below MA14 4x15s ago; SAR above
+[22:36:51] ORDER OPEN | trend_scalp_15s | EURUSD_otc | SELL $1 | id=37065936
+[22:36:53] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:36:53] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:36:54] RSI | NZDUSD_otc | candle 1794000900 | RSI=43.9 closes=0.58136 0.58116 0.58144
+[22:37:02] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:37:11] TRADE CLOSE | zigzag_ema_schaff_3m | EURGBP_otc | LOSS -1.00
+[22:37:51] RSI | GBPUSD_otc | candle 1794000900 | RSI=39.2 closes=1.34600 1.34539 1.34529
+[22:37:52] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:37:52] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | WIN +0.92
+[22:37:54] RSI | USDJPY_otc | candle 1794000900 | RSI=33.2 closes=159.37400 159.38800 159.31600
+[22:37:55] RSI | AUDJPY_otc | candle 1794000900 | RSI=48.9 closes=106.73300 106.75200 106.81100
+[22:37:56] SKIP | rsi_1m | EURJPY_otc | payout 39% < 70%
+[22:37:57] RSI | GBPJPY_otc | candle 1794000900 | RSI=45.4 closes=199.37000 199.42800 199.40100
+[22:37:58] RSI | USDCAD_otc | candle 1794000900 | RSI=53.6 closes=1.39789 1.39775 1.39760
+[22:39:08] RSI | EURGBP_otc | candle 1794000900 | RSI=61.2 closes=0.82681 0.82735 0.82714
+[22:39:13] SIGNAL | zigzag_ema_schaff_3m | EURUSD_otc | SELL | below EMA7
+[22:39:14] ORDER OPEN | zigzag_ema_schaff_3m | EURUSD_otc | SELL $1 | id=32235848
+[22:40:28] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, AUDCHF_otc, EURNZD_otc, GBPUSD_otc, LBPUSD_otc, MADUSD_otc, SYPUSD_otc, USDBDT_otc, USDCAD_otc, USDEGP_otc, USDIDR_otc
+[22:42:14] TRADE CLOSE | zigzag_ema_schaff_3m | EURUSD_otc | WIN +0.92
+[22:43:35] RSI | EURGBP_otc | candle 1794001320 | RSI=39.8 closes=0.82544 0.82512 0.82518
+[22:43:53] SIGNAL | trend_scalp_15s | EURUSD_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[22:43:54] ORDER OPEN | trend_scalp_15s | EURUSD_otc | SELL $1 | id=95701350
+[22:44:00] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:44:56] TRADE CLOSE | trend_scalp_15s | EURUSD_otc | WIN +0.92
+[22:44:57] RSI | GBPUSD_otc | candle 1794001320 | RSI=34.1 closes=1.34518 1.34474 1.34436
+[22:45:00] SIGNAL | zigzag_ema_schaff_3m | GBPUSD_otc | SELL | below EMA7
+[22:45:03] RSI | AUDUSD_otc | candle 1794001320 | RSI=45.4 closes=0.69359 0.69341 0.69405
+[22:45:03] ORDER OPEN | zigzag_ema_schaff_3m | GBPUSD_otc | SELL $1 | id=42616891
+[22:45:09] RSI | NZDUSD_otc | candle 1794001320 | RSI=43.1 closes=0.58228 0.58172 0.58130
+[22:45:14] RSI | USDJPY_otc | candle 1794001320 | RSI=38.7 closes=159.28500 159.31500 159.31800
+[22:45:28] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[22:45:29] RSI | AUDJPY_otc | candle 1794001320 | RSI=55.1 closes=106.91600 106.86700 106.89000
+[22:46:01] RSI | GBPJPY_otc | candle 1794001320 | RSI=56.6 closes=199.33400 199.42900 199.70700
+[22:46:14] RSI | USDCAD_otc | candle 1794001320 | RSI=41.5 closes=1.39673 1.39646 1.39640
+[22:46:15] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:46:20] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCAD_otc, AUDCHF_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, LBPUSD_otc, NZDUSD_otc, OMRCNY_otc, SYPUSD_otc, USDBDT_otc, USDCAD_otc
+[22:46:29] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:46:31] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:46:58] RSI | EURJPY_otc | candle 1794001320 | RSI=51.1 closes=176.85800 176.89700 176.95700
+[22:48:00] TRADE CLOSE | zigzag_ema_schaff_3m | GBPUSD_otc | WIN +0.92
+[22:48:44] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:50:33] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:50:43] RSI | AUDJPY_otc | candle 1794001740 | RSI=36.8 closes=106.74200 106.65600 106.65700
+[22:50:44] SKIP | trend_scalp_15s | EURJPY_otc | payout 38% < 70%
+[22:51:06] RSI | EURJPY_otc | candle 1794001740 | RSI=42.1 closes=176.77900 176.76300 176.81700
+[22:51:16] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[22:51:20] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, NZDUSD_otc, OMRCNY_otc, SYPUSD_otc, USDBDT_otc, USDCAD_otc, USDEGP_otc, USDMYR_otc
+[22:51:34] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:51:35] RSI | USDCAD_otc | candle 1794001740 | RSI=51.5 closes=1.39735 1.39724 1.39716
+[22:51:35] RSI | EURGBP_otc | candle 1794001740 | RSI=33.3 closes=0.82467 0.82428 0.82399
+[22:51:38] SKIP | rsi_1m | EURUSD_otc | payout 10% < 70%
+[22:51:48] RSI | GBPUSD_otc | candle 1794001740 | RSI=40.9 closes=1.34588 1.34571 1.34475
+[22:51:49] RSI | AUDUSD_otc | candle 1794001740 | RSI=57.4 closes=0.69476 0.69461 0.69506
+[22:51:50] SKIP | zigzag_ema_schaff_3m | EURJPY_otc | payout 38% < 70%
+[22:51:51] SIGNAL | zigzag_ema_schaff_3m | GBPJPY_otc | BUY | above EMA7
+[22:51:51] ORDER OPEN | zigzag_ema_schaff_3m | GBPJPY_otc | BUY $1 | id=50020333
+[22:51:56] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:52:07] RSI | NZDUSD_otc | candle 1794001740 | RSI=45.8 closes=0.58110 0.58113 0.58133
+[22:52:08] RSI | USDJPY_otc | candle 1794001740 | RSI=38.5 closes=159.32000 159.29700 159.26600
+[22:52:16] RSI | GBPJPY_otc | candle 1794001740 | RSI=66.9 closes=199.87700 200.15400 200.19000
+[22:52:28] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:52:29] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:54:52] TRADE CLOSE | zigzag_ema_schaff_3m | GBPJPY_otc | WIN +0.92
+[22:56:22] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, NZDUSD_otc, OMRCNY_otc, SYPUSD_otc, USDBDT_otc, USDCAD_otc, USDEGP_otc
+[22:57:49] SKIP | zigzag_ema_schaff_3m | EURJPY_otc | payout 39% < 70%
+[22:57:52] SIGNAL | zigzag_ema_schaff_3m | GBPJPY_otc | BUY | above EMA7
+[22:57:53] ORDER OPEN | zigzag_ema_schaff_3m | GBPJPY_otc | BUY $1 | id=30850292
+[22:57:55] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[22:58:24] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[22:58:33] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[22:58:34] RSI | NZDUSD_otc | candle 1794002160 | RSI=41.4 closes=0.58166 0.58129 0.58095
+[22:58:34] RSI | USDJPY_otc | candle 1794002160 | RSI=32.1 closes=159.22100 159.20900 159.18700
+[22:58:35] RSI | EURJPY_otc | candle 1794002160 | RSI=38.3 closes=176.84200 176.84600 176.76700
+[22:58:51] RSI | GBPJPY_otc | candle 1794002160 | RSI=67.7 closes=200.15500 200.17200 200.30300
+[22:58:51] RSI | USDCAD_otc | candle 1794002160 | RSI=41.4 closes=1.39655 1.39652 1.39634
+[22:58:59] SIGNAL | rsi_1m | EURGBP_otc | BUY | RSI=26.2
+[22:58:59] ORDER OPEN | rsi_1m | EURGBP_otc | BUY $1 | id=52864598
+[22:59:02] RSI | EURUSD_otc | candle 1794002160 | RSI=40.3 closes=1.12386 1.12353 1.12397
+[22:59:22] RSI | GBPUSD_otc | candle 1794002160 | RSI=36.1 closes=1.34506 1.34468 1.34362
+[22:59:28] RSI | AUDJPY_otc | candle 1794002160 | RSI=59.9 closes=106.75500 106.84100 106.89300
+[22:59:58] TRADE CLOSE | rsi_1m | EURGBP_otc | LOSS -1.00
+[23:00:26] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:00:27] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:00:53] TRADE CLOSE | zigzag_ema_schaff_3m | GBPJPY_otc | WIN +0.92
+[23:01:13] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:01:24] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, JODCNY_otc, LBPUSD_otc, OMRCNY_otc, SYPUSD_otc, USDBDT_otc, USDCAD_otc
+[23:01:40] SKIP | trend_scalp_15s | EURJPY_otc | payout 38% < 70%
+[23:01:41] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:01:49] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:01:55] RSI | EURJPY_otc | candle 1794002400 | RSI=44.9 closes=176.82600 176.79900 176.81400
+[23:02:16] SIGNAL | zigzag_ema_schaff_3m | GBPUSD_otc | SELL | below EMA7
+[23:02:17] ORDER OPEN | zigzag_ema_schaff_3m | GBPUSD_otc | SELL $1 | id=12073685
+[23:02:35] RSI | AUDJPY_otc | candle 1794002400 | RSI=57.1 closes=107.01300 106.94600 106.91900
+[23:02:46] RSI | AUDUSD_otc | candle 1794002400 | RSI=65.9 closes=0.69629 0.69631 0.69637
+[23:02:46] RSI | NZDUSD_otc | candle 1794002400 | RSI=48.3 closes=0.58086 0.58136 0.58134
+[23:02:52] RSI | USDJPY_otc | candle 1794002400 | RSI=33.4 closes=159.15000 159.14000 159.16500
+[23:03:06] RSI | GBPJPY_otc | candle 1794002400 | RSI=69.9 closes=200.20400 200.29500 200.54900
+[23:03:11] RSI | USDCAD_otc | candle 1794002400 | RSI=51.0 closes=1.39698 1.39685 1.39691
+[23:03:12] RSI | EURGBP_otc | candle 1794002400 | RSI=32.4 closes=0.82303 0.82300 0.82272
+[23:03:15] RSI | EURUSD_otc | candle 1794002400 | RSI=31.5 closes=1.12332 1.12306 1.12309
+[23:03:16] RSI | GBPUSD_otc | candle 1794002400 | RSI=33.3 closes=1.34282 1.34283 1.34294
+[23:03:21] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:03:22] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:03:55] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:04:01] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:04:03] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:05:16] TRADE CLOSE | zigzag_ema_schaff_3m | GBPUSD_otc | LOSS -1.00
+[23:06:26] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, EURCHF_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, JODCNY_otc, LBPUSD_otc, OMRCNY_otc, USDEGP_otc, USDINR_otc, USDRUB_otc
+[23:08:34] SKIP | trend_scalp_15s | EURUSD_otc | payout 56% < 70%
+[23:08:35] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:08:43] SIGNAL | trend_scalp_15s | GBPJPY_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[23:08:44] ORDER OPEN | trend_scalp_15s | GBPJPY_otc | SELL $1 | id=16701944
+[23:09:14] RSI | EURGBP_otc | candle 1794002820 | RSI=42.7 closes=0.82323 0.82344 0.82321
+[23:09:23] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:09:25] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:09:37] SKIP | rsi_1m | EURUSD_otc | payout 57% < 70%
+[23:09:38] RSI | GBPUSD_otc | candle 1794002820 | RSI=51.0 closes=1.34307 1.34377 1.34422
+[23:09:45] TRADE CLOSE | trend_scalp_15s | GBPJPY_otc | LOSS -1.00
+[23:09:46] RSI | AUDJPY_otc | candle 1794002820 | RSI=56.6 closes=106.90200 106.95000 106.94900
+[23:09:50] SKIP | zigzag_ema_schaff_3m | EURJPY_otc | payout 38% < 70%
+[23:09:51] SIGNAL | zigzag_ema_schaff_3m | GBPJPY_otc | SELL | below EMA7
+[23:09:52] ORDER OPEN | zigzag_ema_schaff_3m | GBPJPY_otc | SELL $1 | id=77104751
+[23:09:53] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:09:59] RSI | AUDUSD_otc | candle 1794002820 | RSI=57.6 closes=0.69615 0.69622 0.69616
+[23:10:02] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:10:04] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:10:10] RSI | USDCAD_otc | candle 1794002820 | RSI=44.6 closes=1.39670 1.39606 1.39645
+[23:10:17] RSI | NZDUSD_otc | candle 1794002820 | RSI=42.0 closes=0.58203 0.58147 0.58085
+[23:10:20] RSI | USDJPY_otc | candle 1794002820 | RSI=32.2 closes=159.15400 159.12100 159.11100
+[23:10:24] RSI | EURJPY_otc | candle 1794002820 | RSI=42.2 closes=176.77600 176.78000 176.78300
+[23:10:27] RSI | GBPJPY_otc | candle 1794002820 | RSI=42.6 closes=199.59500 199.77800 199.67600
+[23:11:29] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, CADJPY_otc, EURNZD_otc, EURTRY_otc, GBPJPY_otc, GBPUSD_otc, NGNUSD_otc, OMRCNY_otc, USDEGP_otc, USDINR_otc, USDPKR_otc
+[23:12:52] TRADE CLOSE | zigzag_ema_schaff_3m | GBPJPY_otc | WIN +0.92
+[23:15:30] SKIP | trend_scalp_15s | EURGBP_otc | payout 66% < 70%
+[23:15:39] SKIP | zigzag_ema_schaff_3m | EURUSD_otc | payout 8% < 70%
+[23:15:40] SIGNAL | trend_scalp_15s | GBPUSD_otc | BUY | MA6x above MA14 4x15s ago; SAR below
+[23:15:40] ORDER OPEN | trend_scalp_15s | GBPUSD_otc | BUY $1 | id=60486228
+[23:15:41] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:15:44] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:15:45] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:16:31] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, EURNZD_otc, EURTRY_otc, GBPJPY_otc, GBPUSD_otc, IRRUSD_otc, NGNUSD_otc, OMRCNY_otc, USDARS_otc, USDEGP_otc, USDINR_otc
+[23:16:32] RSI | NZDUSD_otc | candle 1794003240 | RSI=45.4 closes=0.58097 0.58081 0.58101
+[23:16:32] RSI | USDJPY_otc | candle 1794003240 | RSI=38.0 closes=159.08300 159.06900 159.10400
+[23:16:33] RSI | EURJPY_otc | candle 1794003240 | RSI=46.6 closes=176.72700 176.72500 176.78000
+[23:16:40] TRADE CLOSE | trend_scalp_15s | GBPUSD_otc | LOSS -1.00
+[23:16:43] RSI | GBPJPY_otc | candle 1794003240 | RSI=45.1 closes=199.39000 199.54200 199.62300
+[23:16:46] RSI | EURUSD_otc | candle 1794003240 | RSI=33.3 closes=1.12242 1.12208 1.12210
+[23:16:46] SIGNAL | zigzag_ema_schaff_3m | GBPUSD_otc | SELL | below EMA7
+[23:16:47] ORDER OPEN | zigzag_ema_schaff_3m | GBPUSD_otc | SELL $1 | id=37439161
+[23:16:59] RSI | EURGBP_otc | candle 1794003240 | RSI=49.9 closes=0.82399 0.82378 0.82396
+[23:17:02] RSI | GBPUSD_otc | candle 1794003240 | RSI=46.0 closes=1.34334 1.34317 1.34359
+[23:17:03] RSI | AUDUSD_otc | candle 1794003240 | RSI=42.7 closes=0.69600 0.69570 0.69518
+[23:17:03] RSI | AUDJPY_otc | candle 1794003240 | RSI=64.0 closes=106.98400 106.98000 107.08300
+[23:17:31] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:17:54] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:17:54] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:18:28] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:19:48] TRADE CLOSE | zigzag_ema_schaff_3m | GBPUSD_otc | WIN +0.92
+[23:21:31] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, EURNZD_otc, EURTRY_otc, GBPJPY_otc, GBPUSD_otc, NGNUSD_otc, NZDJPY_otc, OMRCNY_otc, QARCNY_otc, USDARS_otc, USDEGP_otc
+[23:22:35] RSI | NZDUSD_otc | candle 1794003660 | RSI=58.3 closes=0.58184 0.58232 0.58213
+[23:22:47] RSI | USDJPY_otc | candle 1794003660 | RSI=54.0 closes=159.20100 159.23700 159.20400
+[23:22:49] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:22:50] RSI | EURJPY_otc | candle 1794003660 | RSI=42.4 closes=176.67800 176.67000 176.70500
+[23:22:51] SKIP | trend_scalp_15s | EURJPY_otc | payout 65% < 70%
+[23:22:52] SIGNAL | trend_scalp_15s | GBPJPY_otc | SELL | MA6x below MA14 1x15s ago; SAR above
+[23:22:52] ORDER OPEN | trend_scalp_15s | GBPJPY_otc | SELL $1 | id=86790282
+[23:22:56] SIGNAL | zigzag_ema_schaff_3m | GBPUSD_otc | BUY | above EMA7
+[23:22:57] ORDER OPEN | zigzag_ema_schaff_3m | GBPUSD_otc | BUY $1 | id=60039183
+[23:23:14] SKIP | rsi_1m | EURUSD_otc | payout 66% < 70%
+[23:23:16] RSI | GBPUSD_otc | candle 1794003660 | RSI=43.2 closes=1.34358 1.34370 1.34323
+[23:23:21] RSI | AUDJPY_otc | candle 1794003660 | RSI=53.0 closes=106.96600 106.88800 106.97900
+[23:23:21] RSI | USDCAD_otc | candle 1794003660 | RSI=47.8 closes=1.39566 1.39542 1.39575
+[23:23:37] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:23:38] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:23:51] TRADE CLOSE | trend_scalp_15s | GBPJPY_otc | LOSS -1.00
+[23:23:53] RSI | GBPJPY_otc | candle 1794003660 | RSI=55.0 closes=199.93700 199.98900 199.96700
+[23:24:08] RSI | EURGBP_otc | candle 1794003660 | RSI=61.3 closes=0.82515 0.82481 0.82537
+[23:24:15] RSI | AUDUSD_otc | candle 1794003660 | RSI=50.1 closes=0.69593 0.69557 0.69574
+[23:24:16] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:24:27] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:24:27] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:25:57] TRADE CLOSE | zigzag_ema_schaff_3m | GBPUSD_otc | WIN +0.92
+[23:26:44] UNIVERSE | trading 12 pairs >= 70%: EURUSD_otc, AEDCNY_otc, AUDCHF_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, KESUSD_otc, OMRCNY_otc, QARCNY_otc, USDARS_otc, USDCOP_otc, USDEGP_otc
+[23:29:38] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:29:40] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:29:41] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:29:43] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:29:53] SIGNAL | zigzag_ema_schaff_3m | EURJPY_otc | SELL | below EMA7
+[23:29:54] ORDER OPEN | zigzag_ema_schaff_3m | EURJPY_otc | SELL $1 | id=40075071
+[23:29:54] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:30:26] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:30:27] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:30:35] RSI | GBPUSD_otc | candle 1794004080 | RSI=47.4 closes=1.34411 1.34449 1.34353
+[23:30:35] RSI | AUDUSD_otc | candle 1794004080 | RSI=55.9 closes=0.69640 0.69658 0.69639
+[23:30:38] RSI | NZDUSD_otc | candle 1794004080 | RSI=50.6 closes=0.58146 0.58165 0.58171
+[23:30:39] RSI | AUDJPY_otc | candle 1794004080 | RSI=63.4 closes=107.14200 107.20300 107.17600
+[23:30:46] RSI | EURJPY_otc | candle 1794004080 | RSI=33.0 closes=176.68400 176.64900 176.60400
+[23:30:48] RSI | GBPJPY_otc | candle 1794004080 | RSI=41.5 closes=199.57300 199.41300 199.46900
+[23:30:50] RSI | USDCAD_otc | candle 1794004080 | RSI=57.0 closes=1.39647 1.39601 1.39644
+[23:30:54] RSI | USDJPY_otc | candle 1794004080 | RSI=42.4 closes=159.12700 159.13500 159.12100
+[23:31:13] RSI | EURGBP_otc | candle 1794004080 | RSI=48.5 closes=0.82484 0.82538 0.82460
+[23:31:23] RSI | EURUSD_otc | candle 1794004080 | RSI=31.3 closes=1.12059 1.12086 1.12066
+[23:31:48] UNIVERSE | trading 12 pairs >= 70%: EURUSD_otc, AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, EURNZD_otc, GBPJPY_otc, GBPUSD_otc, KESUSD_otc, NZDJPY_otc, OMRCNY_otc, QARCNY_otc, USDARS_otc
+[23:32:54] TRADE CLOSE | zigzag_ema_schaff_3m | EURJPY_otc | LOSS -1.00
+[23:36:27] SIGNAL | zigzag_ema_schaff_3m | EURUSD_otc | SELL | below EMA7
+[23:36:28] ORDER OPEN | zigzag_ema_schaff_3m | EURUSD_otc | SELL $1 | id=56211620
+[23:36:34] RSI | AUDJPY_otc | candle 1794004500 | RSI=61.3 closes=107.32000 107.31700 107.26500
+[23:36:42] SIGNAL | trend_scalp_15s | EURGBP_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[23:36:42] ORDER OPEN | trend_scalp_15s | EURGBP_otc | SELL $1 | id=27310634
+[23:36:51] RSI | USDCAD_otc | candle 1794004500 | RSI=46.2 closes=1.39654 1.39606 1.39582
+[23:36:53] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDNZD_otc, CADJPY_otc, CHFJPY_otc, EURNZD_otc, GBPJPY_otc, IRRUSD_otc, KESUSD_otc, LBPUSD_otc, NZDJPY_otc, OMRCNY_otc
+[23:36:54] RSI | USDJPY_otc | candle 1794004500 | RSI=56.1 closes=159.11200 159.14600 159.20000
+[23:37:38] RSI | GBPUSD_otc | candle 1794004500 | RSI=45.8 closes=1.34280 1.34290 1.34316
+[23:37:40] RSI | AUDUSD_otc | candle 1794004500 | RSI=48.5 closes=0.69605 0.69598 0.69593
+[23:37:40] RSI | NZDUSD_otc | candle 1794004500 | RSI=37.7 closes=0.58111 0.58089 0.58059
+[23:37:46] TRADE CLOSE | trend_scalp_15s | EURGBP_otc | DRAW +0.00
+[23:37:48] RSI | EURJPY_otc | candle 1794004500 | RSI=54.3 closes=176.68900 176.73400 176.73200
+[23:37:49] RSI | GBPJPY_otc | candle 1794004500 | RSI=44.6 closes=199.56000 199.50600 199.51300
+[23:38:23] RSI | EURGBP_otc | candle 1794004500 | RSI=51.9 closes=0.82553 0.82553 0.82510
+[23:38:26] RSI | EURUSD_otc | candle 1794004500 | RSI=44.2 closes=1.12198 1.12163 1.12134
+[23:38:26] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:38:27] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:38:44] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:39:28] TRADE CLOSE | zigzag_ema_schaff_3m | EURUSD_otc | WIN +0.57
+[23:39:30] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:39:31] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:42:07] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, CADJPY_otc, CHFJPY_otc, EURCHF_otc, EURNZD_otc, GBPAUD_otc, IRRUSD_otc, LBPUSD_otc, NZDJPY_otc, OMRCNY_otc
+[23:43:30] SIGNAL | trend_scalp_15s | EURJPY_otc | SELL | MA6x below MA14 3x15s ago; SAR above
+[23:43:30] ORDER OPEN | trend_scalp_15s | EURJPY_otc | SELL $1 | id=66840467
+[23:43:39] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:43:44] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:43:44] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:44:15] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:44:16] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:44:23] SIGNAL | zigzag_ema_schaff_3m | EURJPY_otc | BUY | above EMA7
+[23:44:24] ORDER OPEN | zigzag_ema_schaff_3m | EURJPY_otc | BUY $1 | id=90320802
+[23:44:25] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:44:31] TRADE CLOSE | trend_scalp_15s | EURJPY_otc | WIN +0.92
+[23:45:05] RSI | GBPJPY_otc | candle 1794004920 | RSI=41.9 closes=199.57300 199.64700 199.35600
+[23:45:05] RSI | USDCAD_otc | candle 1794004920 | RSI=45.2 closes=1.39595 1.39562 1.39571
+[23:45:08] RSI | GBPUSD_otc | candle 1794004920 | RSI=58.9 closes=1.34386 1.34350 1.34439
+[23:45:09] RSI | AUDUSD_otc | candle 1794004920 | RSI=69.5 closes=0.69761 0.69782 0.69778
+[23:45:09] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:45:09] RSI | NZDUSD_otc | candle 1794004920 | RSI=44.1 closes=0.58114 0.58124 0.58083
+[23:45:10] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:45:11] RSI | USDJPY_otc | candle 1794004920 | RSI=57.0 closes=159.22000 159.18900 159.22200
+[23:45:12] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:45:19] RSI | EURJPY_otc | candle 1794004920 | RSI=59.7 closes=176.83500 176.83800 176.81500
+[23:45:24] RSI | EURGBP_otc | candle 1794004920 | RSI=33.4 closes=0.82323 0.82243 0.82266
+[23:47:08] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, CADJPY_otc, CHFJPY_otc, EURCHF_otc, EURNZD_otc, GBPAUD_otc, IRRUSD_otc, LBPUSD_otc, NZDJPY_otc, OMRCNY_otc
+[23:47:24] TRADE CLOSE | zigzag_ema_schaff_3m | EURJPY_otc | LOSS -1.00
+[23:50:31] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:50:37] SKIP | trend_scalp_15s | GBPUSD_otc | payout 63% < 70%
+[23:50:38] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:50:51] SKIP | zigzag_ema_schaff_3m | EURUSD_otc | payout 36% < 70%
+[23:50:53] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:50:54] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:51:45] RSI | NZDUSD_otc | candle 1794005340 | RSI=48.4 closes=0.58089 0.58065 0.58092
+[23:51:47] RSI | USDJPY_otc | candle 1794005340 | RSI=65.3 closes=159.29800 159.33600 159.33100
+[23:51:49] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:51:52] RSI | EURJPY_otc | candle 1794005340 | RSI=42.9 closes=176.68900 176.70000 176.67200
+[23:51:54] RSI | GBPJPY_otc | candle 1794005340 | RSI=40.6 closes=199.11900 199.20800 199.18200
+[23:51:59] RSI | EURGBP_otc | candle 1794005340 | RSI=49.3 closes=0.82280 0.82320 0.82360
+[23:52:03] RSI | EURUSD_otc | candle 1794005340 | RSI=52.2 closes=1.12245 1.12206 1.12208
+[23:52:06] SKIP | zigzag_ema_schaff_3m | GBPUSD_otc | payout 63% < 70%
+[23:52:13] RSI | USDCAD_otc | candle 1794005340 | RSI=43.5 closes=1.39570 1.39558 1.39556
+[23:52:28] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, CADJPY_otc, CHFJPY_otc, EURCHF_otc, EURNZD_otc, GBPAUD_otc, GBPJPY_otc, IRRUSD_otc, NZDJPY_otc, OMRCNY_otc
+[23:52:29] RSI | GBPUSD_otc | candle 1794005340 | RSI=62.9 closes=1.34566 1.34525 1.34527
+[23:52:40] RSI | AUDUSD_otc | candle 1794005340 | RSI=55.5 closes=0.69782 0.69761 0.69732
+[23:52:43] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:52:50] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:53:17] SIGNAL | zigzag_ema_schaff_3m | EURJPY_otc | SELL | below EMA7
+[23:53:18] ORDER OPEN | zigzag_ema_schaff_3m | EURJPY_otc | SELL $1 | id=92868887
+[23:53:20] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:56:18] TRADE CLOSE | zigzag_ema_schaff_3m | EURJPY_otc | LOSS -1.00
+[23:57:30] UNIVERSE | trading 12 pairs >= 70%: AEDCNY_otc, AUDCHF_otc, AUDUSD_otc, CADCHF_otc, CADJPY_otc, CHFJPY_otc, EURCHF_otc, EURGBP_otc, EURJPY_otc, EURNZD_otc, GBPAUD_otc, JODCNY_otc
+[23:57:32] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)
+[23:58:28] SKIP | zigzag_ema_schaff_3m | GBPUSD_otc | payout 57% < 70%
+[23:58:29] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:58:31] SKIP | news | AUDJPY_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:58:57] RSI | EURJPY_otc | candle 1794005760 | RSI=59.1 closes=176.88500 176.94900 176.86600
+[23:58:58] RSI | GBPJPY_otc | candle 1794005760 | RSI=53.9 closes=199.35900 199.29800 199.48500
+[23:58:59] SIGNAL | zigzag_ema_schaff_3m | GBPJPY_otc | BUY | above EMA7
+[23:58:59] RSI | USDCAD_otc | candle 1794005760 | RSI=53.0 closes=1.39567 1.39586 1.39595
+[23:58:59] ORDER OPEN | zigzag_ema_schaff_3m | GBPJPY_otc | BUY $1 | id=90969899
+[23:59:00] SKIP | news | USDCAD_otc | US NFP (1st Friday) (USD)
+[23:59:00] RSI | EURGBP_otc | candle 1794005760 | RSI=60.2 closes=0.82538 0.82493 0.82496
+[23:59:09] RSI | AUDUSD_otc | candle 1794005760 | RSI=37.5 closes=0.69679 0.69632 0.69617
+[23:59:10] RSI | NZDUSD_otc | candle 1794005760 | RSI=59.6 closes=0.58226 0.58252 0.58218
+[23:59:12] SKIP | news | USDJPY_otc | US NFP (1st Friday) (USD)
+[23:59:19] RSI | EURUSD_otc | candle 1794005760 | RSI=45.2 closes=1.12166 1.12153 1.12169
+[23:59:26] RSI | GBPUSD_otc | candle 1794005760 | RSI=59.8 closes=1.34561 1.34556 1.34546
+[23:59:34] SKIP | news | AUDUSD_otc | RBA / BoJ / RBNZ (edit dates) (AUD)
+[23:59:39] SKIP | news | NZDUSD_otc | RBA / BoJ / RBNZ (edit dates) (NZD)

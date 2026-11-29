@@ -1,0 +1,61 @@
+{
+  "assets": [],
+  "scan_interval_seconds": 2,
+  "strategies": {
+    "video_reversal_2m": {
+      "enabled": true,
+      "period": 30,
+      "amount": 1,
+      "duration": 120,
+      "cooldown_seconds": 120,
+      "max_concurrent": 1,
+      "params": {
+        "stoch_k_period": 13,
+        "stoch_d_period": 3,
+        "stoch_smooth": 3,
+        "stoch_overbought": 80,
+        "stoch_oversold": 20,
+        "keltner_ema_period": 18,
+        "keltner_atr_period": 11,
+        "keltner_multiplier": 2,
+        "zigzag_deviation": 6,
+        "zigzag_depth": 12,
+        "zigzag_backstep": 4,
+        "minimum_payout_pct": 0,
+        "crossover_window_bars": 1,
+        "max_confirmation_bars": 2,
+        "max_live_tick_age_seconds": 3,
+        "high_volatility_atr_ratio": 1.5,
+        "volatility_atr_period": 14,
+        "volatility_baseline_bars": 50,
+        "default_tick_size": 1e-05,
+        "jpy_tick_size": 0.001
+      }
+    }
+  },
+  "guardian": {
+    "stop_file": "STOP",
+    "watchdog_no_data_seconds": 120,
+    "night_report_hour": 6,
+    "auto_restart_hour": 3,
+    "default_daily_loss_limit_usd": 20,
+    "default_max_trades_per_day": 50
+  },
+  "telegram": {
+    "enabled": true,
+    "token": "9067911660:AAH7smrfh5JF0CBOcqHliINhB1ffpkYPytk",
+    "token_file": "telegram_token.txt",
+    "chat_file": "telegram_chat.txt"
+  },
+  "universe": {
+    "enabled": true,
+    "min_payout": 0,
+    "types": [
+      "currency"
+    ],
+    "refresh_seconds": 300
+  },
+  "news_guard": {
+    "enabled": true
+  }
+}

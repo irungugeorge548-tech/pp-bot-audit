@@ -1,0 +1,84 @@
+[
+  {
+    "name": "US NFP (1st Friday)",
+    "days": [
+      "Fri"
+    ],
+    "time": "15:30",
+    "currencies": [
+      "USD"
+    ],
+    "before": 15,
+    "after": 10
+  },
+  {
+    "name": "US CPI (edit day)",
+    "days": [
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "time": "15:30",
+    "currencies": [
+      "USD"
+    ],
+    "before": 15,
+    "after": 10,
+    "note": "set days to the actual release date each month"
+  },
+  {
+    "name": "FOMC decision (edit dates)",
+    "days": [
+      "Wed"
+    ],
+    "time": "21:00",
+    "currencies": [
+      "USD"
+    ],
+    "before": 20,
+    "after": 15,
+    "note": "8x per year - set days to the actual dates"
+  },
+  {
+    "name": "ECB press conference",
+    "days": [
+      "Thu"
+    ],
+    "time": "15:45",
+    "currencies": [
+      "EUR"
+    ],
+    "before": 15,
+    "after": 10
+  },
+  {
+    "name": "BoE decision",
+    "days": [
+      "Thu"
+    ],
+    "time": "14:00",
+    "currencies": [
+      "GBP"
+    ],
+    "before": 15,
+    "after": 10
+  },
+  {
+    "name": "RBA / BoJ / RBNZ (edit dates)",
+    "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "time": "04:30",
+    "currencies": [
+      "AUD",
+      "JPY",
+      "NZD"
+    ],
+    "before": 15,
+    "after": 10,
+    "note": "set days/times to the actual announcements"
+  }
+]
