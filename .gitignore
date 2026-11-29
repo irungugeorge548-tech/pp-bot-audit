@@ -1,0 +1,14 @@
+﻿# Playwright / Browser Profile (Contains massive cache files)
+po_profile/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# OS junk files
+.DS_Store
+Thumbs.db
